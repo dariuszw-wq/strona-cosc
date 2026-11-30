@@ -1,6 +1,72 @@
 {
-  "updated": "2026-11-28T09:11:21.923721+00:00",
+  "updated": "2026-11-30T18:33:39.533270+00:00",
   "items": [
+{
+  "id": "2026-11-30-sg-budzisko-cudze-dokumenty-odmowa-wjazdu",
+  "added": "2026-11-30",
+  "category": "Bezpieczeństwo",
+  "title": "Cudza karta pobytu przy wjeździe z Litwy: odmowa wjazdu i kary po 8 miesięcy pozbawienia wolności w zawieszeniu",
+  "summary": "Dwóm cudzoziemcom, którzy posłużyli się dokumentami innych osób, odmówiono wjazdu do Polski w punkcie kontroli w Budzisku na granicy z Litwą – wynika z komunikatu Straży Granicznej z 30.11.2026. 28 listopada obywatel Sudanu okazał w autobusie Wilno–Paryż grecki dokument podróży i grecką kartę pobytu, ale jego wygląd znacznie odbiegał od wizerunku w dokumentach. 30 listopada mężczyzna jadący do Warszawy okazał paszport Komorów i polską kartę pobytu; weryfikacja wykazała, że jest obywatelem Gwinei i posłużył się dokumentami innej osoby. Według SG obaj przyznali się i zgodzili na zaproponowaną przez prokuratora karę – po 8 miesięcy pozbawienia wolności z warunkowym zawieszeniem jej wykonania na okres próby 2 i 3 lat. Reguła ogólna: oryginalna karta pobytu wydana innej osobie nie daje prawa wjazdu – kontrola graniczna porównuje wizerunek i dane, a posłużenie się cudzym dokumentem kończy się odmową wjazdu i postępowaniem karnym.",
+  "source_name": "Straż Graniczna",
+  "author": "",
+  "url": "https://www.strazgraniczna.pl/pl/aktualnosci/16493,Usilowali-wjechac-poslugujac-sie-dokumentami-innej-osoby.html",
+  "scope": "PL",
+  "t": {
+    "en": {
+      "title": "Someone else's residence card at the Lithuanian border: refusal of entry and 8-month suspended prison sentences",
+      "summary": "Two foreigners who used other people's documents were refused entry to Poland at the Budzisko checkpoint on the border with Lithuania, according to a Border Guard (Straż Graniczna) statement of 30.11.2026. On 28 November a citizen of Sudan, travelling on the Vilnius–Paris bus, presented a Greek travel document and a Greek residence card, but his appearance differed significantly from the photographs in the documents. On 30 November a man travelling to Warsaw presented a Comoros passport and a Polish residence card; verification showed that he is a citizen of Guinea and had used another person's documents. According to the Border Guard, both admitted guilt and agreed to the penalty proposed by the prosecutor – 8 months' imprisonment each, conditionally suspended for probation periods of 2 and 3 years. General rule: an original residence card issued to another person gives no right of entry – border control compares the photo and data, and using someone else's document ends in refusal of entry and criminal proceedings."
+    },
+    "es": {
+      "title": "Tarjeta de residencia ajena en la frontera con Lituania: denegación de entrada y penas de 8 meses de prisión suspendidas",
+      "summary": "A dos extranjeros que utilizaron documentos de otras personas se les denegó la entrada en Polonia en el puesto de control de Budzisko, en la frontera con Lituania, según un comunicado de la Guardia de Fronteras (Straż Graniczna) del 30.11.2026. El 28 de noviembre un ciudadano de Sudán, que viajaba en el autobús Vilna–París, presentó un documento de viaje griego y una tarjeta de residencia griega, pero su aspecto difería notablemente de la imagen de los documentos. El 30 de noviembre un hombre que viajaba a Varsovia presentó un pasaporte de las Comoras y una tarjeta de residencia polaca; la verificación mostró que es ciudadano de Guinea y que utilizó documentos de otra persona. Según la Guardia de Fronteras, ambos se declararon culpables y aceptaron la pena propuesta por el fiscal: 8 meses de prisión cada uno, con suspensión condicional de su ejecución por un período de prueba de 2 y 3 años. Regla general: una tarjeta de residencia original expedida a otra persona no da derecho de entrada; el control fronterizo compara la imagen y los datos, y usar un documento ajeno termina en denegación de entrada y en un proceso penal."
+    },
+    "uk": {
+      "title": "Чужа карта побиту на в'їзді з Литви: відмова у в'їзді та покарання по 8 місяців позбавлення волі умовно",
+      "summary": "Двом іноземцям, які скористалися документами інших осіб, відмовили у в'їзді до Польщі на пункті контролю в Будзиску на кордоні з Литвою – випливає з повідомлення Прикордонної служби (Straż Graniczna) від 30.11.2026. 28 листопада громадянин Судану в автобусі Вільнюс–Париж пред'явив грецький проїзний документ і грецьку карту побиту, але його зовнішність значно відрізнялася від зображення в документах. 30 листопада чоловік, який їхав до Варшави, пред'явив паспорт Коморських Островів і польську карту побиту; перевірка показала, що він є громадянином Гвінеї та скористався документами іншої особи. За даними Прикордонної служби, обидва визнали провину й погодилися на запропоноване прокурором покарання – по 8 місяців позбавлення волі з умовним відстроченням виконання на випробувальний строк 2 і 3 роки. Загальне правило: оригінальна карта побиту, видана іншій особі, не дає права на в'їзд – прикордонний контроль порівнює зображення й дані, а використання чужого документа закінчується відмовою у в'їзді та кримінальним провадженням."
+    },
+    "ru": {
+      "title": "Чужая карта побыту на въезде из Литвы: отказ во въезде и наказание по 8 месяцев лишения свободы условно",
+      "summary": "Двум иностранцам, воспользовавшимся документами других лиц, отказали во въезде в Польшу в пункте контроля в Будзиско на границе с Литвой – следует из сообщения Пограничной службы (Straż Graniczna) от 30.11.2026. 28 ноября гражданин Судана в автобусе Вильнюс–Париж предъявил греческий проездной документ и греческую карту побыту, однако его внешность значительно отличалась от изображения в документах. 30 ноября мужчина, ехавший в Варшаву, предъявил паспорт Коморских Островов и польскую карту побыту; проверка показала, что он является гражданином Гвинеи и воспользовался документами другого лица. По данным Пограничной службы, оба признали вину и согласились на предложенное прокурором наказание – по 8 месяцев лишения свободы с условной отсрочкой исполнения на испытательный срок 2 и 3 года. Общее правило: оригинальная карта побыту, выданная другому лицу, не даёт права на въезд – пограничный контроль сравнивает изображение и данные, а использование чужого документа заканчивается отказом во въезде и уголовным производством."
+    },
+    "fr": {
+      "title": "Carte de séjour d'autrui à la frontière lituanienne : refus d'entrée et peines de 8 mois de prison avec sursis",
+      "summary": "Deux étrangers qui ont utilisé les documents d'autres personnes se sont vu refuser l'entrée en Pologne au point de contrôle de Budzisko, à la frontière avec la Lituanie, selon un communiqué de la Garde-frontière (Straż Graniczna) du 30.11.2026. Le 28 novembre, un ressortissant du Soudan voyageant dans le bus Vilnius–Paris a présenté un document de voyage grec et une carte de séjour grecque, mais son apparence différait nettement de la photo des documents. Le 30 novembre, un homme se rendant à Varsovie a présenté un passeport des Comores et une carte de séjour polonaise ; la vérification a montré qu'il est ressortissant de Guinée et qu'il a utilisé les documents d'une autre personne. Selon la Garde-frontière, tous deux ont reconnu les faits et accepté la peine proposée par le procureur : 8 mois d'emprisonnement chacun avec sursis, pour une période d'épreuve de 2 et 3 ans. Règle générale : une carte de séjour originale délivrée à une autre personne ne donne aucun droit d'entrée – le contrôle frontalier compare la photo et les données, et l'usage du document d'autrui aboutit à un refus d'entrée et à des poursuites pénales."
+    }
+  }
+},
+{
+  "id": "2026-11-30-sg-balice-odmowa-wjazdu-limit-schengen-wpis",
+  "added": "2026-11-30",
+  "category": "Bezpieczeństwo",
+  "title": "Odmowa wjazdu w Krakowie-Balicach: wykorzystany okres pobytu w strefie Schengen, brak dokumentu podróży i wpis nakazujący odmowę wjazdu",
+  "summary": "Placówka Straży Granicznej w Krakowie-Balicach wydała decyzje o odmowie wjazdu trzem obywatelom Wielkiej Brytanii i obywatelowi Tunezji – wynika z komunikatu SG z 30.11.2026. Dwóch Brytyjczyków wykorzystało już dopuszczalny okres pobytu w strefie Schengen. 35-letni obywatel Wielkiej Brytanii nie miał dokumentu podróży uprawniającego do przekroczenia granicy. 45-letni obywatel Tunezji figurował w systemie informacyjnym z wpisem nakazującym odmowę wjazdu i pobytu. Reguła ogólna: zwolnienie z obowiązku wizowego nie oznacza nieograniczonego pobytu – kto wyczerpał dopuszczalny okres pobytu w strefie Schengen, nie ma ważnego dokumentu podróży albo figuruje we wpisie nakazującym odmowę wjazdu, zostanie zatrzymany na granicy.",
+  "source_name": "Straż Graniczna",
+  "author": "",
+  "url": "https://www.strazgraniczna.pl/pl/aktualnosci/16489,Czterech-cudzoziemcow-z-odmowa-wjazdu-na-lotnisku-w-Krakowie-Balicach.html",
+  "scope": "PL",
+  "t": {
+    "en": {
+      "title": "Refusal of entry at Kraków-Balice: Schengen stay period used up, no travel document and an entry-ban alert",
+      "summary": "The Border Guard (Straż Graniczna) post at Kraków-Balice issued refusal-of-entry decisions to three citizens of the United Kingdom and a citizen of Tunisia, according to a Border Guard statement of 30.11.2026. Two British citizens had already used up the permitted period of stay in the Schengen area. A 35-year-old UK citizen did not have a travel document entitling him to cross the border. A 45-year-old Tunisian citizen was listed in an information system with an alert ordering refusal of entry and stay. General rule: a visa exemption does not mean an unlimited stay – anyone who has exhausted the permitted period of stay in the Schengen area, lacks a valid travel document or is subject to an alert ordering refusal of entry will be stopped at the border."
+    },
+    "es": {
+      "title": "Denegación de entrada en Cracovia-Balice: período de estancia Schengen agotado, falta de documento de viaje y una alerta que ordena denegar la entrada",
+      "summary": "El puesto de la Guardia de Fronteras (Straż Graniczna) de Cracovia-Balice emitió decisiones de denegación de entrada a tres ciudadanos del Reino Unido y a un ciudadano de Túnez, según un comunicado de la Guardia de Fronteras del 30.11.2026. Dos británicos ya habían agotado el período de estancia permitido en el espacio Schengen. Un ciudadano del Reino Unido de 35 años no tenía un documento de viaje que le permitiera cruzar la frontera. Un ciudadano tunecino de 45 años figuraba en un sistema de información con una alerta que ordenaba denegarle la entrada y la estancia. Regla general: la exención de visado no significa una estancia ilimitada; quien haya agotado el período de estancia permitido en el espacio Schengen, no tenga un documento de viaje válido o figure en una alerta que ordena denegar la entrada será detenido en la frontera."
+    },
+    "uk": {
+      "title": "Відмова у в'їзді в Кракові-Балицях: вичерпаний строк перебування в Шенгені, відсутність проїзного документа та запис про відмову у в'їзді",
+      "summary": "Підрозділ Прикордонної служби (Straż Graniczna) у Кракові-Балицях видав рішення про відмову у в'їзді трьом громадянам Великої Британії та громадянину Тунісу – випливає з повідомлення Прикордонної служби від 30.11.2026. Двоє британців уже вичерпали допустимий строк перебування в Шенгенській зоні. 35-річний громадянин Великої Британії не мав проїзного документа, що дає право на перетин кордону. 45-річний громадянин Тунісу фігурував в інформаційній системі із записом, що зобов'язує відмовити йому у в'їзді та перебуванні. Загальне правило: звільнення від візового обов'язку не означає необмеженого перебування – хто вичерпав допустимий строк перебування в Шенгенській зоні, не має дійсного проїзного документа або фігурує в записі про відмову у в'їзді, буде зупинений на кордоні."
+    },
+    "ru": {
+      "title": "Отказ во въезде в Кракове-Балице: исчерпанный срок пребывания в Шенгене, отсутствие проездного документа и запись об отказе во въезде",
+      "summary": "Подразделение Пограничной службы (Straż Graniczna) в Кракове-Балице вынесло решения об отказе во въезде трём гражданам Великобритании и гражданину Туниса – следует из сообщения Пограничной службы от 30.11.2026. Двое британцев уже исчерпали допустимый срок пребывания в Шенгенской зоне. 35-летний гражданин Великобритании не имел проездного документа, дающего право на пересечение границы. 45-летний гражданин Туниса значился в информационной системе с записью, предписывающей отказ во въезде и пребывании. Общее правило: освобождение от визового режима не означает неограниченного пребывания – тот, кто исчерпал допустимый срок пребывания в Шенгенской зоне, не имеет действительного проездного документа или значится в записи об отказе во въезде, будет остановлен на границе."
+    },
+    "fr": {
+      "title": "Refus d'entrée à Cracovie-Balice : durée de séjour Schengen épuisée, absence de document de voyage et signalement imposant un refus d'entrée",
+      "summary": "Le poste de la Garde-frontière (Straż Graniczna) de Cracovie-Balice a rendu des décisions de refus d'entrée à l'encontre de trois ressortissants du Royaume-Uni et d'un ressortissant tunisien, selon un communiqué de la Garde-frontière du 30.11.2026. Deux Britanniques avaient déjà épuisé la durée de séjour autorisée dans l'espace Schengen. Un ressortissant britannique de 35 ans ne disposait pas d'un document de voyage l'autorisant à franchir la frontière. Un ressortissant tunisien de 45 ans figurait dans un système d'information avec un signalement imposant le refus d'entrée et de séjour. Règle générale : l'exemption de visa ne signifie pas un séjour illimité – quiconque a épuisé la durée de séjour autorisée dans l'espace Schengen, n'a pas de document de voyage valide ou fait l'objet d'un signalement imposant un refus d'entrée sera arrêté à la frontière."
+    }
+  }
+},
 {
   "id": "2026-11-28-przeglad-tygodnia",
   "added": "2026-11-28",
