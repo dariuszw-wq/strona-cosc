@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-04T07:15:02.326120+00:00",
+  "updated": "2026-12-04T09:00:00+01:00",
   "items": [
+{
+  "id": "2026-12-04-cosc-kontrola-pip-agencja-utrudnianie",
+  "added": "2026-12-04",
+  "category": "Rynek pracy",
+  "scope": "PL",
+  "source_name": "Centrum Obsługi Spraw Cudzoziemców (materiał własny)",
+  "author": "Dariusz Włodarczyk Kancelaria TRC",
+  "url": "artykul-kontrola-pip-agencja-utrudnianie.html",
+  "title": "Kontrola PIP w agencji zatrudnienia — kary i prawa pracownika",
+  "summary": "Kontrola PIP w agencji zatrudnienia: odpowiedzialność za utrudnianie czynności, zastrzeżenia do protokołu i praktyczne wskazówki dla cudzoziemca. Rozróżniamy obowiązki agencji i sytuację pracownika udzielającego informacji.",
+  "t": {
+    "en": {
+      "title": "PIP inspection at an employment agency — penalties and workers’ rights",
+      "summary": "PIP inspections at employment agencies: liability for obstruction, objections to inspection reports and practical advice for foreign workers. We distinguish the agency’s duties from the position of a worker providing information."
+    },
+    "es": {
+      "title": "Inspección de la PIP en una agencia — sanciones y derechos del trabajador",
+      "summary": "Inspecciones PIP en agencias de empleo: responsabilidad por obstaculizar, objeciones al acta y consejos para trabajadores extranjeros. Distinguimos las obligaciones de la agencia y la situación del trabajador que facilita información."
+    },
+    "uk": {
+      "title": "Перевірка PIP в агенції зайнятості — санкції та права працівника",
+      "summary": "Перевірки PIP в агенціях зайнятості: відповідальність за перешкоджання, заперечення до протоколу та поради іноземцям. Розмежовуємо обов’язки агенції та становище працівника, який надає інформацію."
+    },
+    "ru": {
+      "title": "Проверка PIP в агентстве занятости — санкции и права работника",
+      "summary": "Проверки PIP в агентствах занятости: ответственность за препятствия, возражения к протоколу и советы иностранцам. Разграничиваем обязанности агентства и положение работника, предоставляющего информацию."
+    },
+    "fr": {
+      "title": "Contrôle de la PIP en agence — sanctions et droits du travailleur",
+      "summary": "Contrôles PIP en agences d’emploi : responsabilité pour entrave, objections au procès-verbal et conseils aux étrangers. Nous distinguons les obligations de l’agence et la situation du travailleur qui fournit des informations."
+    }
+  }
+},
 {
   "id": "2026-12-04-sg-falszywa-wiza-odmowa-wjazdu-korczowa",
   "added": "2026-12-04",
