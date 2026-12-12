@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-10T09:03:56+01:00",
+  "updated": "2026-12-12T08:30:00+01:00",
   "items": [
+{
+  "id": "2026-12-12-sg-odmowa-pobytu-czasowego-decyzja-o-powrocie-3-lata",
+  "added": "2026-12-12",
+  "category": "Bezpieczeństwo",
+  "title": "Odmowa zezwolenia na pobyt czasowy, a potem decyzja o powrocie i 3-letni zakaz wjazdu do strefy Schengen",
+  "summary": "Decyzją zobowiązującą do powrotu i 3-letnim zakazem ponownego wjazdu do Polski oraz pozostałych państw strefy Schengen zakończyła się kontrola legalności pobytu obywatela Uzbekistanu przeprowadzona 9 grudnia 2026 r. przez Karpacki Oddział Straży Granicznej. Według SG cudzoziemiec wjechał do strefy Schengen w 2024 r. na podstawie chorwackiej wizy, która w dniu kontroli była już nieważna, i przebywał w Polsce bez dokumentu uprawniającego do pobytu; jego wniosek do Wojewody Małopolskiego o zezwolenie na pobyt czasowy zakończył się decyzją odmowną. Drugi obywatel Uzbekistanu wjechał do strefy Schengen przez Czechy na bułgarskiej wizie, kilka miesięcy przebywał w Bułgarii, a następnie przyjechał do Polski bez ważnego dokumentu uprawniającego do wjazdu – wobec niego również wydano decyzję zobowiązującą do powrotu. Reguła ogólna: odmowa zezwolenia na pobyt nie daje podstawy do dalszego pobytu, a wiza innego państwa Schengen nie uprawnia do pobytu w Polsce po upływie jej ważności.",
+  "source_name": "Straż Graniczna",
+  "author": "Dawid Siwicki",
+  "url": "https://www.strazgraniczna.pl/pl/aktualnosci/16536,Dwoch-obywateli-Uzbekistanu-zatrzymanych-za-nielegalny-pobyt-w-Polsce.html",
+  "scope": "PL",
+  "t": {
+    "en": {
+      "title": "Temporary residence permit refused, then a return decision and a 3-year Schengen entry ban",
+      "summary": "A check on the legality of stay of a citizen of Uzbekistan carried out on 9 December 2026 by the Karpacki Border Guard Unit ended with a return decision and a 3-year ban on re-entry to Poland and the other Schengen states. According to the Border Guard, the foreigner entered the Schengen area in 2024 on a Croatian visa, which was no longer valid at the time of the check, and stayed in Poland without a document entitling him to stay; his application to the Małopolski Voivode for a temporary residence permit ended with a refusal. A second citizen of Uzbekistan entered the Schengen area via Czechia on a Bulgarian visa, spent several months in Bulgaria and then came to Poland without a valid document entitling him to enter – a return decision was also issued against him. General rule: a refusal of a residence permit gives no basis for further stay, and a visa issued by another Schengen state does not entitle its holder to stay in Poland once it has expired."
+    },
+    "es": {
+      "title": "Denegación del permiso de residencia temporal y, después, decisión de retorno y prohibición de entrada en el espacio Schengen durante 3 años",
+      "summary": "Un control de la legalidad de la estancia de un ciudadano de Uzbekistán, realizado el 9 de diciembre de 2026 por la Unidad de los Cárpatos de la Guardia de Fronteras, terminó con una decisión de retorno y una prohibición de volver a entrar en Polonia y en los demás Estados Schengen durante 3 años. Según la Guardia de Fronteras, el extranjero entró en el espacio Schengen en 2024 con un visado croata, que ya no era válido en el momento del control, y permanecía en Polonia sin ningún documento que le autorizara a residir; su solicitud de permiso de residencia temporal presentada ante el Voivoda de Małopolska terminó con una decisión denegatoria. Un segundo ciudadano de Uzbekistán entró en el espacio Schengen a través de Chequia con un visado búlgaro, pasó varios meses en Bulgaria y después llegó a Polonia sin un documento válido que le autorizara a entrar; también se dictó contra él una decisión de retorno. Regla general: la denegación de un permiso de residencia no da base para seguir residiendo, y un visado de otro Estado Schengen no autoriza a permanecer en Polonia una vez expirado."
+    },
+    "uk": {
+      "title": "Відмова в дозволі на тимчасове проживання, а потім рішення про повернення і 3-річна заборона в'їзду до Шенгену",
+      "summary": "Перевірка законності перебування громадянина Узбекистану, проведена 9 грудня 2026 р. Карпатським відділом Прикордонної служби, завершилася рішенням про зобов'язання до повернення та 3-річною забороною повторного в'їзду до Польщі й інших держав Шенгенської зони. За даними Прикордонної служби, іноземець в'їхав до Шенгенської зони у 2024 р. на підставі хорватської візи, яка на момент перевірки вже була недійсною, і перебував у Польщі без документа, що дає право на перебування; його заява до Малопольського воєводи про дозвіл на тимчасове проживання завершилася рішенням про відмову. Другий громадянин Узбекистану в'їхав до Шенгенської зони через Чехію за болгарською візою, кілька місяців перебував у Болгарії, а потім приїхав до Польщі без чинного документа, що дає право на в'їзд, – щодо нього також видано рішення про зобов'язання до повернення. Загальне правило: відмова в дозволі на проживання не є підставою для подальшого перебування, а віза іншої держави Шенгену не дає права перебувати в Польщі після закінчення її строку дії."
+    },
+    "ru": {
+      "title": "Отказ в разрешении на временное пребывание, затем решение о возвращении и 3-летний запрет въезда в Шенген",
+      "summary": "Проверка законности пребывания гражданина Узбекистана, проведённая 9 декабря 2026 г. Карпатским отделом Пограничной службы, завершилась решением об обязательстве вернуться и 3-летним запретом повторного въезда в Польшу и другие государства Шенгенской зоны. По данным Пограничной службы, иностранец въехал в Шенгенскую зону в 2024 г. по хорватской визе, которая на момент проверки уже была недействительной, и находился в Польше без документа, дающего право на пребывание; его заявление к Малопольскому воеводе о разрешении на временное пребывание завершилось отказом. Второй гражданин Узбекистана въехал в Шенгенскую зону через Чехию по болгарской визе, несколько месяцев находился в Болгарии, а затем приехал в Польшу без действительного документа, дающего право на въезд, – в отношении него также вынесено решение об обязательстве вернуться. Общее правило: отказ в разрешении на пребывание не даёт основания для дальнейшего пребывания, а виза другого государства Шенгена не даёт права находиться в Польше после истечения её срока действия."
+    },
+    "fr": {
+      "title": "Refus du titre de séjour temporaire, puis décision de retour et interdiction d'entrée dans l'espace Schengen pendant 3 ans",
+      "summary": "Un contrôle de la régularité du séjour d'un ressortissant ouzbek, effectué le 9 décembre 2026 par l'Unité des Carpates des Gardes-frontières, s'est conclu par une décision de retour et une interdiction de revenir en Pologne et dans les autres États Schengen pendant 3 ans. Selon les Gardes-frontières, l'étranger était entré dans l'espace Schengen en 2024 avec un visa croate, qui n'était plus valable au moment du contrôle, et séjournait en Pologne sans document l'autorisant au séjour ; sa demande de titre de séjour temporaire déposée auprès du Voïvode de Petite-Pologne avait abouti à un refus. Un second ressortissant ouzbek était entré dans l'espace Schengen par la Tchéquie avec un visa bulgare, avait passé plusieurs mois en Bulgarie puis était venu en Pologne sans document valable l'autorisant à entrer – une décision de retour a également été prise à son égard. Règle générale : un refus de titre de séjour ne donne aucune base pour prolonger le séjour, et un visa d'un autre État Schengen n'autorise pas à rester en Pologne après son expiration."
+    }
+  }
+},
+{
+  "id": "2026-12-12-sg-warminsko-mazurski-283-przymusowe-powroty-2026",
+  "added": "2026-12-12",
+  "category": "Bezpieczeństwo",
+  "title": "283 cudzoziemców doprowadzonych do granicy w 2026 r.: decyzje powrotowe z rygorem natychmiastowej wykonalności za naruszenia prawa",
+  "summary": "Od początku 2026 r. do końca listopada funkcjonariusze Warmińsko-Mazurskiego Oddziału Straży Granicznej eskortowali na drogowe przejścia graniczne i lotniska 283 cudzoziemców, wobec których wydano decyzje powrotowe z rygorem natychmiastowej wykonalności – poinformował oddział 11 grudnia 2026 r. Najliczniejsze grupy stanowili obywatele Ukrainy, Gruzji, Mołdawii, Kolumbii i Białorusi. Jako przyczyny SG wskazuje naruszenia prawa, m.in. kradzieże, oszustwa internetowe, groźby karalne oraz wielokrotne kierowanie pojazdami pod wpływem alkoholu lub środków odurzających. Reguła ogólna: popełnianie czynów zabronionych w Polsce może skutkować decyzją o powrocie wykonywaną natychmiast i przymusowo, pod eskortą funkcjonariuszy.",
+  "source_name": "Straż Graniczna – Warmińsko-Mazurski Oddział",
+  "author": "Zespół Prasowy",
+  "url": "https://wm.strazgraniczna.pl/wm/aktualnosci/74970,Zlamali-prawo-wiec-opuscili-Polske.html",
+  "scope": "PL",
+  "t": {
+    "en": {
+      "title": "283 foreigners escorted to the border in 2026: immediately enforceable return decisions for breaking the law",
+      "summary": "From the beginning of 2026 to the end of November, officers of the Warmińsko-Mazurski Border Guard Unit escorted to road border crossings and airports 283 foreigners who had been issued return decisions with immediate enforceability, the unit reported on 11 December 2026. The largest groups were citizens of Ukraine, Georgia, Moldova, Colombia and Belarus. The Border Guard cites breaches of the law as the reasons, including thefts, online fraud, criminal threats and repeated driving under the influence of alcohol or drugs. General rule: committing prohibited acts in Poland may result in a return decision enforced immediately and by force, under officers' escort."
+    },
+    "es": {
+      "title": "283 extranjeros conducidos a la frontera en 2026: decisiones de retorno de ejecución inmediata por infringir la ley",
+      "summary": "Desde principios de 2026 hasta finales de noviembre, los agentes de la Unidad de Varmia y Masuria de la Guardia de Fronteras escoltaron hasta pasos fronterizos por carretera y aeropuertos a 283 extranjeros contra quienes se habían dictado decisiones de retorno con ejecución inmediata, informó la unidad el 11 de diciembre de 2026. Los grupos más numerosos fueron ciudadanos de Ucrania, Georgia, Moldavia, Colombia y Bielorrusia. Como causas, la Guardia de Fronteras señala infracciones de la ley, entre ellas robos, estafas por internet, amenazas punibles y la conducción reiterada bajo los efectos del alcohol o de estupefacientes. Regla general: cometer actos prohibidos en Polonia puede dar lugar a una decisión de retorno ejecutada de inmediato y de forma forzosa, bajo escolta de agentes."
+    },
+    "uk": {
+      "title": "283 іноземців доправлено до кордону у 2026 р.: рішення про повернення з негайним виконанням за порушення закону",
+      "summary": "З початку 2026 р. до кінця листопада співробітники Вармінсько-Мазурського відділу Прикордонної служби супроводили до автомобільних пунктів пропуску та аеропортів 283 іноземців, щодо яких видано рішення про повернення з негайним виконанням, – повідомив відділ 11 грудня 2026 р. Найчисельнішими групами були громадяни України, Грузії, Молдови, Колумбії та Білорусі. Як причини Прикордонна служба називає порушення закону, зокрема крадіжки, інтернет-шахрайство, погрози, що караються законом, та неодноразове керування транспортними засобами в стані алкогольного або наркотичного сп'яніння. Загальне правило: вчинення заборонених діянь у Польщі може призвести до рішення про повернення, яке виконується негайно і примусово, під конвоєм співробітників."
+    },
+    "ru": {
+      "title": "283 иностранца доставлены к границе в 2026 г.: решения о возвращении с немедленным исполнением за нарушение закона",
+      "summary": "С начала 2026 г. до конца ноября сотрудники Варминско-Мазурского отдела Пограничной службы сопроводили к автомобильным пунктам пропуска и в аэропорты 283 иностранцев, в отношении которых были вынесены решения о возвращении с немедленным исполнением, – сообщил отдел 11 декабря 2026 г. Самыми многочисленными группами были граждане Украины, Грузии, Молдовы, Колумбии и Беларуси. В качестве причин Пограничная служба указывает нарушения закона, в том числе кражи, интернет-мошенничество, угрозы, наказуемые по закону, и неоднократное управление транспортными средствами в состоянии алкогольного или наркотического опьянения. Общее правило: совершение запрещённых деяний в Польше может повлечь решение о возвращении, исполняемое немедленно и принудительно, под конвоем сотрудников."
+    },
+    "fr": {
+      "title": "283 étrangers reconduits à la frontière en 2026 : décisions de retour exécutoires immédiatement pour infractions à la loi",
+      "summary": "Du début de l'année 2026 à la fin novembre, les agents de l'Unité de Varmie-Mazurie des Gardes-frontières ont escorté vers les points de passage routiers et les aéroports 283 étrangers ayant fait l'objet de décisions de retour assorties de l'exécution immédiate, a indiqué l'unité le 11 décembre 2026. Les groupes les plus nombreux étaient des ressortissants d'Ukraine, de Géorgie, de Moldavie, de Colombie et du Bélarus. Les Gardes-frontières citent comme motifs des infractions à la loi, notamment des vols, des escroqueries en ligne, des menaces punissables et la conduite répétée sous l'influence de l'alcool ou de stupéfiants. Règle générale : commettre des actes interdits en Pologne peut entraîner une décision de retour exécutée immédiatement et par la contrainte, sous l'escorte des agents."
+    }
+  }
+},
 {
   "id": "2026-12-10-rm-projekt-milczace-zakonczenie-pobyt-czasowy-60-dni",
   "added": "2026-12-10",
