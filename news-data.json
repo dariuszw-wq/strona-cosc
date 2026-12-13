@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-12T12:00:00+01:00",
+  "updated": "2026-12-13T08:30:00+01:00",
   "items": [
+{
+  "id": "2026-12-13-gus-cudzoziemcy-praca-czerwiec-2026-1182-tys",
+  "added": "2026-12-13",
+  "category": "Rynek pracy",
+  "title": "GUS: 1 182,8 tys. cudzoziemców wykonywało pracę w Polsce na koniec czerwca 2026 r.",
+  "summary": "Według informacji sygnalnej GUS z 8.12.2026 r. na 30 czerwca 2026 r. pracę w Polsce wykonywało 1 182,8 tys. cudzoziemców – o 7,6% (83,3 tys. osób) więcej niż rok wcześniej i o 2,6% więcej niż na koniec marca 2026 r. Obywatele Ukrainy stanowili 68,1% (805,0 tys. osób), a kobiety 40,4%. 38,5% cudzoziemców (455,5 tys.) wykonywało wyłącznie umowy zlecenia i pokrewne. Dane nie obejmują umów o dzieło, pomocników rolnika ani uczniów i studentów do 26. roku życia. GUS zapowiada, że od danych za czerwiec 2026 r. publikacja będzie ukazywać się kwartalnie (za marzec, czerwiec, wrzesień i grudzień).",
+  "source_name": "Główny Urząd Statystyczny",
+  "author": "Urząd Statystyczny w Bydgoszczy",
+  "url": "https://stat.gov.pl/statystyki-eksperymentalne/kapital-ludzki/cudzoziemcy-wykonujacy-prace-w-polsce-w-czerwcu-2026-r-,15,42.html",
+  "scope": "PL",
+  "t": {
+    "en": {
+      "title": "GUS: 1,182.8 thousand foreigners were performing work in Poland at the end of June 2026",
+      "summary": "According to the GUS flash release of 8.12.2026, as of 30 June 2026 1,182.8 thousand foreigners were performing work in Poland – 7.6% (83.3 thousand people) more than a year earlier and 2.6% more than at the end of March 2026. Citizens of Ukraine accounted for 68.1% (805.0 thousand people) and women for 40.4%. 38.5% of foreigners (455.5 thousand) worked exclusively under mandate contracts and similar contracts. The data do not cover contracts for specific work, farmer's helpers, or pupils and students under 26. GUS announced that from the June 2026 data onwards the release will be published quarterly (for March, June, September and December)."
+    },
+    "es": {
+      "title": "GUS: 1.182,8 mil extranjeros realizaban trabajo en Polonia a finales de junio de 2026",
+      "summary": "Según la información de la GUS del 8.12.2026, a 30 de junio de 2026 realizaban trabajo en Polonia 1.182,8 mil extranjeros, un 7,6% (83,3 mil personas) más que un año antes y un 2,6% más que a finales de marzo de 2026. Los ciudadanos de Ucrania representaban el 68,1% (805,0 mil personas) y las mujeres el 40,4%. El 38,5% de los extranjeros (455,5 mil) trabajaba exclusivamente con contratos de mandato y similares. Los datos no incluyen los contratos de obra, a los ayudantes agrícolas ni a alumnos y estudiantes menores de 26 años. La GUS anunció que, a partir de los datos de junio de 2026, la publicación será trimestral (marzo, junio, septiembre y diciembre)."
+    },
+    "uk": {
+      "title": "GUS: на кінець червня 2026 р. в Польщі працювали 1 182,8 тис. іноземців",
+      "summary": "Згідно з сигнальною інформацією GUS від 8.12.2026 р., станом на 30 червня 2026 р. роботу в Польщі виконували 1 182,8 тис. іноземців – на 7,6% (83,3 тис. осіб) більше, ніж роком раніше, і на 2,6% більше, ніж наприкінці березня 2026 р. Громадяни України становили 68,1% (805,0 тис. осіб), жінки – 40,4%. 38,5% іноземців (455,5 тис.) працювали виключно за договорами доручення та подібними. Дані не охоплюють договорів підряду (umowy o dzieło), помічників фермера, а також учнів і студентів до 26 років. GUS повідомив, що починаючи з даних за червень 2026 р. публікація виходитиме щокварталу (за березень, червень, вересень і грудень)."
+    },
+    "ru": {
+      "title": "GUS: на конец июня 2026 г. в Польше работали 1 182,8 тыс. иностранцев",
+      "summary": "Согласно сигнальной информации GUS от 8.12.2026 г., по состоянию на 30 июня 2026 г. работу в Польше выполняли 1 182,8 тыс. иностранцев – на 7,6% (83,3 тыс. человек) больше, чем годом ранее, и на 2,6% больше, чем в конце марта 2026 г. Граждане Украины составляли 68,1% (805,0 тыс. человек), женщины – 40,4%. 38,5% иностранцев (455,5 тыс.) работали исключительно по договорам поручения и аналогичным договорам. Данные не охватывают договоры подряда (umowy o dzieło), помощников фермера, а также учащихся и студентов до 26 лет. GUS сообщил, что начиная с данных за июнь 2026 г. публикация будет выходить ежеквартально (за март, июнь, сентябрь и декабрь)."
+    },
+    "fr": {
+      "title": "GUS : 1 182,8 milliers d'étrangers exerçaient un travail en Pologne fin juin 2026",
+      "summary": "Selon la note de la GUS du 8.12.2026, au 30 juin 2026, 1 182,8 milliers d'étrangers exerçaient un travail en Pologne, soit 7,6 % (83,3 milliers de personnes) de plus qu'un an plus tôt et 2,6 % de plus qu'à fin mars 2026. Les citoyens ukrainiens représentaient 68,1 % (805,0 milliers de personnes) et les femmes 40,4 %. 38,5 % des étrangers (455,5 milliers) travaillaient exclusivement dans le cadre de contrats de mandat et assimilés. Les données ne couvrent pas les contrats d'ouvrage, les aides agricoles ni les élèves et étudiants de moins de 26 ans. La GUS annonce qu'à partir des données de juin 2026 la publication sera trimestrielle (mars, juin, septembre et décembre)."
+    }
+  }
+},
 {
   "id": "2026-12-12-przeglad-tygodnia",
   "added": "2026-12-12",
