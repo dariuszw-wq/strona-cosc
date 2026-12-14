@@ -1,4 +1,180 @@
 {
+ "2026-08-31-bezpieczny-przewoz-lotnisko-chopina": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o kontroli kierowców aplikacji przewozowych",
+  "description": "Czterech posługiwało się nieważnymi wizami innych państw, a mimo to złożyło wnioski pobytowe. Wniosek nie sanuje wcześniejszego nielegalnego pobytu.",
+  "h1": "Kontrole kierowców aplikacji przy Lotnisku Chopina — pięciu z zakazem wjazdu",
+  "lead": "Straż Graniczna i Komenda Stołeczna Policji sprawdziły legalność pobytu kierowców świadczących przewóz osób przez aplikacje mobilne w rejonie warszawskiego Lotniska Chopina.",
+  "nota_zrodlo": "Liczbę zatrzymanych, rodzaj posiadanych dokumentów i wymiar orzeczonych zakazów podano za komunikatem Straży Granicznej.",
+  "powiazane": [
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ],
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ],
+   [
+    "artykul-rodzaje-zezwolen-na-prace-2026.html",
+    "Rodzaje zezwoleń na pracę w 2026 r."
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Co ustalono",
+    "html": "<p>Zatrzymano <strong>pięciu cudzoziemców</strong>: dwóch obywateli Uzbekistanu oraz po jednym obywatelu Tadżykistanu, Turkmenistanu i Gruzji.</p>\n<p><strong>Czterech posługiwało się unieważnionymi lub nieważnymi czasowo wizami łotewskimi i bułgarskimi</strong>, a mimo to <strong>złożyło u wojewodów wnioski o zezwolenie na pobyt czasowy</strong> — przebywając w Polsce nielegalnie.</p>\n<p>Wobec wszystkich wszczęto postępowania o zobowiązanie do powrotu; w trzech sprawach zapadły decyzje z zakazem ponownego wjazdu do Polski i pozostałych państw strefy Schengen <strong>od 18 miesięcy do 3 lat</strong>.</p>"
+   },
+   {
+    "h2": "Wniosek nie sanuje wcześniejszego pobytu",
+    "html": "<p>Sprawa pokazuje regułę, która powtarza się w kolejnych komunikatach: <strong>samo złożenie wniosku pobytowego nie sanuje wcześniejszego nielegalnego pobytu ani nie uprawnia do wykonywania pracy</strong>.</p>\n<p>To dwa odrębne nieporozumienia i oba wystąpiły tu naraz.</p>\n<p><strong>Pierwsze:</strong> wniosek przedłuża legalny pobyt tylko wtedy, gdy w chwili złożenia taki pobyt istniał. Przy nieważnej wizie nie było czego przedłużać.</p>\n<p><strong>Drugie:</strong> nawet gdyby wniosek był złożony skutecznie, <strong>sam w sobie nie daje prawa do pracy</strong>. To odrębne uprawnienie, wymagające odrębnej podstawy.</p>"
+   },
+   {
+    "h2": "Wiza innego państwa a pobyt w Polsce",
+    "html": "<p>Warto zwrócić uwagę na dokumenty, którymi się posługiwano: <strong>wizy łotewskie i bułgarskie</strong>, w dodatku unieważnione lub nieważne czasowo.</p>\n<p>Wiza krajowa wydana przez inne państwo uprawnia przede wszystkim do pobytu <strong>w państwie, które ją wydało</strong>. Przemieszczanie się po strefie podlega odrębnym, ograniczonym zasadom i nie daje prawa do osiedlenia się ani pracy w innym państwie. A wiza unieważniona nie daje już nic.</p>\n<p>Dla osób pracujących jako kierowcy aplikacji przewozowych dochodzi jeszcze jedna okoliczność: <strong>ta branża jest kontrolowana regularnie i wspólnie przez kilka służb</strong>, bez zapowiedzi i bez udziału pośrednika. Status pobytowy i uprawnienie do pracy sprawdza się tam tak samo jak w zakładzie produkcyjnym — tylko że na ulicy.</p>\n<p>Jeżeli pracujesz w tym modelu, upewnij się, że masz <strong>ważną podstawę pobytu</strong> i <strong>odrębną podstawę do pracy</strong>. Platforma przewozowa nie weryfikuje tego za Ciebie.</p>"
+   }
+  ],
+  "title_seo": "Kontrole kierowców aplikacji: pięć zatrzymań | COSC"
+ },
+ "2026-09-01-sg-ees-koniec-stempli-w-paszportach": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o elektronicznej rejestracji wjazdów zamiast stempli",
+  "description": "Po uruchomieniu systemu Entry/Exit zaprzestano stemplowania paszportów. Próba poprawiania historii wjazdów jest nieskuteczna i karalna.",
+  "h1": "EES zastąpił stemple w paszportach — czas pobytu liczy rejestr elektroniczny",
+  "lead": "Po pełnym uruchomieniu systemu Entry/Exit zaprzestano stemplowania paszportów cudzoziemców objętych tą procedurą. Wjazdy i wyjazdy są rejestrowane elektronicznie.",
+  "nota_zrodlo": "Informację o zaprzestaniu stemplowania i okoliczności sprawy z Medyki podano za komunikatem Straży Granicznej.",
+  "powiazane": [
+   [
+    "artykul-zaswiadczenie-zamiast-stempla.html",
+    "Zaświadczenie zamiast stempla w paszporcie"
+   ],
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ],
+   [
+    "artykul-checklista-dokumentow-kontrola.html",
+    "Checklista dokumentów na kontrolę"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Co się zmieniło",
+    "html": "<p>System EES został w pełni uruchomiony w <strong>kwietniu 2026 r.</strong> Od tego czasu wjazdy i wyjazdy <strong>rejestruje się elektronicznie</strong>, a paszportów objętych tą procedurą się nie stempluje.</p>\n<p>Skutkiem jest wyraźny <strong>spadek liczby fałszowanych stempli</strong> kontroli granicznej — po prostu przestały mieć znaczenie.</p>\n<p>Próby wciąż są jednak wykrywane. <strong>29 sierpnia 2026 r.</strong> na przejściu w Medyce w paszporcie 41-letniej obywatelki Ukrainy ujawniono <strong>cztery podrobione odbitki węgierskich stempli</strong>. Kobieta dobrowolnie poddała się karze <strong>6 miesięcy pozbawienia wolności w zawieszeniu na rok</strong>.</p>"
+   },
+   {
+    "h2": "Skąd organ wie, ile dni spędziłeś w strefie",
+    "html": "<p>To jest najważniejsza konsekwencja praktyczna. <strong>Czas pobytu w strefie Schengen liczy się dziś z rejestru elektronicznego, a nie z pieczątek w dokumencie.</strong></p>\n<p>Oznacza to, że przy kontroli funkcjonariusz nie przegląda stron paszportu, tylko odczytuje <strong>pełną historię wjazdów i wyjazdów</strong> ze wszystkich państw strefy. Zapis obejmuje daty, przejścia i dane biometryczne.</p>\n<p>Dla osób korzystających z ruchu bezwizowego ma to podwójny skutek. <strong>Niekorzystny</strong>: przekroczenia limitu 90/180 ujawniają się automatycznie i bez wyjątku. <strong>Korzystny</strong>: nie da się już podważyć Twojego pobytu z powodu nieczytelnej albo brakującej pieczątki.</p>"
+   },
+   {
+    "h2": "Co z tego wynika",
+    "html": "<p><strong>Próba „poprawiania” historii wjazdów jest nie tylko nieskuteczna, ale i karalna.</strong> Sprawa z Medyki pokazuje wymiar: sześć miesięcy w zawieszeniu za cztery odbitki — a do tego skutek pobytowy, bo posłużenie się podrobionym dokumentem jest przesłanką postępowania powrotowego.</p>\n<p>Dwie praktyczne wskazówki na nowy stan rzeczy:</p>\n<p><strong>Licz dni samodzielnie.</strong> Skoro rejestr jest pełny i automatyczny, jedynym zabezpieczeniem jest własna kontrola limitu. Komisja Europejska udostępnia bezpłatny kalkulator.</p>\n<p><strong>Brak stempla nie oznacza, że wjazd nie został odnotowany.</strong> Zdarza się, że podróżni szukają pieczątki i niepokoją się jej brakiem. Przy EES to norma — wjazd jest w systemie.</p>\n<p>Jeżeli uważasz, że rejestr zawiera błąd co do Twojego wjazdu lub wyjazdu, masz prawo żądać sprostowania danych. To droga administracyjna, nie sprawa do załatwienia przy szlabanie.</p>"
+   }
+  ],
+  "title_seo": "EES zastąpił stemple: czas liczy się z rejestru | COSC"
+ },
+ "2026-09-01-sg-nielegalne-zatrudnienie-restauracja-poznan": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o kontroli legalności zatrudnienia w restauracji",
+  "description": "Troje obywateli Wietnamu pracowało bez zezwoleń i bez umów. Kontrola w gastronomii kończy się dwustronnie.",
+  "h1": "Mandat 9 tys. zł dla restauratora i procedury powrotowe wobec trojga pracowników",
+  "lead": "Funkcjonariusze Placówki SG w Poznaniu-Ławicy ustalili, że troje obywateli Wietnamu pracowało w poznańskiej restauracji bez wymaganych zezwoleń i bez zawartych umów.",
+  "nota_zrodlo": "Wysokość mandatu, ustalenia kontroli i zakres wszczętych postępowań podano za komunikatem Straży Granicznej.",
+  "powiazane": [
+   [
+    "artykul-obowiazek-umowy-i-sankcje-2026.html",
+    "Obowiązek pisemnej umowy i sankcje"
+   ],
+   [
+    "artykul-rodzaje-zezwolen-na-prace-2026.html",
+    "Rodzaje zezwoleń na pracę w 2026 r."
+   ],
+   [
+    "artykul-nielegalne-zatrudnienie-kary.html",
+    "Kary za nielegalne zatrudnienie cudzoziemca"
+   ],
+   [
+    "artykul-checklista-dokumentow-kontrola.html",
+    "Checklista dokumentów na kontrolę"
+   ],
+   [
+    "artykul-czy-cudzoziemiec-podlega-zus.html",
+    "Czy cudzoziemiec podlega ZUS"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Skutki po obu stronach",
+    "html": "<p>Właściciel lokalu został ukarany <strong>mandatem w wysokości 9 tys. zł</strong>. Straż Graniczna przypomina, że za nielegalne powierzenie pracy cudzoziemcowi grozi grzywna sięgająca <strong>50 tys. zł</strong>.</p>\n<p>Konsekwencje objęły także samych pracowników — wobec całej trójki wszczęto <strong>postępowania w sprawie zobowiązania do powrotu</strong> do kraju pochodzenia.</p>\n<p>Sprawa pokazuje, że <strong>kontrola w gastronomii kończy się dwustronnie</strong>: sankcją finansową dla pracodawcy i utratą prawa pobytu przez cudzoziemca.</p>"
+   },
+   {
+    "h2": "Dwa uchybienia, nie jedno",
+    "html": "<p>Warto zauważyć, że stwierdzono <strong>dwa odrębne naruszenia</strong>: brak wymaganych zezwoleń <strong>oraz</strong> brak zawartych umów.</p>\n<p>Obowiązek zawarcia umowy na piśmie <strong>przed dopuszczeniem do pracy</strong> to samodzielna przesłanka odpowiedzialności. Nawet przy ważnym zezwoleniu jego pominięcie jest naruszeniem — a dokument podpisany po kontroli tego nie naprawia.</p>\n<p>Gastronomia jest w tych kontrolach obecna regularnie, obok budownictwa, przetwórstwa i transportu. Wspólna cecha: duża rotacja pracowników i krótkie zatrudnienia, przy których formalności bywają odkładane „na później”.</p>"
+   },
+   {
+    "h2": "Asymetria skutków",
+    "html": "<p>Proporcje w tej sprawie są pouczające. <strong>Pracodawca</strong> zapłacił 9 tys. zł i prowadzi lokal dalej. <strong>Troje pracowników</strong> stanęło wobec postępowania, którego skutkiem jest opuszczenie Polski i prawdopodobnie zakaz wjazdu do całej strefy Schengen.</p>\n<p>To jest powód, dla którego cudzoziemiec nie powinien traktować formalności jako „sprawy pracodawcy”. Formalnie rzeczywiście obciążają one podmiot powierzający pracę — ale <strong>najcięższe skutki ponosi pracownik</strong>.</p>\n<p>Trzy rzeczy do sprawdzenia przed podjęciem pracy, zwłaszcza w branży o dużej rotacji: <strong>czy zezwolenie lub oświadczenie istnieje</strong> i czy widziałeś ten dokument, <strong>czy wskazuje tego pracodawcę i to stanowisko</strong>, oraz <strong>czy umowa została zawarta na piśmie przed pierwszym dniem pracy</strong>.</p>\n<p>Brak któregokolwiek z tych elementów to sygnał, żeby nie rozpoczynać pracy do czasu wyjaśnienia — a nie powód do zaufania zapewnieniom, że „wszystko będzie załatwione”.</p>"
+   }
+  ],
+  "title_seo": "Mandat 9 tys. zł dla restauratora i trzy powroty | COSC"
+ },
+ "2026-09-06-interoperacyjnosc-ees-etias-sis-wdrozenie-pl": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o interoperacyjności systemów informacyjnych UE",
+  "description": "Dane z sześciu systemów przeszukiwane jednym zapytaniem, tożsamość weryfikowana biometrycznie. Spójność danych we wnioskach nabiera znaczenia.",
+  "h1": "Polska łączy bazy migracyjne — EES, VIS, ETIAS, SIS i Eurodac w jednym wyszukiwaniu",
+  "lead": "Straż Graniczna poinformowała o pracach nad uruchomieniem komponentów interoperacyjności wielkoskalowych systemów informatycznych Unii Europejskiej.",
+  "nota_zrodlo": "Zakres prac, nazwy komponentów i podstawę prawną podano za komunikatem Straży Granicznej.",
+  "powiazane": [
+   [
+    "artykul-zaswiadczenie-zamiast-stempla.html",
+    "Zaświadczenie zamiast stempla w paszporcie"
+   ],
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ],
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Co się łączy",
+    "html": "<p>Dla cudzoziemca oznacza to, że dane z sześciu systemów — <strong>Systemu Wjazdu/Wyjazdu (EES)</strong>, <strong>Wizowego Systemu Informacyjnego (VIS)</strong>, <strong>ETIAS</strong>, <strong>Eurodac</strong>, <strong>SIS</strong> i <strong>ECRIS-TCN</strong> — będą przeszukiwane <strong>jednym zapytaniem</strong> przez Europejski Portal Wyszukiwania (ESP).</p>\n<p>Tożsamość będzie weryfikowana <strong>biometrycznie</strong> (sBMS) i porównywana we <strong>wspólnym repozytorium</strong> (CIR) z <strong>Detektorem Wielokrotnych Tożsamości</strong> (MID).</p>\n<p>Prace koordynuje Komenda Główna SG we współpracy z MSWiA, MSZ, Ministerstwem Sprawiedliwości, Policją i Urzędem do Spraw Cudzoziemców; testy prowadzone są z agencją eu-LISA. Podstawą są rozporządzenia Parlamentu Europejskiego i Rady (UE) <strong>2019/817 i 2019/818</strong>.</p>"
+   },
+   {
+    "h2": "Co robi Detektor Wielokrotnych Tożsamości",
+    "html": "<p>To komponent, który zasługuje na osobne wyjaśnienie, bo ma największe znaczenie praktyczne.</p>\n<p>MID porównuje dane osobowe powiązane z <strong>tymi samymi danymi biometrycznymi</strong> w różnych systemach. Jeżeli ta sama osoba figuruje pod różnymi imionami, datami urodzenia albo obywatelstwami, system <strong>sygnalizuje rozbieżność automatycznie</strong>.</p>\n<p>Dotąd wykrycie takiej sytuacji wymagało, by ktoś zestawił dane ręcznie — przy sześciu odrębnych bazach zdarzało się to rzadko. Po uruchomieniu interoperacyjności dzieje się to przy każdym zapytaniu.</p>"
+   },
+   {
+    "h2": "Spójność danych jako kwestia bezpieczeństwa",
+    "html": "<p>Praktyczny skutek: <strong>rozbieżności między danymi podanymi w różnych postępowaniach — wizowym, pobytowym i azylowym — będą wychwytywane automatycznie</strong>. Spójność danych we wnioskach staje się kwestią bezpieczeństwa prawnego.</p>\n<p>Nie chodzi wyłącznie o świadome podawanie nieprawdy. Najczęstsze źródła rozbieżności są prozaiczne:</p>\n<p><strong>Różna transliteracja imienia i nazwiska</strong> z alfabetu niełacińskiego — ta sama osoba zapisana inaczej w wizie, inaczej we wniosku pobytowym.<br>\n<strong>Różna kolejność imion</strong> albo pominięcie drugiego imienia.<br>\n<strong>Rozbieżna data urodzenia</strong> przy dokumentach z państw, gdzie podaje się sam rok.</p>\n<p>Co warto zrobić: trzymaj się <strong>jednej, konsekwentnej pisowni</strong> we wszystkich postępowaniach — tej z paszportu, w polu przeznaczonym do odczytu maszynowego. Jeżeli w Twoich dokumentach figurują już różne warianty, wyjaśnij to z własnej inicjatywy, a nie dopiero wtedy, gdy system zasygnalizuje rozbieżność.</p>"
+   }
+  ],
+  "title_seo": "Jedno zapytanie do sześciu baz migracyjnych UE | COSC"
+ },
  "2026-09-06-wniosek-po-terminie-nie-legalizuje-pobytu": {
   "alt": "Ilustracja redakcyjna COSC do wiadomości o spóźnionym wniosku pobytowym",
   "description": "Ochronę daje wyłącznie wniosek złożony w okresie legalnego pobytu. Spóźniony nie przywraca legalności wstecz.",
