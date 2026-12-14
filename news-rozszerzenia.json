@@ -1,4 +1,48 @@
 {
+ "2026-10-07-udsc-mos-subkonta-dzieci": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o zakładaniu subkont dzieci w portalu MOS",
+  "description": "Bez wcześniej założonego subkonta nie da się złożyć wniosku w imieniu dziecka. Instrukcja krok po kroku i co zrobić przed terminem.",
+  "h1": "MOS — wniosek o pobyt dla dziecka lub podopiecznego wymaga subkonta",
+  "lead": "Urząd do Spraw Cudzoziemców przypomina, że złożenie w Module Obsługi Spraw wniosku o zezwolenie na pobyt dla dziecka lub podopiecznego wymaga wcześniejszego utworzenia dla niego subkonta.",
+  "nota_zrodlo": "Ścieżkę zakładania subkonta podano za komunikatem Urzędu do Spraw Cudzoziemców z 7 października 2026 r.",
+  "powiazane": [
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ],
+   [
+    "artykul-profil-zaufany-cudzoziemiec.html",
+    "Profil zaufany dla cudzoziemca"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-800-plus-cudzoziemiec-aktywnosc-zawodowa.html",
+    "800+ a aktywność zawodowa cudzoziemca"
+   ],
+   [
+    "artykul-brak-wezwania-z-urzedu-karta-pobytu.html",
+    "Brak wezwania z urzędu w sprawie karty pobytu"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Jak założyć subkonto",
+    "html": "<p>Po zalogowaniu do MOS należy wejść w <strong>„Moje konto” → „Dane osobowe”</strong> i przy sekcji kont dzieci/podopiecznych wybrać <strong>„Dodaj konto”</strong>.</p>\n<p>Dopiero po założeniu subkonta można złożyć wniosek w imieniu dziecka lub podopiecznego.</p>"
+   },
+   {
+    "h2": "Dlaczego to ma znaczenie przy terminach",
+    "html": "<p>Z pozoru to drobiazg techniczny. W praktyce potrafi kosztować legalny pobyt dziecka.</p>\n<p>Wniosek o pobyt czasowy trzeba złożyć <strong>najpóźniej w ostatnim dniu legalnego pobytu</strong>. Jeżeli rodzic siada do komputera tego dnia i dopiero wtedy odkrywa, że musi najpierw założyć subkonto, może nie zdążyć — a założenie konta i uzupełnienie danych dziecka to osobne czynności.</p>\n<p>Co istotne, <strong>przepis o awarii systemu tu nie pomoże</strong>. Chroni on przed niedostępnością MOS, a nie przed brakiem przygotowanego konta po stronie użytkownika.</p>"
+   },
+   {
+    "h2": "Co zrobić zawczasu",
+    "html": "<p>Praktyczna kolejność dla rodzica lub opiekuna, który planuje wnioski dla całej rodziny:</p>\n<p><strong>1.</strong> Załóż subkonta dla wszystkich dzieci i podopiecznych <strong>zanim</strong> zaczniesz przygotowywać wnioski — nie w dniu składania.<br>\n<strong>2.</strong> Sprawdź, czy dane w subkoncie zgadzają się z dokumentem podróży dziecka — imiona i nazwisko w tej samej pisowni co w paszporcie.<br>\n<strong>3.</strong> Przygotuj dokumenty dziecka (paszport, akt urodzenia, dokumenty potwierdzające opiekę) w formie, którą da się załączyć.<br>\n<strong>4.</strong> Dopiero wtedy wypełniaj wnioski.</p>\n<p>Uwaga przy opiece prawnej innej niż rodzicielska: urząd będzie oczekiwał dokumentu potwierdzającego umocowanie do działania w imieniu podopiecznego. Jego zdobycie bywa czasochłonne — to kolejny powód, żeby nie zostawiać tego na ostatnie dni.</p>"
+   }
+  ],
+  "title_seo": "MOS: wniosek dla dziecka wymaga subkonta | COSC"
+ },
  "2026-10-27-projekt-ud491-obywatelstwo-b2-test-obywatelski": {
   "alt": "Ilustracja redakcyjna COSC do wiadomości o projekcie zmian w ustawie o obywatelstwie polskim",
   "description": "MSWiA planuje zaostrzyć wymogi uznania za obywatela: B2 zamiast B1, test obywatelski, minimalny dochód i tytuł prawny do lokalu.",
@@ -87,6 +131,50 @@
   ],
   "title_seo": "Senat wniósł 6 poprawek do ustawy o Frontexie | COSC"
  },
+ "2026-10-28-tunezyjczyk-falszywe-czeskie-dokumenty-strzezony-osrodek-powrot": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o podrobionych dokumentach tożsamości innego państwa UE",
+  "description": "Podrobiony czeski paszport kupiony za 5 tys. euro. Prawo pobytu obywatela UE przysługuje wyłącznie osobie faktycznie mającej to obywatelstwo.",
+  "h1": "Podszycie się pod obywatela UE — strzeżony ośrodek i przymusowy powrót",
+  "lead": "Kontrola w Krośnie ujawniła podrobione czeskie dokumenty z numerami należącymi do innych osób. Mężczyzna trafił do strzeżonego ośrodka, a wobec niego podjęto czynności zmierzające do przymusowego powrotu.",
+  "nota_zrodlo": "Okoliczności kontroli, treść zarzutu i ustalenia co do obywatelstwa podano za komunikatem Straży Granicznej z 28 października 2026 r.",
+  "powiazane": [
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ],
+   [
+    "artykul-falszywe-oferty-pracy-cudzoziemcy.html",
+    "Fałszywe oferty pracy dla cudzoziemców"
+   ],
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ],
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Co ustalono",
+    "html": "<p>Kontrolę przeprowadziła <strong>26 października</strong> w Krośnie Placówka SG w Sanoku. 38-letni mężczyzna przedstawił <strong>czeski paszport i dowód osobisty podrobione na wzór oryginałów</strong>, z numerami należącymi do innych osób.</p>\n<p>Przyznał, że <strong>kupił je za 5 tys. euro</strong>. Ustalono, że jest obywatelem Tunezji.</p>\n<p>W weryfikacji uczestniczyły Podkarpacki Urząd Wojewódzki w Rzeszowie i Wydział ds. Cudzoziemców Bieszczadzkiego Oddziału SG. Mężczyzna usłyszał zarzut posłużenia się fałszywymi dokumentami, przyznał się i dobrowolnie poddał karze. Według SG do Europy dotarł nielegalnie w 2009 r. i <strong>nigdy nie ubiegał się o ochronę międzynarodową</strong>.</p>"
+   },
+   {
+    "h2": "Status obywatela UE nie jest do kupienia",
+    "html": "<p>Mechanizm, który tu zawiódł, opiera się na prostym nieporozumieniu. Prawo pobytu obywatela UE wygląda na przywiązane do <em>dokumentu</em>. W rzeczywistości jest przywiązane do <strong>faktycznego obywatelstwa państwa członkowskiego</strong>.</p>\n<p>Dokument tylko je potwierdza. Podrobiony paszport nie tworzy obywatelstwa — tworzy wyłącznie odpowiedzialność karną.</p>\n<p>Weryfikacja jest dziś rutynowa i szybka: numery dokumentów sprawdza się w bazach, a <strong>numer przypisany do innej osoby ujawnia się natychmiast</strong>. Jakość podróbki nie ma tu znaczenia.</p>"
+   },
+   {
+    "h2": "Siedemnaście lat i jedna nieskorzystana droga",
+    "html": "<p>Najbardziej pouczający element tej sprawy to chronologia. Mężczyzna przebywał w Europie od 2009 r. i przez siedemnaście lat <strong>nigdy nie wystąpił o ochronę międzynarodową</strong>.</p>\n<p>Nie przesądzamy, czy miałby do niej prawo — tego z komunikatu nie wiadomo. Ale wiadomo, że 5 tys. euro poszło na dokumenty, które rozpadły się przy pierwszej kontroli, zamiast na legalne wyjaśnienie statusu.</p>\n<p>Praktyczny wniosek dla osób przebywających w Polsce bez uregulowanego statusu: <strong>zacznij od sprawdzenia, jakie legalne drogi są dla Ciebie otwarte</strong>. Nawet trudna i długa procedura kończy się dokumentem, który przetrwa kontrolę. Podrobiony dokument kończy się strzeżonym ośrodkiem, wyrokiem i powrotem — czyli tym, czego miał pozwolić uniknąć.</p>"
+   }
+  ],
+  "title_seo": "Podszycie się pod obywatela UE: strzeżony ośrodek | COSC"
+ },
  "2026-10-28-wniosek-bez-rozpoznania-nielegalny-pobyt-zakazy-wjazdu-krakow-tarnow": {
   "alt": "Ilustracja redakcyjna COSC do wiadomości o skutkach pozostawienia wniosku bez rozpoznania",
   "description": "Trzy kontrole Karpackiego Oddziału SG. Złożony wniosek nie chroni, jeżeli pozostawiono go bez rozpoznania albo złożono po terminie.",
@@ -130,6 +218,50 @@
    }
   ],
   "title_seo": "Wniosek bez rozpoznania oznacza nielegalny pobyt | COSC"
+ },
+ "2026-10-29-falszywe-zaswiadczenia-o-nauce-zezwolenia-pobyt-23-zarzuty": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o fałszywych zaświadczeniach o nauce składanych w urzędach",
+  "description": "Grupa wytwarzała zaświadczenia o nauce pięciu uczelni, po 230–800 zł. Dokument potwierdzający cel pobytu musi odpowiadać rzeczywistości.",
+  "h1": "Fałszywy status studenta we wnioskach o pobyt i pracę — zarzuty dla 23 cudzoziemców",
+  "lead": "Śledztwo Placówki SG Rzeszów-Jasionka zakończyło się zarzutami wobec 23 osób, które miały posługiwać się sfałszowanymi zaświadczeniami o nauce we wnioskach pobytowych.",
+  "nota_zrodlo": "Mechanizm działania grupy, ceny dokumentów, liczbę podejrzanych i zastosowane środki podano za komunikatem Straży Granicznej z 29 października 2026 r. Postawienie zarzutów nie oznacza skazania.",
+  "powiazane": [
+   [
+    "artykul-zlecenie-student-uczen-26-lat-zus-zezwolenie-na-prace.html",
+    "Zlecenie studenta do 26 lat a ZUS"
+   ],
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-czy-cudzoziemiec-podlega-zus.html",
+    "Czy cudzoziemiec podlega ZUS"
+   ],
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Jak działała grupa",
+    "html": "<p>Grupa działała od <strong>czerwca 2022 r. do końca 2025 r.</strong> Wytwarzała:</p>\n<p>• zaświadczenia o nauce z <strong>5 ukraińskich uczelni</strong> (wraz z tłumaczeniami),<br>\n• zaświadczenia i legitymacje <strong>2 polskich szkół policealnych</strong>,<br>\n• <strong>pieczęcie uczelni</strong>.</p>\n<p>Za dokument pobierano od <strong>230 do 800 zł</strong>. Cudzoziemcy składali je w urzędach wojewódzkich, m.in. w Rzeszowie i Łodzi.</p>\n<p>Zarzuty usłyszały łącznie <strong>23 osoby</strong>: 19 obywateli Ukrainy, 3 obywateli Mołdawii i 1 obywatel Gruzji. Podejrzanemu o kierowanie grupą sąd po areszcie tymczasowym zastosował zakaz opuszczania kraju z zatrzymaniem paszportu i <strong>poręczenie majątkowe 50 tys. zł</strong>; zabezpieczono 87 tys. zł gotówki. Sprawę nadzoruje Prokuratura Rejonowa dla miasta Rzeszów.</p>"
+   },
+   {
+    "h2": "Dlaczego akurat status studenta",
+    "html": "<p>Ten wątek wart jest uwagi, bo tłumaczy skalę zjawiska. Fałszywy status studenta załatwiał dwie rzeczy naraz.</p>\n<p><strong>Po pierwsze</strong> — dawał cel pobytu we wniosku o zezwolenie na pobyt czasowy.</p>\n<p><strong>Po drugie</strong>, jak wskazuje SG, <strong>zwalniał pracodawcę z opłacania składek ZUS</strong> za cudzoziemców do 26. roku życia. Zwolnienie dotyczy uczniów i studentów do tego wieku zatrudnionych na zlecenie — i właśnie ono było faktyczną stawką, większą niż samo zezwolenie pobytowe.</p>\n<p>Oznacza to, że w takich układach interes miał nie tylko cudzoziemiec, ale i podmiot powierzający pracę.</p>"
+   },
+   {
+    "h2": "Co to znaczy dla osób, które mają takie zaświadczenie",
+    "html": "<p>Reguła jest prosta: <strong>dokument potwierdzający cel pobytu musi odpowiadać rzeczywistości</strong>. Posłużenie się fałszywym zaświadczeniem to nie formalne uchybienie, lecz przestępstwo — i równolegle podstawa do postępowania pobytowego.</p>\n<p>Trzy konsekwencje, o których warto wiedzieć:</p>\n<p><strong>Skutek sięga wstecz.</strong> Zezwolenie uzyskane na podstawie nieprawdziwych danych może zostać cofnięte, także po latach. Sprawa z 2022 r. wyszła na jaw w 2026.</p>\n<p><strong>Sprawdzenie jest łatwe.</strong> Urząd pyta uczelnię bezpośrednio. Pieczęć i tłumaczenie niczego nie zabezpieczają.</p>\n<p><strong>Zwolnienie ze składek też się rozsypuje.</strong> Przy ustaleniu, że nauki nie było, ZUS może domagać się składek wraz z odsetkami — od pracodawcy.</p>\n<p>Jeżeli masz w aktach zaświadczenie, którego pochodzenia nie jesteś pewien — wyjaśnij to z prawnikiem, zanim zrobi to organ. Dobrowolne ujawnienie i naprawienie sytuacji ma w takich sprawach realne znaczenie.</p>"
+   }
+  ],
+  "title_seo": "Fałszywy status studenta: zarzuty dla 23 osób | COSC"
  },
  "2026-10-30-akt-oskarzenia-organizowanie-przekraczania-granicy-legnica": {
   "alt": "Ilustracja redakcyjna COSC do wiadomości o akcie oskarżenia w sprawie organizowania przerzutu migrantów",
