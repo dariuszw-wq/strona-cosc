@@ -460,6 +460,7 @@ header{background:linear-gradient(100deg,#6d28d9 0%,#4636c9 55%,#3b2fbf 100%);po
   function fmtDate(d){ if(!d) return ''; var p=String(d).split('-'); return p.length===3 ? (p[2]+'.'+p[1]+'.'+p[0]) : d; }
   function host(u){ try{ return new URL(u).hostname.replace(/^www\./,''); }catch(e){ return ''; } }
 
+  var strony = {};
   function render(){
     var items = all.filter(function(it){ return active==='Wszystkie' || normCat(it.category)===active; });
     var U = ui();
@@ -468,19 +469,22 @@ header{background:linear-gradient(100deg,#6d28d9 0%,#4636c9 55%,#3b2fbf 100%);po
       var catKey = normCat(it.category);
       var author = it.author ? (esc(it.author)+' · ') : '';
       var own = it.url && !/^https?:/i.test(it.url); // materiał własny COSC (link względny)
+      var podstrona = strony[it.id] || null;               // nasza podstrona omówienia
+      var cel = own ? it.url : (podstrona || it.url);      // dokąd prowadzi karta
+      var naszeSt = !!(own || podstrona);                  // czy cel jest w naszym serwisie
       var link = '';
-      if(it.url && !own){
+      if(it.url && !own && !podstrona){
         link = '<a href="'+esc(it.url)+'" target="_blank" rel="noopener nofollow">'+esc(U.read)+'</a>';
       }
-      var title = own
-        ? '<a href="'+esc(it.url)+'" style="color:inherit;text-decoration:none">'+esc(pick(it,'title'))+'</a>'
+      var title = cel
+        ? '<a href="'+esc(cel)+'" style="color:inherit;text-decoration:none">'+esc(pick(it,'title'))+'</a>'
         : esc(pick(it,'title'));
-      return '<article class="item'+(it.url?' clickable':'')+'"'+(it.url?' data-url="'+esc(it.url)+'" data-own="'+(own?'1':'0')+'" role="link" tabindex="0"':'')+'>'
+      return '<article class="item'+(cel?' clickable':'')+'"'+(cel?' data-url="'+esc(cel)+'" data-own="'+(naszeSt?'1':'0')+'" role="link" tabindex="0"':'')+'>'
         + '<div class="meta"><span class="tag '+esc(catKey)+'">'+esc(catLabel(catKey))+'</span><span class="date">'+esc(U.added)+' '+esc(fmtDate(it.added))+'</span></div>'
         + '<h3>'+title+'</h3>'
         + '<p class="sum">'+esc(pick(it,'summary'))+'</p>'
         + '<div class="src">'+esc(U.source)+' '+author+'<b>'+esc(it.source_name||host(it.url))+'</b> &nbsp;·&nbsp; '+link+'</div>'
-        + (own ? '<div style="margin-top:10px"><a class="read-art" href="'+esc(it.url)+'" style="display:inline-block;background:#d4213d;color:#fff;font-weight:700;font-size:13.5px;padding:9px 16px;border-radius:8px;text-decoration:none">'+esc(U.readArt)+'</a></div>' : '')
+        + (naszeSt ? '<div style="margin-top:10px"><a class="read-art" href="'+esc(cel)+'" style="display:inline-block;background:#d4213d;color:#fff;font-weight:700;font-size:13.5px;padding:9px 16px;border-radius:8px;text-decoration:none">'+esc(U.readArt)+'</a></div>' : '')
         + '</article>';
     }).join('');
   }
@@ -514,7 +518,11 @@ header{background:linear-gradient(100deg,#6d28d9 0%,#4636c9 55%,#3b2fbf 100%);po
     return db.localeCompare(da);
   }
 
-  fetch('news-data.json?_=' + Date.now())
+  fetch('news-strony.json?_=' + Date.now())
+    .then(function(r){ return r.ok ? r.json() : {}; })
+    .catch(function(){ return {}; })
+    .then(function(m){ strony = m || {}; })
+    .then(function(){ return fetch('news-data.json?_=' + Date.now()); })
     .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
     .then(function(data){
       all = (data.items||[]).slice().sort(sortItems);
