@@ -1,4 +1,180 @@
 {
+ "2026-11-03-udsc-awaria-mos-art-225c-wnioski-27-pazdziernika": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o awarii portalu MOS i terminach składania wniosków",
+  "description": "UdSC zastosował art. 225c ustawy o cudzoziemcach. Awaria nie odbiera prawa do wniosku, ale trzeba go złożyć do 3. dnia roboczego.",
+  "h1": "Awaria MOS 27–28 października — wnioski złożone do 2 listopada uznane za terminowe",
+  "lead": "Urząd do Spraw Cudzoziemców poinformował o awarii portalu MOS i zastosowaniu przepisu, który ratuje terminowość wniosków złożonych po jej usunięciu.",
+  "nota_zrodlo": "Godziny awarii, zakres zastosowania przepisu i treść późniejszego komunikatu podano za informacjami Urzędu do Spraw Cudzoziemców z 3 i 9 listopada 2026 r.",
+  "powiazane": [
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ],
+   [
+    "artykul-profil-zaufany-cudzoziemiec.html",
+    "Profil zaufany dla cudzoziemca"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-zaswiadczenie-zamiast-stempla.html",
+    "Zaświadczenie zamiast stempla w paszporcie"
+   ],
+   [
+    "artykul-brak-wezwania-z-urzedu-karta-pobytu.html",
+    "Brak wezwania z urzędu w sprawie karty pobytu"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Co się stało",
+    "html": "<p><strong>27 października o godz. 18:25</strong> portal Moduł Obsługi Spraw (MOS) przestał przyjmować wnioski. Usterkę usunięto <strong>28 października o godz. 8:36</strong>.</p>\n<p>Na podstawie <strong>art. 225c ust. 1</strong> ustawy o cudzoziemcach wnioski złożone przez MOS <strong>od 28 października do 2 listopada</strong> przez cudzoziemców, dla których <strong>27 października był ostatnim dniem legalnego pobytu</strong>, uznaje się za złożone 27 października.</p>\n<p>Dotyczy to wniosków o zezwolenie na pobyt czasowy, na pobyt stały i na pobyt rezydenta długoterminowego UE.</p>"
+   },
+   {
+    "h2": "Jak działa ten przepis",
+    "html": "<p>Mechanizm jest precyzyjny i warto go znać <em>zanim</em> będzie potrzebny. Przepis daje czas na złożenie wniosku <strong>do 3. dnia roboczego po dniu usunięcia nieprawidłowości</strong>. O usunięciu Szef UdSC informuje na stronie internetowej urzędu.</p>\n<p>Trzy warunki muszą wystąpić razem: awaria systemu, ostatni dzień legalnego pobytu przypadający w czasie awarii i złożenie wniosku w wyznaczonym oknie. Brak któregokolwiek oznacza, że ochrona nie działa.</p>\n<p>Przepis został dodany nowelizacją z 21 listopada 2025 r. — jest więc stosunkowo nowy i wiele osób o nim nie wie.</p>"
+   },
+   {
+    "h2": "Czego ten przepis nie obejmuje",
+    "html": "<p>To jest najważniejsze ostrzeżenie. W osobnym komunikacie z 9 listopada UdSC zaznaczył, że <strong>krótkie niedostępności Profilu Zaufanego</strong> (wskazano 12 listopada w godz. 22:00–23:00) <strong>nie są nieprawidłowym działaniem systemu w rozumieniu ustawy</strong> i <strong>nie przesuwają terminów</strong>.</p>\n<p>Różnica jest zasadnicza. Awaria samego MOS — chroni. Planowana przerwa techniczna w Profilu Zaufanym, przez który się logujesz — nie chroni. Problem z Twoim łączem, bankowością czy przeglądarką — tym bardziej.</p>\n<p>Praktyczny wniosek: <strong>nie zostawiaj wniosku na ostatni dzień</strong>. Przepis o awarii jest siatką bezpieczeństwa na wypadek usterki po stronie urzędu, a nie sposobem na przesunięcie terminu.</p>\n<p>Jeżeli jednak trafisz na awarię w krytycznym dniu — zrób zrzut ekranu z komunikatem i godziną, sprawdź stronę UdSC pod kątem potwierdzenia nieprawidłowości i złóż wniosek najszybciej, jak system zacznie działać. Trzy dni robocze to termin, którego nie warto wykorzystywać do końca.</p>"
+   }
+  ],
+  "title_seo": "Awaria MOS: wnioski uznane za złożone w terminie | COSC"
+ },
+ "2026-11-06-podrobiona-stampila-wojewody-zakaz-wjazdu-18-miesiecy": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o podrobionej adnotacji o złożeniu wniosku pobytowego",
+  "description": "Kontrola kierowców aplikacji przewozowych w Warszawie. W paszporcie ujawniono podrobioną stampilę wojewody i fałszywe stemple graniczne.",
+  "h1": "Podrobiona stampila o złożeniu wniosku — powrót i 18 miesięcy zakazu",
+  "lead": "Podczas kontroli kierowców przewożących osoby przez aplikacje mobilne ujawniono w paszporcie podrobioną stampilę Wojewody Dolnośląskiego potwierdzającą złożenie wniosku o pobyt czasowy.",
+  "nota_zrodlo": "Przebieg akcji, liczbę skontrolowanych i treść rozstrzygnięcia podano za komunikatem Straży Granicznej.",
+  "powiazane": [
+   [
+    "artykul-zaswiadczenie-zamiast-stempla.html",
+    "Zaświadczenie zamiast stempla w paszporcie"
+   ],
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-falszywe-oferty-pracy-cudzoziemcy.html",
+    "Fałszywe oferty pracy dla cudzoziemców"
+   ],
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Kontrola kierowców aplikacji",
+    "html": "<p>Akcja „Bezpieczny Przewóz” odbyła się <strong>5 listopada 2026 r.</strong> w Warszawie, w rejonie Lotniska Chopina. Prowadziły ją wspólnie Straż Graniczna, Policja i Urząd m.st. Warszawy, sprawdzając <strong>legalność pobytu kierowców przewożących osoby przez aplikacje mobilne</strong>.</p>\n<p>Placówka SG w Warszawie skontrolowała <strong>18 kierowców</strong>. Dwaj z nich nie mieli ważnej wizy ani innego dokumentu uprawniającego do wjazdu i pobytu.</p>\n<p>W paszporcie jednego z nich ujawniono <strong>podrobione odbitki stempli węgierskiej kontroli granicznej</strong> oraz <strong>podrobioną stampilę Wojewody Dolnośląskiego</strong> potwierdzającą złożenie wniosku o zezwolenie na pobyt czasowy.</p>"
+   },
+   {
+    "h2": "Stampila to tylko potwierdzenie faktu",
+    "html": "<p>Warto zrozumieć, czemu ta stampila w ogóle służy. Jest <strong>potwierdzeniem, że wniosek faktycznie wpłynął</strong> do urzędu — i to złożenie wniosku, a nie sama pieczątka, powoduje, że pobyt w czasie procedury jest legalny.</p>\n<p>Podrobiona stampila nie tworzy więc żadnego stanu prawnego. Nie ma wniosku, nie ma postępowania, nie ma legalnego pobytu. Jest tylko dodatkowy czyn karalny.</p>\n<p>Co istotne, <strong>urząd łatwo to sprawdza</strong>. Wystarczy zapytać o numer sprawy w systemie wojewody — a przy kontroli jest to czynność rutynowa.</p>"
+   },
+   {
+    "h2": "Skutki i wniosek praktyczny",
+    "html": "<p>Postępowanie zakończyło się decyzją o zobowiązaniu do powrotu z <strong>20-dniowym terminem opuszczenia Polski</strong> i zakazem ponownego wjazdu do Polski i innych państw strefy Schengen na <strong>18 miesięcy</strong>. Wobec drugiego mężczyzny postępowanie było w toku.</p>\n<p>Warto zauważyć, że sam nielegalny pobyt dałby prawdopodobnie łagodniejszy skutek. Posłużenie się podrobionym dokumentem dokłada <strong>odrębne postępowanie karne</strong>, którego skutki są trwalsze niż półtoraroczny zakaz.</p>\n<p>Praktyczna uwaga dla kierowców aplikacji przewozowych: ta branża jest kontrolowana regularnie i wspólnie przez kilka służb. Status pobytowy i uprawnienie do pracy sprawdza się tam tak samo jak w zakładzie produkcyjnym — z tą różnicą, że kontrola odbywa się na ulicy, bez zapowiedzi i bez udziału pośrednika.</p>"
+   }
+  ],
+  "title_seo": "Podrobiona stampila wojewody niczego nie legalizuje | COSC"
+ },
+ "2026-11-06-sejm-zgoda-przedluzenie-ograniczenia-azylu-17-listopada": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o zgodzie Sejmu na przedłużenie ograniczenia azylowego",
+  "description": "425 głosów za przedłużeniem o kolejne 60 dni od 17 listopada. Każde przedłużenie wymaga osobnej zgody Sejmu i rozporządzenia.",
+  "h1": "Sejm zgodził się na przedłużenie ograniczenia wniosków o ochronę na granicy z Białorusią",
+  "lead": "Sejm przyjął wniosek Rady Ministrów o wyrażenie zgody na przedłużenie czasowego ograniczenia prawa do złożenia wniosku o ochronę międzynarodową na granicy z Białorusią.",
+  "nota_zrodlo": "Wynik głosowania, podstawę prawną i dane z uzasadnienia wniosku odczytano z druku sejmowego nr 3276 oraz z informacji o przebiegu głosowania z 6 listopada 2026 r.",
+  "powiazane": [
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ],
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ],
+   [
+    "artykul-zaswiadczenie-zamiast-stempla.html",
+    "Zaświadczenie zamiast stempla w paszporcie"
+   ],
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Wynik głosowania i zakres zgody",
+    "html": "<p><strong>6 listopada 2026 r.</strong> za wnioskiem głosowało <strong>425 posłów</strong>, przeciw 17, jeden wstrzymał się.</p>\n<p>Zgodnie z wnioskiem ograniczenie ma być przedłużone z dniem <strong>17 listopada 2026 r. na kolejne 60 dni</strong>. Podstawą jest art. 33a ust. 3 ustawy o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej.</p>\n<p>Dotychczasowe przedłużenie wynikało z rozporządzenia Rady Ministrów z 15 września 2026 r. (Dz.U. poz. 1217). Kolejnym krokiem po zgodzie Sejmu jest <strong>nowe rozporządzenie Rady Ministrów</strong>.</p>"
+   },
+   {
+    "h2": "Dane z uzasadnienia",
+    "html": "<p>Według uzasadnienia wniosku od <strong>27 marca 2025 r. do 15 października 2026 r.</strong> nie przyjęto wniosków od <strong>496 cudzoziemców</strong>, a przyjęto wnioski od <strong>201 osób z tzw. grup wrażliwych</strong>.</p>\n<p>Ta druga liczba jest istotna i często pomijana w relacjach. Ograniczenie <strong>nie jest bezwzględne</strong> — przewiduje wyłączenia dla określonych kategorii osób, i te wyłączenia są w praktyce stosowane.</p>"
+   },
+   {
+    "h2": "Jak działa ten mechanizm",
+    "html": "<p>Warto zrozumieć konstrukcję, bo powtarza się ona co dwa miesiące. Ograniczenie obowiązuje <strong>tylko na odcinku granicy z Białorusią</strong> i zawsze <strong>na czas oznaczony</strong>. Każde kolejne przedłużenie — najwyżej o 60 dni — wymaga <strong>zgody Sejmu</strong>, a następnie <strong>rozporządzenia Rady Ministrów</strong>.</p>\n<p>Oznacza to dwa etapy i dwa różne akty. Uchwała Sejmu sama w sobie niczego nie przedłuża; dopiero ogłoszone rozporządzenie wprowadza przedłużenie w życie.</p>\n<p>Praktyczna uwaga: sprawdzając stan prawny na konkretny dzień, szukaj <strong>rozporządzenia</strong>, nie uchwały. I pamiętaj, że ograniczenie dotyczy wyłącznie składania wniosków o ochronę <strong>na tej granicy</strong> — nie zmienia sytuacji cudzoziemców już przebywających w Polsce ani zasad wydawania zezwoleń na pobyt i pracę.</p>"
+   }
+  ],
+  "title_seo": "Sejm zgodził się na przedłużenie ograniczenia azylu | COSC"
+ },
+ "2026-11-09-ustawa-sg-frontex-poprawki-senatu-przyjete-prezydent": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o ustawie wprowadzającej operacje powrotowe Frontexu",
+  "description": "Nowy art. 329b pozwoli Komendantowi Głównemu SG wnioskować do Frontexu o operacje powrotowe. Ustawa trafiła do podpisu Prezydenta.",
+  "h1": "Operacje powrotowe Frontexu w Polsce — Sejm przyjął poprawki Senatu",
+  "lead": "Sejm przyjął wszystkie sześć poprawek Senatu do ustawy o zmianie ustawy o Straży Granicznej. Ustawa dodaje do ustawy o cudzoziemcach przepis o operacjach powrotowych z udziałem agencji Frontex.",
+  "nota_zrodlo": "Przebieg głosowań, treść poprawek i daty przekazania ustawy odczytano z druków sejmowych nr 3275 i 3321 oraz z informacji o przebiegu prac.",
+  "powiazane": [
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-dowod-doreczenia-wezwania-urzad.html",
+    "Dowód doręczenia wezwania z urzędu"
+   ],
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ],
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Przebieg prac",
+    "html": "<p><strong>6 listopada 2026 r.</strong> Sejm rozpatrzył 6 poprawek Senatu (druk nr 3275). Wnioski o ich odrzucenie nie uzyskały wymaganej bezwzględnej większości — przy poprawce pierwszej 141 posłów głosowało za odrzuceniem, 258 przeciw. Wszystkie poprawki zostały więc przyjęte, zgodnie z rekomendacją Komisji Administracji i Spraw Wewnętrznych (druk nr 3321).</p>\n<p><strong>9 listopada</strong> ustawę przekazano Prezydentowi do podpisu. Po podpisie wejdzie w życie <strong>po upływie 14 dni od ogłoszenia</strong>.</p>"
+   },
+   {
+    "h2": "Co wprowadza ustawa",
+    "html": "<p>Ustawa dodaje do ustawy o cudzoziemcach <strong>art. 329b</strong>. Na jego podstawie Komendant Główny Straży Granicznej będzie mógł <strong>wnioskować do Agencji Frontex o organizację lub koordynację operacji i interwencji powrotowych</strong> na terytorium Polski.</p>\n<p>Jedna z przyjętych poprawek Senatu przesądza, że <strong>upoważnienia do użycia środków przymusu bezpośredniego, broni i amunicji udziela Komendant Główny SG po uzyskaniu zgody ministra właściwego do spraw wewnętrznych</strong>. To zabezpieczenie proceduralne — decyzja nie leży wyłącznie po stronie służby.</p>"
+   },
+   {
+    "h2": "Co to zmienia w praktyce",
+    "html": "<p>Dla osób objętych decyzjami o zobowiązaniu do powrotu zmiana ma charakter organizacyjny, ale skutek całkiem konkretny: <strong>przymusowe wykonanie decyzji będzie mogło odbywać się także z udziałem europejskich zespołów powrotowych</strong>.</p>\n<p>W praktyce oznacza to zwykle <strong>sprawniejsze i częstsze wykonywanie decyzji</strong>, zwłaszcza tam, gdzie powrót wymaga lotu do odległego państwa. Dotąd barierą bywała logistyka i koszt — operacje koordynowane przez agencję unijną tę barierę obniżają.</p>\n<p>Nie zmienia to natomiast <strong>podstaw wydawania decyzji</strong> ani środków zaskarżenia. Przesłanki pozostają te same; zmienia się sposób wykonania.</p>\n<p>Praktyczny wniosek: dotychczasowa kalkulacja, że decyzja o powrocie „i tak nie zostanie wykonana”, traci sens. Moment na działanie to <strong>termin odwoławczy</strong>, a nie oczekiwanie na to, co zrobi organ.</p>"
+   }
+  ],
+  "title_seo": "Operacje powrotowe Frontexu: ustawa u Prezydenta | COSC"
+ },
  "2026-11-10-katowice-odmowa-wjazdu-przekroczony-limit-90-180": {
   "alt": "Ilustracja redakcyjna COSC do wiadomości o odmowie wjazdu z powodu przekroczonego limitu pobytu",
   "description": "Limit 90 dni w okresie 180 liczy się łącznie dla wszystkich państw Schengen, wstecz od dnia wjazdu — także bez obowiązku wizowego.",
