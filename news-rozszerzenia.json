@@ -1,4 +1,180 @@
 {
+ "2026-09-06-wniosek-po-terminie-nie-legalizuje-pobytu": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o spóźnionym wniosku pobytowym",
+  "description": "Ochronę daje wyłącznie wniosek złożony w okresie legalnego pobytu. Spóźniony nie przywraca legalności wstecz.",
+  "h1": "Zakaz wjazdu na rok — wniosek pobytowy złożony po terminie nie legalizuje pobytu",
+  "lead": "Po kontrolach w województwach świętokrzyskim i małopolskim wydano decyzje o zobowiązaniu do powrotu z rocznym zakazem wjazdu. Jedna z osób miała złożony wniosek pobytowy — ale po terminie.",
+  "nota_zrodlo": "Okoliczności spraw i treść rozstrzygnięć podano za komunikatem Straży Granicznej.",
+  "powiazane": [
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ],
+   [
+    "artykul-zaswiadczenie-zamiast-stempla.html",
+    "Zaświadczenie zamiast stempla w paszporcie"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ],
+   [
+    "artykul-brak-wezwania-z-urzedu-karta-pobytu.html",
+    "Brak wezwania z urzędu w sprawie karty pobytu"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Trzy sprawy",
+    "html": "<p>Wobec <strong>obywatela Kolumbii</strong> i <strong>obywatela Gruzji</strong> wydano decyzje o zobowiązaniu do powrotu z zakazem ponownego wjazdu do Polski i pozostałych państw obszaru Schengen na <strong>1 rok</strong>. Wobec <strong>obywatela Nepalu</strong> prowadzone były czynności zmierzające do wydania takiej decyzji.</p>\n<p>Najistotniejszy element: obywatel Kolumbii <strong>złożył do Wojewody Pomorskiego wniosek o zezwolenie na pobyt czasowy i pracę</strong> — ale zrobił to dopiero <strong>po upływie dopuszczalnego okresu pobytu</strong>. I to go nie uchroniło.</p>"
+   },
+   {
+    "h2": "Dlaczego termin przesądza wszystko",
+    "html": "<p>Reguła brzmi: <strong>ochronę daje wyłącznie wniosek złożony w okresie legalnego pobytu</strong>. Wniosek spóźniony <strong>nie przywraca legalności wstecz</strong> i nie blokuje postępowania powrotowego.</p>\n<p>Mechanizm jest prosty, choć bywa źle rozumiany. Złożenie wniosku <strong>przedłuża</strong> legalny pobyt do czasu rozpatrzenia sprawy. Ale przedłużyć można tylko coś, co jeszcze trwa. Gdy legalny pobyt już się skończył, nie ma czego przedłużać — wniosek wpada w próżnię.</p>\n<p>Dzień ostatni legalnego pobytu jest więc granicą bezwzględną. Jeden dzień po nim to już inna sytuacja prawna.</p>"
+   },
+   {
+    "h2": "To samo dotyczy wizy długoterminowej",
+    "html": "<p>Komunikat wskazuje analogiczną sytuację przy wizie długoterminowej: <strong>brak dowodu na złożenie wniosku jeszcze w okresie jej ważności obciąża cudzoziemca</strong>.</p>\n<p>To praktyczna wskazówka dotycząca dowodu. Przy wniosku składanym przez MOS zachowaj <strong>potwierdzenie złożenia z datą</strong> — pobierz je i zapisz. Przy wniosku papierowym — <strong>potwierdzenie z biura podawczego</strong> albo dowód nadania przesyłki. Przy stampili w paszporcie — pamiętaj, że to tylko potwierdzenie faktu, a nie sam fakt.</p>\n<p>Jeżeli termin już Ci minął, nie zakładaj, że sprawa jest przegrana — w zależności od sytuacji osobistej i rodzinnej istnieją inne ścieżki. Ale nie licz na to, że spóźniony wniosek sam ją naprawi, i nie czekaj na wezwanie. Zakaz wjazdu obejmuje <strong>całą strefę Schengen</strong>, nie tylko Polskę.</p>"
+   }
+  ],
+  "title_seo": "Spóźniony wniosek nie legalizuje pobytu | COSC"
+ },
+ "2026-09-08-sprawozdanie-gip-2025-umowy-zlecenia": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o sprawozdaniu Państwowej Inspekcji Pracy za 2025 rok",
+  "description": "48,5 tys. pracowników odzyskało 158,4 mln zł zaległych należności. Zakwestionowanie zlecenia rodzi skutki po obu stronach.",
+  "h1": "PIP zbadała 49 tys. umów cywilnoprawnych — zlecenie a praca cudzoziemców",
+  "lead": "Główny Inspektor Pracy przedstawił sejmowym komisjom sprawozdanie z działalności PIP w 2025 roku. Dane o umowach zlecenia mają bezpośrednie znaczenie dla cudzoziemców.",
+  "nota_zrodlo": "Dane liczbowe pochodzą ze sprawozdania Głównego Inspektora Pracy z działalności PIP w 2025 r., przedstawionego sejmowym komisjom.",
+  "powiazane": [
+   [
+    "artykul-cudzoziemiec-zlecenie-b2b-reklasyfikacja-zezwolenie.html",
+    "Zlecenie i B2B a reklasyfikacja"
+   ],
+   [
+    "artykul-decyzja-pip-stwierdzenie-stosunku-pracy.html",
+    "Decyzja PIP o stwierdzeniu stosunku pracy"
+   ],
+   [
+    "artykul-czy-cudzoziemiec-podlega-zus.html",
+    "Czy cudzoziemiec podlega ZUS"
+   ],
+   [
+    "artykul-rodzaje-zezwolen-na-prace-2026.html",
+    "Rodzaje zezwoleń na pracę w 2026 r."
+   ],
+   [
+    "artykul-obowiazek-umowy-i-sankcje-2026.html",
+    "Obowiązek pisemnej umowy i sankcje"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Co pokazują dane",
+    "html": "<p>Inspektorzy zbadali w 2025 r. prawie <strong>49 tys. umów cywilnoprawnych</strong>, z czego <strong>46,5 tys.</strong> stanowiły <strong>umowy zlecenia</strong>. Zakwestionowano <strong>2006</strong> z nich.</p>\n<p>Nieprawidłowości płacowe skutkowały wydaniem <strong>sześciu tysięcy decyzji</strong> — dzięki nim <strong>48,5 tys. pracowników</strong> odzyskało zaległe wynagrodzenia i inne należności na łączną kwotę <strong>158,4 mln zł</strong>.</p>\n<p>Wobec <strong>4,3 tys. osób</strong> pracujących na umowach cywilnoprawnych wyegzekwowano świadczenia z tytułu naruszenia przepisów o <strong>minimalnej stawce godzinowej</strong> na kwotę <strong>2,6 mln zł</strong>.</p>\n<p>Inspekcja podkreśliła, że w 2025 r. przygotowywała się do reformy wzmacniającej jej uprawnienia w zakresie przekształcania niewłaściwie stosowanych umów cywilnoprawnych.</p>"
+   },
+   {
+    "h2": "Dlaczego to ważne dla cudzoziemca",
+    "html": "<p><strong>Zlecenie jest w Polsce najczęstszą podstawą wykonywania pracy przez cudzoziemców.</strong> To czyni powyższe dane bezpośrednio istotnymi, a nie tylko statystycznymi.</p>\n<p>Zakwestionowanie umowy przez inspektora oznacza konsekwencje <strong>po obu stronach</strong>:</p>\n<p><strong>Dla pracodawcy</strong> — w zakresie składek i sankcji, bo przekwalifikowanie zlecenia na stosunek pracy rodzi zaległości składkowe z odsetkami.</p>\n<p><strong>Dla cudzoziemca</strong> — w zakresie <strong>zgodności rzeczywistych warunków pracy z tym, co wskazano w zezwoleniu lub oświadczeniu</strong>. A to jest właśnie ta rozbieżność, która w kontrolach SG kończy się postępowaniem powrotowym.</p>"
+   },
+   {
+    "h2": "Co z tego wynika praktycznie",
+    "html": "<p>Dwie rzeczy warte podkreślenia.</p>\n<p><strong>Minimalna stawka godzinowa obowiązuje także na zleceniu.</strong> Kwota 2,6 mln zł wyegzekwowana dla 4,3 tys. osób pokazuje, że naruszenia w tym zakresie są powszechne. Jeżeli Twoje wynagrodzenie po przeliczeniu na godziny jest niższe od ustawowego minimum, masz roszczenie — niezależnie od tego, co stoi w umowie.</p>\n<p><strong>Skarga do PIP nie wymaga ujawnienia tożsamości pracodawcy wobec niego.</strong> Inspekcja ma obowiązek zachować w tajemnicy fakt, że kontrola nastąpiła na skutek skargi.</p>\n<p>Zapowiadana reforma uprawnień PIP do przekształcania umów to osobny, istotny wątek. Po jej wejściu w życie inspektor może samodzielnie stwierdzać istnienie stosunku pracy — co dla cudzoziemca pracującego na zleceniu oznacza, że zgodność dokumentów z rzeczywistością stanie się jeszcze ważniejsza niż dziś.</p>"
+   }
+  ],
+  "title_seo": "PIP zbadała 49 tys. umów cywilnoprawnych | COSC"
+ },
+ "2026-09-09-kontrola-legalnosci-zatrudnienia-podlaskie": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o kontroli legalności zatrudnienia na budowie",
+  "description": "Podlaski Oddział SG: ponad 50 kontroli, naruszenia w ponad 40 przypadkach. Cztery kontrole na pięć kończą się stwierdzeniem nieprawidłowości.",
+  "h1": "Postępowania powrotowe po kontroli na budowie — brak zezwolenia to ryzyko pobytowe",
+  "lead": "Wobec pięciu cudzoziemców wykonujących prace budowlane w powiecie suwalskim wszczęto postępowania o zobowiązanie do powrotu. Powodem był brak zezwolenia na pracę.",
+  "nota_zrodlo": "Okoliczności kontroli i statystyki oddziału podano za komunikatem Straży Granicznej.",
+  "powiazane": [
+   [
+    "artykul-rodzaje-zezwolen-na-prace-2026.html",
+    "Rodzaje zezwoleń na pracę w 2026 r."
+   ],
+   [
+    "artykul-nielegalne-zatrudnienie-kary.html",
+    "Kary za nielegalne zatrudnienie cudzoziemca"
+   ],
+   [
+    "artykul-czy-cudzoziemiec-podlega-zus.html",
+    "Czy cudzoziemiec podlega ZUS"
+   ],
+   [
+    "artykul-checklista-dokumentow-kontrola.html",
+    "Checklista dokumentów na kontrolę"
+   ],
+   [
+    "artykul-oswiadczenie-o-powierzeniu-pracy-2026.html",
+    "Oświadczenie o powierzeniu pracy w 2026 r."
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Co ustalono",
+    "html": "<p>Kontrolę legalności zatrudnienia przeprowadziła Placówka SG w <strong>Rutce-Tartak</strong> w jednym z przedsiębiorstw. Wobec pięciu cudzoziemców wszczęto <strong>postępowania administracyjne o zobowiązanie do powrotu</strong>.</p>\n<p>Straż Graniczna podaje, że od początku 2026 r. Podlaski Oddział SG przeprowadził ponad <strong>50 kontroli</strong> legalności zatrudnienia i w ponad <strong>40 przypadkach</strong> stwierdził naruszenia.</p>\n<p>To skuteczność na poziomie <strong>czterech kontroli na pięć</strong>.</p>"
+   },
+   {
+    "h2": "Co znaczy ta skuteczność",
+    "html": "<p>Ten wskaźnik wart jest zatrzymania się nad nim. Osiemdziesiąt procent kontroli kończących się stwierdzeniem naruszeń oznacza jedno z dwóch: albo nieprawidłowości są w branży powszechne, albo kontrole są kierowane bardzo trafnie — zwykle na podstawie wcześniejszej analizy danych.</p>\n<p>Prawdopodobnie jedno i drugie. W praktyce znaczy to, że <strong>kontrola w zakładzie zatrudniającym cudzoziemców nie jest zdarzeniem losowym</strong>, a liczenie na to, że „nas nie sprawdzą”, jest złą kalkulacją.</p>"
+   },
+   {
+    "h2": "Ryzyko pobytowe, nie spór z pracodawcą",
+    "html": "<p>Dla cudzoziemca płynie z tego prosta reguła: <strong>brak dokumentu uprawniającego do pracy jest ryzykiem pobytowym, a nie wyłącznie sporem z pracodawcą</strong> — bo skutkiem kontroli jest postępowanie zmierzające do opuszczenia Polski.</p>\n<p>To rozróżnienie bywa źródłem najgorszych decyzji. Pracownik, który odkrywa, że zezwolenia nie ma albo nie obejmuje jego pracy, często traktuje to jako problem pracodawcy: „niech załatwi”, „obiecał, że to dopełni”, „to jego obowiązek”.</p>\n<p>Formalnie rzeczywiście jest to obowiązek pracodawcy. Ale <strong>skutki rozkładają się nierówno</strong>: pracodawca płaci grzywnę i prowadzi działalność dalej, a cudzoziemiec traci prawo pobytu i dostaje zakaz wjazdu do całej strefy Schengen.</p>\n<p>Dlatego trzy rzeczy warto sprawdzić samodzielnie, nie czekając na zapewnienia: <strong>czy zezwolenie lub oświadczenie w ogóle istnieje</strong> i czy widziałeś dokument, <strong>czy wskazuje tego pracodawcę i to stanowisko</strong>, oraz <strong>czy jesteś zgłoszony do ZUS</strong> — to ostatnie sprawdzisz sam na koncie w PUE.</p>"
+   }
+  ],
+  "title_seo": "Praca bez zezwolenia kończy pobyt, nie tylko umowę | COSC"
+ },
+ "2026-09-10-operacja-powrotowa-frontex-uzbekistan": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o wspólnej operacji powrotowej koordynowanej przez Frontex",
+  "description": "Ośmiu cudzoziemców wywieziono w ramach wspólnej operacji powrotowej koordynowanej przez Frontex. Momentem na obronę jest postępowanie, nie etap po nim.",
+  "h1": "Prawomocna decyzja powrotowa jest wykonywana przymusowo — czarter z Radomia",
+  "lead": "Ośmiu obywateli Uzbekistanu posiadających prawomocne decyzje o zobowiązaniu do powrotu przymusowo opuściło Polskę na pokładzie samolotu, który wystartował z Radomia.",
+  "nota_zrodlo": "Datę operacji, podstawy wydanych decyzji i rolę poszczególnych podmiotów podano za komunikatem Straży Granicznej.",
+  "powiazane": [
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ],
+   [
+    "artykul-dowod-doreczenia-wezwania-urzad.html",
+    "Dowód doręczenia wezwania z urzędu"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-oplata-skarbowa-cudzoziemiec-pelnomocnictwo.html",
+    "Opłata skarbowa i pełnomocnictwo"
+   ],
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Jak przebiegła operacja",
+    "html": "<p>Wylot nastąpił <strong>8 września 2026 r.</strong> Straż Graniczna podaje, że decyzje wydano m.in. w związku z:</p>\n<p>• <strong>organizowaniem cudzoziemcom przekraczania granicy</strong> z Białorusi do Polski wbrew przepisom,<br>\n• <strong>prowadzeniem pojazdów bez uprawnień</strong>,<br>\n• <strong>nielegalnym pobytem</strong> na terytorium RP.</p>\n<p>Operację powrotową (<em>Joint Return Operation</em>) zorganizowała <strong>strona szwedzka</strong>, a koordynowała <strong>Agencja Frontex</strong> — zapewniając wsparcie operacyjne i finansowe oraz kontakt z władzami Uzbekistanu.</p>\n<p>Straż Graniczna wskazuje, że realizacja powrotów przymusowych jest <strong>stałym elementem jej zadań</strong>.</p>"
+   },
+   {
+    "h2": "Jak działa wspólna operacja powrotowa",
+    "html": "<p>Warto rozumieć ten mechanizm, bo wyjaśnia, dlaczego decyzje są wykonywane skuteczniej, niż bywało wcześniej.</p>\n<p>Powrót do odległego państwa wymaga trzech rzeczy: <strong>dokumentu podróży</strong> wydanego przez państwo przyjmujące, <strong>transportu</strong> i <strong>eskorty</strong>. Każda z nich kosztuje i wymaga czasu — przy pojedynczych powrotach bariera bywała nie do pokonania.</p>\n<p>Wspólna operacja łączy osoby z kilku państw UE w jeden czarter, a agencja unijna zapewnia finansowanie i kontakt dyplomatyczny z państwem docelowym. To usuwa wszystkie trzy przeszkody naraz.</p>"
+   },
+   {
+    "h2": "Kiedy jest moment na obronę",
+    "html": "<p>Dla cudzoziemca płynie z tego jedna reguła: <strong>decyzja powrotowa, która stała się prawomocna, nie jest dokumentem symbolicznym</strong>. Po wyczerpaniu drogi odwoławczej jest egzekwowana.</p>\n<p>A momentem na obronę jest <strong>postępowanie administracyjne, nie etap po jego zakończeniu</strong>.</p>\n<p>W praktyce oznacza to konkretny harmonogram. Od doręczenia decyzji biegnie termin odwoławczy — zwykle 14 dni. W tym czasie można przedstawić okoliczności, które organ ma obowiązek rozważyć: więzi rodzinne, małoletnie dzieci, stan zdrowia, długość legalnego pobytu. Po upływie terminu decyzja staje się prawomocna i te okoliczności przestają mieć znaczenie dla jej wykonania.</p>\n<p>Kalkulacja, że „decyzja i tak nie zostanie wykonana”, traci sens — zwłaszcza że polskie prawo właśnie zostało dostosowane do prowadzenia takich operacji także na wniosek Komendanta Głównego SG.</p>"
+   }
+  ],
+  "title_seo": "Prawomocna decyzja powrotowa jest egzekwowana | COSC"
+ },
  "2026-09-11-wykaz-osob-niepozadanych-trzy-scenariusze": {
   "alt": "Ilustracja redakcyjna COSC do wiadomości o trzech różnych rozstrzygnięciach po jednej kontroli pobytu",
   "description": "Ośrodek strzeżony, doprowadzenie do granicy albo 30 dni na wyjazd. O trybie decyduje zachowanie wobec wcześniejszych decyzji.",
