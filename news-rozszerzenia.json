@@ -1,4 +1,48 @@
 {
+ "2026-10-27-projekt-ud491-obywatelstwo-b2-test-obywatelski": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o projekcie zmian w ustawie o obywatelstwie polskim",
+  "description": "MSWiA planuje zaostrzyć wymogi uznania za obywatela: B2 zamiast B1, test obywatelski, minimalny dochód i tytuł prawny do lokalu.",
+  "h1": "Projekt UD491 — dłuższy pobyt, język na poziomie B2 i test obywatelski",
+  "lead": "W wykazie prac legislacyjnych Rady Ministrów opublikowano projekt zmian w ustawie o obywatelstwie polskim. Przewiduje on wyraźne zaostrzenie wymogów uznania za obywatela.",
+  "nota_zrodlo": "Zakres planowanych zmian odczytano z wpisu projektu UD491 w wykazie prac legislacyjnych Rady Ministrów z 27 października 2026 r. Wykaz nie podaje wszystkich wartości liczbowych.",
+  "powiazane": [
+   [
+    "artykul-obywatelstwo-polskie-uznanie.html",
+    "Uznanie za obywatela polskiego"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-rozliczenie-pit-cudzoziemca-kadry.html",
+    "Rozliczenie PIT cudzoziemca"
+   ],
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ],
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Co ma się zmienić przy uznaniu za obywatela",
+    "html": "<p>Projekt przygotowało MSWiA; przyjęcie przez rząd zaplanowano na <strong>IV kwartał 2026 r.</strong></p>\n<p>W procedurze uznania za obywatela polskiego projekt zakłada:</p>\n<p>• <strong>wydłużenie minimalnego okresu legalnego zamieszkiwania</strong> w Polsce (wykaz nie podaje nowej długości),<br>\n• <strong>deklarację wierności Rzeczypospolitej Polskiej</strong>,<br>\n• <strong>test obywatelski</strong> z wiedzy o Polsce,<br>\n• <strong>centrum życiowe i rezydencję podatkową</strong> w Polsce,<br>\n• <strong>minimalny dochód, tytuł prawny do lokalu i źródło utrzymania</strong> dla wszystkich wnioskodawców,<br>\n• podniesienie wymaganej znajomości języka polskiego <strong>z B1 do B2</strong>.</p>"
+   },
+   {
+    "h2": "Nowe przesłanki odmowy i uchylenia",
+    "html": "<p>Przewidziano <strong>obligatoryjne przesłanki odmowy</strong> — m.in. prawomocne skazanie, mandaty lub grzywny w określonym czasie przed wnioskiem, nieprawdziwe dane i fałszywe dokumenty.</p>\n<p>Słowo „obligatoryjne” jest tu kluczowe: przy ich wystąpieniu organ <strong>nie będzie miał swobody oceny</strong>. Dziś część takich okoliczności podlega ważeniu z innymi względami.</p>\n<p>Projekt przewiduje też możliwość <strong>uchylenia w każdym czasie</strong> decyzji o uznaniu za obywatela lub przywróceniu obywatelstwa, gdy uzyskano ją na podstawie fałszywych dokumentów lub nieprawdziwych oświadczeń.</p>\n<p>W przywróceniu obywatelstwa tryb z art. 38 ustawy ma być <strong>wygaszony</strong> — wnioski będzie można składać <strong>do 31 grudnia 2030 r.</strong></p>"
+   },
+   {
+    "h2": "Co z tego wynika dla planujących wniosek",
+    "html": "<p>Najważniejsze: do czasu uchwalenia i wejścia w życie nowych przepisów obowiązuje <strong>dotychczasowa ustawa</strong>. Dziś wystarcza B1, nie ma testu obywatelskiego ani wymogu minimalnego dochodu dla wszystkich.</p>\n<p>Jeżeli spełniasz obecne warunki, <strong>nie warto odkładać wniosku</strong>. Przepisy przejściowe nie są jeszcze znane, a w takich nowelizacjach zwykle decyduje stan prawny z dnia złożenia wniosku — ale pewności nie ma, dopóki tekst nie zostanie opublikowany.</p>\n<p>Dwie rzeczy warto zacząć przygotowywać już teraz, niezależnie od terminu wniosku: <strong>certyfikat językowy</strong> (różnica między B1 a B2 to zwykle kilka miesięcy nauki) i <strong>uporządkowaną dokumentację dochodu oraz tytułu do lokalu</strong>.</p>\n<p>Uwaga na mandaty: projekt wymienia je wprost wśród przesłanek odmowy. Drobne wykroczenie, dziś traktowane jako sprawa zamknięta po zapłacie, może w nowym stanie prawnym przesądzić wynik wniosku.</p>"
+   }
+  ],
+  "title_seo": "Obywatelstwo: projekt podnosi wymóg do B2 i test | COSC"
+ },
  "2026-10-27-senat-poprawki-ustawa-sg-frontex-operacje-powrotowe": {
   "alt": "Ilustracja redakcyjna COSC do wiadomości o pracach legislacyjnych nad ustawą o Straży Granicznej",
   "description": "Ustawa dodaje art. 329b o wnioskowaniu do Frontexu o operacje powrotowe. Poprawki Senatu wprowadzają wymóg zgody ministra na użycie środków przymusu.",
@@ -42,6 +86,138 @@
    }
   ],
   "title_seo": "Senat wniósł 6 poprawek do ustawy o Frontexie | COSC"
+ },
+ "2026-10-28-wniosek-bez-rozpoznania-nielegalny-pobyt-zakazy-wjazdu-krakow-tarnow": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o skutkach pozostawienia wniosku bez rozpoznania",
+  "description": "Trzy kontrole Karpackiego Oddziału SG. Złożony wniosek nie chroni, jeżeli pozostawiono go bez rozpoznania albo złożono po terminie.",
+  "h1": "Wniosek pozostawiony bez rozpoznania oznacza nielegalny pobyt — trzy decyzje o powrocie",
+  "lead": "Trzy kontrole legalności pobytu zakończyły się decyzjami o zobowiązaniu do powrotu z zakazami wjazdu od sześciu miesięcy do dwóch lat. Każda miała inną przyczynę.",
+  "nota_zrodlo": "Okoliczności trzech spraw i wymiar zakazów podano za komunikatem Straży Granicznej z 29 października 2026 r.",
+  "powiazane": [
+   [
+    "artykul-brak-wezwania-z-urzedu-karta-pobytu.html",
+    "Brak wezwania z urzędu w sprawie karty pobytu"
+   ],
+   [
+    "artykul-dowod-doreczenia-wezwania-urzad.html",
+    "Dowód doręczenia wezwania z urzędu"
+   ],
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-zaswiadczenie-zamiast-stempla.html",
+    "Zaświadczenie zamiast stempla w paszporcie"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Trzy sprawy, trzy przyczyny",
+    "html": "<p><strong>Obywatel Filipin</strong> złożył wniosek o zezwolenie na pobyt czasowy, który <strong>pozostawiono bez rozpoznania</strong> — przez co jego dalszy pobyt stał się nielegalny. Orzeczono sześciomiesięczny zakaz wjazdu.</p>\n<p><strong>Obywatel Indonezji</strong>, skontrolowany w Busku-Zdroju, złożył wniosek o pobyt czasowy <strong>dopiero po przekroczeniu dozwolonego okresu pobytu</strong> krótkoterminowego i nie miał dokumentów uprawniających do pobytu. Komendant Placówki SG w Tarnowie orzekł <strong>dwuletni</strong> zakaz.</p>\n<p><strong>Obywatel Ukrainy</strong> zatrzymany w Olkuszu, wcześniej prawomocnie skazany za prowadzenie pojazdu w stanie nietrzeźwości, <strong>figurował w bazach jako osoba niepożądana</strong>. Orzeczono sześciomiesięczny zakaz.</p>"
+   },
+   {
+    "h2": "Pozostawienie bez rozpoznania — co to znaczy",
+    "html": "<p>To najbardziej pouczająca z trzech spraw, bo dotyczy osoby, która zrobiła pierwszy krok prawidłowo: złożyła wniosek w terminie.</p>\n<p>Wniosek <strong>pozostawia się bez rozpoznania</strong>, gdy cudzoziemiec nie uzupełni braków formalnych w wyznaczonym czasie — brakującego dokumentu, odcisków palców, opłaty. Skutek jest radykalny: <strong>postępowanie się nie toczy, a ochrona legalności pobytu znika</strong>.</p>\n<p>I co najważniejsze — <strong>znika wstecz</strong>. Pobyt staje się nielegalny, a cudzoziemiec często dowiaduje się o tym dopiero przy kontroli, bo zawiadomienie urzędu nie dotarło albo nie zostało odczytane.</p>"
+   },
+   {
+    "h2": "Jak tego uniknąć",
+    "html": "<p><strong>Odbieraj korespondencję z urzędu.</strong> Wezwanie do uzupełnienia braków ma krótki termin, a doręczenie uznaje się za skuteczne także wtedy, gdy przesyłki nie odebrano. Zmianę adresu zgłaszaj w sprawie natychmiast.</p>\n<p><strong>Sprawdzaj status sprawy.</strong> Nie zakładaj, że brak wiadomości oznacza, że wszystko idzie dobrze — w tej sprawie oznaczało coś przeciwnego.</p>\n<p><strong>Uzupełniaj braki w terminie.</strong> Jeżeli dokumentu nie da się zdobyć na czas, napisz o tym do urzędu przed upływem terminu — milczenie prowadzi wprost do pozostawienia wniosku bez rozpoznania.</p>\n<p>Druga sprawa przypomina regułę znaną, ale wciąż łamaną: <strong>wniosek złożony po upływie legalnego pobytu niczego nie legalizuje</strong>. Różnica w skutkach jest wyraźna — dwa lata zakazu wobec sześciu miesięcy w sprawie pierwszej.</p>"
+   }
+  ],
+  "title_seo": "Wniosek bez rozpoznania oznacza nielegalny pobyt | COSC"
+ },
+ "2026-10-30-akt-oskarzenia-organizowanie-przekraczania-granicy-legnica": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o akcie oskarżenia w sprawie organizowania przerzutu migrantów",
+  "description": "Śledztwo SG w Legnicy. Rekrutowanie kierowców i koordynowanie przewozu to także organizowanie nielegalnego przekraczania granicy.",
+  "h1": "Akt oskarżenia za organizowanie nielegalnego przekraczania granicy — do 12 lat",
+  "lead": "Funkcjonariusze Placówki SG w Legnicy zakończyli śledztwo, a akt oskarżenia wobec dwóch obywateli Ukrainy skierowano do Sądu Okręgowego w Legnicy.",
+  "nota_zrodlo": "Ustalenia śledztwa i zagrożenie karą podano za komunikatem Straży Granicznej z 30 października 2026 r. O winie rozstrzyga sąd.",
+  "powiazane": [
+   [
+    "artykul-falszywe-oferty-pracy-cudzoziemcy.html",
+    "Fałszywe oferty pracy dla cudzoziemców"
+   ],
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ],
+   [
+    "artykul-checklista-dokumentow-kontrola.html",
+    "Checklista dokumentów na kontrolę"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Czego dotyczy oskarżenie",
+    "html": "<p>Za udział w zorganizowanej grupie przestępczej zajmującej się organizowaniem nielegalnego przekraczania granicy grozi <strong>do 12 lat pozbawienia wolności</strong>.</p>\n<p>Postępowanie prowadzono pod nadzorem Prokuratury Okręgowej w Legnicy.</p>\n<p>Według ustaleń śledztwa oskarżeni mieli <strong>pozyskiwać i koordynować kierowców</strong> przewożących migrantów przybywających z terytorium Litwy i Białorusi w rejon granicy polsko-niemieckiej i polsko-czeskiej, skąd cudzoziemcy mieli trafiać do Europy Zachodniej.</p>\n<p>W 2025 r. grupa mogła zorganizować nielegalne przekroczenie granicy co najmniej kilku cudzoziemcom, w tym obywatelom Etiopii i Erytrei. W odrębnym postępowaniu zarzuty udziału w grupie usłyszało wcześniej także dwóch obywateli Mołdawii.</p>"
+   },
+   {
+    "h2": "Kto odpowiada za „organizowanie”",
+    "html": "<p>To jest najważniejsza informacja praktyczna z tej sprawy. Odpowiedzialność <strong>nie ogranicza się do osoby, która fizycznie przewozi ludzi przez granicę</strong>.</p>\n<p>Obejmuje także <strong>rekrutowanie kierowców i koordynowanie przewozu</strong> — czyli czynności, które z zewnątrz wyglądają jak zwykła organizacja transportu. Osoby wykonujące takie zadania bywają przekonane, że „tylko umawiają kursy”.</p>\n<p>Zagrożenie karą do 12 lat plasuje ten czyn wśród najpoważniejszych przestępstw w obszarze prawa migracyjnego. Dla porównania: nielegalne powierzenie pracy to grzywna.</p>"
+   },
+   {
+    "h2": "Ostrzeżenie dla kierowców i osób rekrutowanych",
+    "html": "<p>Mechanizm opisany w tej sprawie powtarza się: kierowca dostaje „zlecenie przewozu osób” z atrakcyjną stawką, bez umowy, z poleceniem odebrania pasażerów w nietypowym miejscu i bez pytania o dokumenty.</p>\n<p>Sygnały ostrzegawcze są dość stałe: <strong>stawka wyraźnie powyżej rynkowej</strong>, <strong>brak jakiejkolwiek umowy i faktury</strong>, <strong>zakaz pytania pasażerów o dokumenty</strong>, <strong>odbiór w lesie, na parkingu lub przy drodze zamiast pod adresem</strong>, <strong>kontakt wyłącznie przez komunikator</strong>.</p>\n<p>Cudzoziemiec, który podejmie się takiego kursu, ryzykuje nie tylko utratę pobytu, ale odpowiedzialność karną za udział w zorganizowanej grupie przestępczej. Ryzyko jest nieproporcjonalne do zarobku.</p>\n<p>Jeżeli już otrzymałeś taką propozycję — nie przyjmuj jej i nie tłumacz się później nieświadomością. W aktach liczy się to, co faktycznie zrobiłeś, a nie to, co Ci powiedziano.</p>"
+   }
+  ],
+  "title_seo": "Akt oskarżenia za organizowanie przerzutu migrantów | COSC"
+ },
+ "2026-10-30-kontrola-zaklad-przetworczy-lomza-32-zatrzymanych-decyzje-powrotowe": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o kontroli legalności zatrudnienia w zakładzie przetwórczym",
+  "description": "Cudzoziemcy pracujący w jednym miejscu wskazali osiem różnych podmiotów jako pracodawców. Każdy odpowiada za legalność powierzenia pracy osobno.",
+  "h1": "Kontrola w zakładzie przetwórczym — 8 decyzji o powrocie i 32 zatrzymania",
+  "lead": "Kontrola Placówki SG w Białymstoku w zakładzie przetwórczym w powiecie łomżyńskim objęła ponad 80 osób i ujawniła układ ośmiu różnych podmiotów powierzających pracę w jednym miejscu.",
+  "nota_zrodlo": "Liczby wylegitymowanych i zatrzymanych, obywatelstwa oraz liczbę wszczętych kontroli podano za komunikatem Straży Granicznej z 30 października 2026 r.",
+  "powiazane": [
+   [
+    "artykul-agencja-pracy-tymczasowej-cudzoziemcy.html",
+    "Agencja pracy tymczasowej a cudzoziemcy"
+   ],
+   [
+    "artykul-rodzaje-zezwolen-na-prace-2026.html",
+    "Rodzaje zezwoleń na pracę w 2026 r."
+   ],
+   [
+    "artykul-czy-cudzoziemiec-podlega-zus.html",
+    "Czy cudzoziemiec podlega ZUS"
+   ],
+   [
+    "artykul-nielegalne-zatrudnienie-kary.html",
+    "Kary za nielegalne zatrudnienie cudzoziemca"
+   ],
+   [
+    "artykul-checklista-dokumentow-kontrola.html",
+    "Checklista dokumentów na kontrolę"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Skala działań",
+    "html": "<p>Wylegitymowano <strong>87 cudzoziemców</strong>, zatrzymano <strong>32 osoby</strong> — z Kolumbii, Wietnamu, Gwatemali, Indonezji, Kenii, Indii, Zimbabwe, Peru i Nepalu.</p>\n<p>Wydano <strong>8 decyzji o zobowiązaniu do powrotu</strong>, a wobec pozostałych zatrzymanych wszczęto postępowania powrotowe.</p>\n<p>W działaniach uczestniczyło około <strong>50 funkcjonariuszy SG</strong> i patrol Policji. Równolegle sprawdzano legalność pobytu w pobliskich miejscowościach.</p>"
+   },
+   {
+    "h2": "Osiem podmiotów w jednym zakładzie",
+    "html": "<p>To ustalenie wyróżnia tę sprawę. Cudzoziemcy pracujący <strong>w jednym miejscu wskazali jako pracodawców osiem różnych podmiotów</strong>. Wobec każdego z nich SG wszczęła odrębną kontrolę legalności powierzenia pracy.</p>\n<p>Taki układ — zakład, kilka spółek i agencji, pracownicy rozdzieleni między nie — bywa zgodny z prawem. Ale utrudnia kontrolę i właśnie dlatego przyciąga jej uwagę.</p>\n<p>Dla samego cudzoziemca rodzi konkretne ryzyko: często <strong>nie wie, który podmiot jest formalnie jego pracodawcą</strong>. A to ten podmiot musi być wskazany w zezwoleniu albo oświadczeniu.</p>"
+   },
+   {
+    "h2": "Co z tego wynika",
+    "html": "<p>Reguła jest jasna: przy pracy w jednym zakładzie na rzecz kilku podmiotów <strong>każdy z nich odpowiada za legalność powierzenia pracy osobno</strong>. A cudzoziemiec bez tytułu do pobytu lub pracy naraża się na zobowiązanie do powrotu <strong>niezależnie od tego, kto formalnie jest jego pracodawcą</strong>.</p>\n<p>Trzy rzeczy, które warto wiedzieć o własnym zatrudnieniu — i które można sprawdzić w kilka minut:</p>\n<p><strong>Nazwa i NIP podmiotu</strong>, który Cię zatrudnia — ta z umowy, nie nazwa zakładu na bramie.<br>\n<strong>Czy ten właśnie podmiot</strong> figuruje w Twoim zezwoleniu lub oświadczeniu.<br>\n<strong>Czy jesteś zgłoszony do ZUS</strong> przez ten podmiot — widać to na koncie w PUE.</p>\n<p>Rozbieżność w którymkolwiek punkcie to sygnał do wyjaśnienia, zanim zrobi to kontrola.</p>"
+   }
+  ],
+  "title_seo": "Osiem podmiotów jako pracodawcy w jednym zakładzie | COSC"
  },
  "2026-10-30-wniosek-pobytowy-nie-legalizuje-pobytu-indie-krakow-zakaz-wjazdu": {
   "alt": "Ilustracja redakcyjna COSC do wiadomości o wniosku pobytowym złożonym bez podstawy pobytu",
