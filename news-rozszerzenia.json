@@ -1,4 +1,180 @@
 {
+ "2026-11-24-rpo-mswia-dokument-podrozy-ochrona-uzupelniajaca": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o ważności dokumentu podróży dla cudzoziemca",
+  "description": "RPO wskazuje rozbieżność: unijne rozporządzenie wymaga ważności powyżej roku, polska ustawa daje rok. MSWiA nie planuje rozwiązań przejściowych.",
+  "h1": "Dokument podróży przy ochronie uzupełniającej — prawo UE wymaga dłuższej ważności niż rok",
+  "lead": "Rzecznik Praw Obywatelskich opublikował wystąpienie do MSWiA i odpowiedź resortu w sprawie dokumentów podróży osób objętych ochroną uzupełniającą. Resort przyznaje, że obecny dokument nie spełnia wymogów UE.",
+  "nota_zrodlo": "Treść wystąpienia (BPW.540.12.2026), stanowisko MSWiA oraz powołane przepisy podano za materiałem opublikowanym przez RPO 6 listopada 2026 r.",
+  "powiazane": [
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-zaswiadczenie-zamiast-stempla.html",
+    "Zaświadczenie zamiast stempla w paszporcie"
+   ],
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ],
+   [
+    "artykul-brak-wezwania-z-urzedu-karta-pobytu.html",
+    "Brak wezwania z urzędu w sprawie karty pobytu"
+   ],
+   [
+    "artykul-dowod-doreczenia-wezwania-urzad.html",
+    "Dowód doręczenia wezwania z urzędu"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Na czym polega rozbieżność",
+    "html": "<p>Od <strong>1 lipca 2026 r.</strong> stosuje się rozporządzenie (UE) 2024/1347. Zgodnie z jego art. 25 ust. 2 osoby, które nie mogą otrzymać paszportu krajowego ani przedłużyć jego ważności, mają otrzymywać dokument <strong>ważny dłużej niż jeden rok</strong>, spełniający unijne normy zabezpieczeń i danych biometrycznych — o ile nie sprzeciwiają się temu ważne względy bezpieczeństwa narodowego lub porządku publicznego.</p>\n<p>Tymczasem polski dokument podróży dla cudzoziemca jest według ustawy o cudzoziemcach ważny <strong>rok od wydania</strong>.</p>"
+   },
+   {
+    "h2": "Stanowisko MSWiA",
+    "html": "<p>Jak podaje RPO, MSWiA <strong>przyznaje, że obecny dokument nie spełnia wymogów UE</strong>. Resort pracuje nad nowym wzorem, zmianami ustawowymi i dostosowaniem systemów informatycznych.</p>\n<p>Jednocześnie — i to jest najistotniejsza część odpowiedzi — <strong>nie widzi potrzeby rozwiązań przejściowych</strong>. Oznacza to, że do czasu zmiany przepisów obowiązuje dotychczasowy roczny okres ważności.</p>"
+   },
+   {
+    "h2": "Co powinien zrobić posiadacz takiego dokumentu",
+    "html": "<p>Praktyczny wniosek jest jednoznaczny: <strong>licz się z roczną ważnością i wystąp o kolejny dokument odpowiednio wcześnie</strong>. Powołanie się na przepis unijny nie spowoduje dziś wydania dokumentu na dłuższy okres — organ stosuje obowiązującą ustawę.</p>\n<p>Roczna ważność ma skutki, które łatwo przeoczyć. Linie lotnicze i urzędy innych państw często wymagają dokumentu ważnego <strong>jeszcze przez kilka miesięcy po planowanym powrocie</strong>. Przy dokumencie rocznym oznacza to, że realne okno użyteczności jest krótsze niż sam okres ważności.</p>\n<p>Drugi skutek dotyczy wniosków pobytowych: postępowanie potrafi trwać dłużej niż ważność dokumentu, co wymusza wymianę w jego trakcie. Warto zaplanować to z góry, zamiast reagować po fakcie.</p>\n<p>Sygnał RPO jest sam w sobie wartościowy: zmiana się szykuje, ale <strong>nie ma dziś przepisu przejściowego</strong>, na który można by się powołać.</p>"
+   }
+  ],
+  "title_seo": "Dokument podróży przy ochronie uzupełniającej | COSC"
+ },
+ "2026-11-24-sg-balice-nowe-dane-paszport-zakaz-wjazdu-dochodzenie": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o wykryciu zakazu wjazdu mimo zmiany danych w paszporcie",
+  "description": "Analiza danych biometrycznych wykazała, że podróżny jest objęty zakazem wjazdu do Schengen. Zmiana danych w dokumencie niczego nie zmieniła.",
+  "h1": "Paszport na nowe dane mimo zakazu wjazdu — odmowa i dochodzenie karne",
+  "lead": "Na lotnisku Kraków-Balice odmówiono wjazdu obywatelowi Albanii, który przedstawił paszport ze zmienionymi danymi osobowymi. Biometria ujawniła obowiązujący wobec niego zakaz wjazdu do strefy Schengen.",
+  "nota_zrodlo": "Datę kontroli, sposób weryfikacji i przebieg postępowania podano za komunikatem Straży Granicznej.",
+  "powiazane": [
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ],
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ],
+   [
+    "artykul-falszywe-oferty-pracy-cudzoziemcy.html",
+    "Fałszywe oferty pracy dla cudzoziemców"
+   ],
+   [
+    "artykul-zaswiadczenie-zamiast-stempla.html",
+    "Zaświadczenie zamiast stempla w paszporcie"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Jak wykryto zakaz",
+    "html": "<p>Do kontroli doszło <strong>20 listopada 2026 r.</strong> Podróżny przedstawił paszport ze zmienionymi danymi osobowymi — dokument sam w sobie nie budził zastrzeżeń.</p>\n<p>Rozstrzygnęła <strong>analiza danych biometrycznych zapisanych w dokumencie</strong>. Potwierdziła ona, że jest to osoba objęta zakazem wjazdu i pobytu na terytorium państw Schengen.</p>\n<p>Karpacki Oddział SG wszczął dochodzenie w sprawie usiłowania przekroczenia granicy wbrew przepisom <strong>przy użyciu podstępu</strong>. Według SG cudzoziemiec przyznał się do zarzucanego czynu i złożył wyjaśnienia. <strong>21 listopada</strong> wrócił drogą lotniczą do kraju wylotu.</p>"
+   },
+   {
+    "h2": "Dlaczego zmiana danych nie działa",
+    "html": "<p>Ta sprawa obala przekonanie, które wciąż krąży: że legalna zmiana imienia i nazwiska w kraju pochodzenia, a potem nowy paszport, „czyści” historię w systemach europejskich.</p>\n<p>Nie czyści, bo <strong>wpis w systemie nie jest przypisany do nazwiska, lecz do osoby</strong>. Dane biometryczne — wizerunek twarzy i odciski palców — pozostają te same niezależnie od tego, co wpisano w rubrykach dokumentu.</p>\n<p>Paszport w tej sprawie był prawdziwy, wydany przez właściwy organ. To nie wystarczyło.</p>"
+   },
+   {
+    "h2": "Dwa skutki zamiast jednego",
+    "html": "<p>Najważniejsza praktyczna różnica: osoba, która próbuje wjechać mimo zakazu, dostaje <strong>nie tylko odmowę wjazdu, ale i odrębne postępowanie karne</strong>.</p>\n<p>Gdyby ten sam człowiek przyjechał pod własnymi danymi, skutkiem byłaby wyłącznie odmowa wjazdu — rozstrzygnięcie administracyjne, bez sprawy karnej. Zmiana danych nie poprawiła więc jego sytuacji, tylko ją pogorszyła.</p>\n<p>Wniosek praktyczny jest inny, niż się wydaje: <strong>zakaz wjazdu ma określony czas trwania i można podejmować działania zmierzające do jego skrócenia</strong>. To jest droga, która istnieje. Próba obejścia zakazu zamyka ją i dokłada wyrok karny, który będzie widoczny przy każdym kolejnym wniosku.</p>"
+   }
+  ],
+  "title_seo": "Nowy paszport nie omija zakazu wjazdu — biometria | COSC"
+ },
+ "2026-11-24-sg-okecie-15-odmow-wjazdu-podrobione-tytuly-pobytowe": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o odmowach wjazdu na lotnisku",
+  "description": "Trzy różne przyczyny odmów w jeden weekend. Sam paszport nie wystarcza: trzeba wykazać cel i warunki pobytu oraz mieć niewykorzystany limit dni.",
+  "h1": "Odmowa wjazdu dla 15 cudzoziemców na Okęciu — trzy różne przyczyny",
+  "lead": "W weekend 21–22 listopada 2026 r. Placówka Straży Granicznej Warszawa-Okęcie odmówiła wjazdu piętnastu cudzoziemcom. Przyczyny układają się w trzy grupy.",
+  "nota_zrodlo": "Liczbę odmów, obywatelstwa i przyczyny podano za komunikatem Straży Granicznej.",
+  "powiazane": [
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ],
+   [
+    "artykul-srodki-finansowe-na-wjazd-projekt-2026.html",
+    "Środki finansowe na wjazd do Polski"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-falszywe-oferty-pracy-cudzoziemcy.html",
+    "Fałszywe oferty pracy dla cudzoziemców"
+   ],
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Podrobione tytuły pobytowe",
+    "html": "<p>Trzej obywatele Syrii, którzy przylecieli z Wietnamu, przedstawili według Straży Granicznej <strong>podrobione szwajcarskie tytuły pobytowe</strong>. Wszczęto wobec nich postępowania przygotowawcze w związku z usiłowaniem przekroczenia granicy przy użyciu sfałszowanych dokumentów.</p>\n<p>Po wyrażeniu przez nich woli ubiegania się o ochronę międzynarodową do sądu ma zostać skierowany wniosek o umieszczenie w strzeżonym ośrodku.</p>"
+   },
+   {
+    "h2": "Pozostałe dwanaście odmów",
+    "html": "<p>Pozostałe odmowy wynikały według SG głównie z trzech powodów: <strong>braku dokumentów pobytowych lub potwierdzających cel i warunki pobytu</strong>, <strong>wykorzystania dopuszczalnego pobytu bezwizowego</strong> oraz — wobec dwóch obywateli Ukrainy — <strong>wpisu do Systemu Informacyjnego Schengen</strong> jako osób niepożądanych w Polsce.</p>"
+   },
+   {
+    "h2": "Sam paszport nie wystarcza",
+    "html": "<p>To jest wniosek, który warto zapamiętać przed każdą podróżą. Ważny paszport otwiera kontrolę, ale jej nie kończy. Funkcjonariusz sprawdza jeszcze dwie rzeczy.</p>\n<p><strong>Cel i warunki pobytu.</strong> W praktyce: bilet powrotny, rezerwacja noclegu, zaproszenie, środki na utrzymanie, a przy wjeździe do pracy — dokument uprawniający do jej wykonywania. Odpowiedź „przyjechałem w odwiedziny”, której nic nie potwierdza, bywa podstawą odmowy.</p>\n<p><strong>Niewykorzystany limit dni.</strong> Liczony łącznie dla całej strefy Schengen, nie osobno dla każdego państwa.</p>\n<p>Trzecia rzecz — wpis w SIS — nie zależy już od tego, co masz przy sobie. Jeżeli kiedykolwiek wydano wobec Ciebie decyzję powrotową z zakazem wjazdu w którymkolwiek państwie strefy, sprawdź jej stan przed zakupem biletu. Dowiedzenie się o wpisie na lotnisku oznacza powrót tym samym rejsem.</p>"
+   }
+  ],
+  "title_seo": "15 odmów wjazdu na Okęciu w jeden weekend | COSC"
+ },
+ "2026-11-25-48-fikcyjnych-spolek-oswiadczenia-1073-cudzoziemcow-areszt": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o fikcyjnych spółkach rejestrujących oświadczenia o pracy",
+  "description": "Straż Graniczna podaje skalę procederu: pobyt 1073 obywateli Ukrainy oparty na oświadczeniach fikcyjnych spółek. Co to oznacza dla cudzoziemca.",
+  "h1": "Zarzuty w sprawie 48 fikcyjnych spółek rejestrujących oświadczenia o pracy",
+  "lead": "Straż Graniczna podaje, że 48 zarejestrowanych w Polsce fikcyjnych spółek wnioskowało o rejestrację oświadczeń o powierzeniu pracy. Miały one posłużyć do pobytu 1073 obywateli Ukrainy i 2 obywateli Gruzji.",
+  "nota_zrodlo": "Skalę procederu, daty i treść zarzutów podano za komunikatem Straży Granicznej. Tymczasowe aresztowanie nie przesądza o winie; śledztwo nadzoruje Prokuratura Rejonowa Gdańsk-Śródmieście.",
+  "powiazane": [
+   [
+    "artykul-oswiadczenie-o-powierzeniu-pracy-2026.html",
+    "Oświadczenie o powierzeniu pracy w 2026 r."
+   ],
+   [
+    "artykul-falszywe-oferty-pracy-cudzoziemcy.html",
+    "Fałszywe oferty pracy dla cudzoziemców"
+   ],
+   [
+    "artykul-czy-cudzoziemiec-podlega-zus.html",
+    "Czy cudzoziemiec podlega ZUS"
+   ],
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Co ustalono",
+    "html": "<p>Obywatelka Ukrainy została zatrzymana <strong>18 listopada 2026 r.</strong> na lotnisku Kraków-Balice przez funkcjonariuszy Placówki SG w Braniewie. Przedstawiono jej zarzuty <strong>udziału w zorganizowanej grupie przestępczej</strong> ułatwiającej cudzoziemcom przekraczanie granicy wbrew przepisom. Sąd zastosował tymczasowe aresztowanie na 3 miesiące.</p>\n<p>Według Straży Granicznej grupa miała działać w latach <strong>2021–2025</strong>. W Polsce zarejestrowano <strong>48 fikcyjnych spółek</strong>, które wnioskowały do urzędów o rejestrację oświadczeń o zamiarze powierzenia pracy cudzoziemcom. SG podaje także nielegalne przekroczenie granicy przez 135 obywateli Białorusi.</p>\n<p>Trzy inne osoby zatrzymane w październiku 2025 r. zostały już <strong>nieprawomocnie skazane</strong> na kary pozbawienia wolności.</p>"
+   },
+   {
+    "h2": "Co to oznacza dla cudzoziemca, który dostał takie oświadczenie",
+    "html": "<p>To jest pytanie, które zadaje sobie każda z tysiąca osób wymienionych w tym komunikacie. Odpowiedź jest niewygodna: <strong>skutki pobytowe powstają niezależnie od tego, czy cudzoziemiec wiedział o fikcyjności spółki</strong>.</p>\n<p>Mechanizm jest prosty. Oświadczenie wystawione przez podmiot, który nie prowadzi działalności i nie zamierza nikogo zatrudnić, nie odpowiada rzeczywistości. Jeżeli cel i warunki pobytu okażą się <strong>niezgodne z deklarowanymi</strong>, a przepisy nie dopuszczają ich zmiany, jest to podstawa decyzji o zobowiązaniu do powrotu.</p>\n<p>Odpowiedzialność karna to osobna sprawa i wymaga świadomego udziału. Skutek pobytowy — nie.</p>"
+   },
+   {
+    "h2": "Jak sprawdzić, czy pracodawca jest prawdziwy",
+    "html": "<p>Sygnały ostrzegawcze są dość powtarzalne. <strong>Opłata za samo oświadczenie</strong> — legalne oświadczenie rejestruje pracodawca, który chce kogoś zatrudnić, a nie sprzedaje dokument. <strong>Brak realnego miejsca pracy</strong> — adres spółki w wirtualnym biurze, brak kontaktu poza pośrednikiem. <strong>Zapewnienie, że „pracować nie trzeba”</strong> — oświadczenie dotyczy pracy, a nie samego pobytu.</p>\n<p>Co można sprawdzić samodzielnie: wpis spółki w Krajowym Rejestrze Sądowym (data rejestracji, przedmiot działalności, adres), a po podjęciu pracy — <strong>zgłoszenie do ZUS</strong>, widoczne na własnym koncie w PUE.</p>\n<p>Jeżeli podejrzewasz, że Twoje oświadczenie pochodzi od takiego podmiotu, nie czekaj na kontrolę. Zmiana podstawy pobytu jest możliwa, dopóki Twój pobyt jest legalny — potem pozostaje już tylko odwołanie.</p>"
+   }
+  ],
+  "title_seo": "48 fikcyjnych spółek i oświadczenia o pracy: zarzuty | COSC"
+ },
  "2026-11-25-druk-3400-europejski-portfel-tozsamosci-cudzoziemcy-wojewoda": {
   "alt": "Ilustracja redakcyjna COSC do wiadomości o projekcie europejskiego portfela tożsamości cyfrowej",
   "description": "Rządowy projekt (druk nr 3400) zakłada potwierdzanie tożsamości u wojewody, żeby portfel mogli uzyskać także rezydenci bez polskiego dowodu.",
