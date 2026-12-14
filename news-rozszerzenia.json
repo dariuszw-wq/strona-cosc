@@ -1,4 +1,180 @@
 {
+ "2026-09-11-wykaz-osob-niepozadanych-trzy-scenariusze": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o trzech różnych rozstrzygnięciach po jednej kontroli pobytu",
+  "description": "Ośrodek strzeżony, doprowadzenie do granicy albo 30 dni na wyjazd. O trybie decyduje zachowanie wobec wcześniejszych decyzji.",
+  "h1": "Wpis do wykazu osób niepożądanych i jedna kontrola — trzy różne skutki",
+  "lead": "Podczas jednej kontroli legalności pobytu w Łodzi Straż Graniczna zatrzymała trzech cudzoziemców i w każdej sprawie zastosowała inny środek. Porównanie tych trzech rozstrzygnięć jest pouczające.",
+  "nota_zrodlo": "Okoliczności trzech spraw i zastosowane środki podano za komunikatem Straży Granicznej.",
+  "powiazane": [
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-dowod-doreczenia-wezwania-urzad.html",
+    "Dowód doręczenia wezwania z urzędu"
+   ],
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ],
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Trzy sprawy, trzy środki",
+    "html": "<p><strong>Sprawa pierwsza</strong> — osoba opuszczająca zakład karny i <strong>nieposiadająca żadnych dokumentów</strong>. Skierowano do sądu wniosek o <strong>umieszczenie w strzeżonym ośrodku</strong> dla cudzoziemców.</p>\n<p><strong>Sprawa druga</strong> — osoba <strong>uchylająca się od wykonania wcześniejszej decyzji</strong> o zobowiązaniu do powrotu, której dane figurowały w wykazie cudzoziemców niepożądanych. Decyzję wykonano <strong>przymusowo</strong>: mężczyznę doprowadzono do granicy w Dorohusku i przekazano ukraińskiej służbie granicznej.</p>\n<p><strong>Sprawa trzecia</strong> — również osoba z wykazu, ale bez tych obciążeń. Wydano decyzję o zobowiązaniu do powrotu z <strong>terminem 30 dni na dobrowolny wyjazd</strong>.</p>"
+   },
+   {
+    "h2": "Co przesądza o trybie",
+    "html": "<p>Z zestawienia wynika reguła praktyczna: o tym, czy cudzoziemiec dostanie termin na dobrowolny wyjazd, czy zostanie doprowadzony do granicy albo umieszczony w ośrodku, <strong>decyduje nie samo naruszenie przepisów pobytowych</strong>, lecz trzy inne okoliczności:</p>\n<p><strong>Czy wykonuje wcześniejsze decyzje.</strong> Uchylanie się od wykonania decyzji powrotowej to najpoważniejsza z tych okoliczności — prowadzi wprost do przymusowego wykonania.<br>\n<strong>Czy posiada dokumenty.</strong> Ich brak uniemożliwia organizację wyjazdu i uzasadnia detencję na czas uzyskania dokumentu podróży.<br>\n<strong>Czy jego dane znajdują się w wykazie</strong> osób niepożądanych.</p>\n<p>Co istotne: dwie z trzech osób figurowały w wykazie, a mimo to tylko jedna została doprowadzona do granicy. <strong>Sam wpis nie przesądza trybu</strong> — przesądza zachowanie wobec wcześniejszych rozstrzygnięć.</p>"
+   },
+   {
+    "h2": "Dlaczego 30 dni ma znaczenie",
+    "html": "<p>Różnica między trzecim a drugim scenariuszem jest ogromna w skutkach praktycznych.</p>\n<p><strong>Trzydzieści dni</strong> pozwala rozliczyć się z pracodawcą, wypowiedzieć najem, odebrać rzeczy, pożegnać rodzinę i wyjechać na własnych warunkach — zwykle też taniej i spokojniej.</p>\n<p><strong>Doprowadzenie do granicy</strong> oznacza wyjazd pod konwojem, bez czasu na cokolwiek. <strong>Strzeżony ośrodek</strong> to pozbawienie wolności na czas organizacji powrotu.</p>\n<p>Wniosek jest jeden: jeżeli otrzymałeś decyzję o zobowiązaniu do powrotu z terminem dobrowolnego wyjazdu, <strong>skorzystaj z niego albo zaskarż decyzję w terminie</strong>. Zignorowanie jej nie odsuwa problemu — przenosi sprawę do scenariusza drugiego, z gorszymi warunkami i zwykle dłuższym zakazem wjazdu.</p>"
+   }
+  ],
+  "title_seo": "Jedna kontrola, trzy różne skutki | COSC"
+ },
+ "2026-09-12-kronika-tygodnia": {
+  "alt": "Ilustracja redakcyjna COSC do tygodniowego przeglądu kontroli granicznych",
+  "description": "Przegląd 5–10 września: niezapłacone kary na przejściach, podrobione prawa jazdy i mandaty za zachowanie na pokładzie.",
+  "h1": "Tydzień w kontrolach granicznych — cztery sprawy i grzywny zamiast decyzji powrotowych",
+  "lead": "W dniach 5–10 września 2026 r. Straż Graniczna opisała cztery sprawy obejmujące dziesięciu cudzoziemców. W żadnej nie wydano decyzji powrotowej ani zakazu wjazdu.",
+  "nota_zrodlo": "Okoliczności czterech spraw i statystyki oddziału podano za komunikatami Straży Granicznej z tego tygodnia.",
+  "powiazane": [
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ],
+   [
+    "artykul-checklista-dokumentow-kontrola.html",
+    "Checklista dokumentów na kontrolę"
+   ],
+   [
+    "artykul-zaswiadczenie-zamiast-stempla.html",
+    "Zaświadczenie zamiast stempla w paszporcie"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Niezapłacone kary i podrobione prawa jazdy",
+    "html": "<p>Najczęstszą podstawą zatrzymania na drogowych przejściach granicznych była <strong>niezapłacona kara finansowa orzeczona wcześniej w Polsce</strong>. Na przejściu w Bezledach zatrzymano obywatela Litwy i obywatela Rosji — po uiszczeniu należności kontynuowali podróż.</p>\n<p>Drugi powtarzalny wzorzec to <strong>podrobione prawa jazdy ujawniane przy odprawie na wyjazd z Polski</strong>. W Korczowej zakwestionowano dokumenty obywatela Ukrainy i obywatela Mołdawii; obaj usłyszeli zarzut posłużenia się fałszywym dokumentem i dobrowolnie poddali się karze grzywny <strong>1500 zł</strong>. Ostateczne rozstrzygnięcie należy do sądu.</p>\n<p>Skala tego zjawiska zaskakuje: od początku roku w Bieszczadzkim Oddziale ujawniono ponad <strong>400 podrobionych praw jazdy</strong>, wydanych rzekomo przez władze <strong>12 państw</strong>.</p>"
+   },
+   {
+    "h2": "Mandaty za zachowanie na pokładzie",
+    "html": "<p>Trzecia sprawa dotyczyła zachowania w samolocie: <strong>pięciu obywateli Izraela</strong> wyprowadzono z czarteru z Tel Awiwu w Rzeszowie-Jasionce i ukarano <strong>mandatami po 500 zł</strong> za wykroczenie.</p>\n<p>Warto wiedzieć, że zachowanie na pokładzie samolotu podlega kontroli Straży Granicznej po wylądowaniu, a kapitan może zażądać interwencji służb. Przy poważniejszych incydentach konsekwencje bywają znacznie dalej idące niż mandat — z zakazem wjazdu włącznie.</p>"
+   },
+   {
+    "h2": "Czego uczy ten tydzień",
+    "html": "<p>Wyróżnik tego zestawienia jest pozytywny: <strong>w żadnej z czterech spraw nie wydano decyzji powrotowej ani zakazu wjazdu</strong>. Wszystkie zakończyły się grzywną albo zapłatą zaległej kary — i kontynuowaniem podróży.</p>\n<p>To przypomnienie, że nie każda sprawa z udziałem cudzoziemca kończy się skutkiem pobytowym. Reakcja organu jest proporcjonalna do naruszenia.</p>\n<p>Dwa wnioski praktyczne:</p>\n<p><strong>Zaległa kara zatrzyma Cię na granicy.</strong> Mandat albo grzywna orzeczone w Polsce i niezapłacone ujawniają się przy przekraczaniu granicy — w obie strony. Warto uregulować je przed podróżą, a nie przy szlabanie.</p>\n<p><strong>Podrobione prawo jazdy ujawnia się przy wyjeździe.</strong> Czterysta takich dokumentów w jednym oddziale w niecały rok oznacza, że weryfikacja jest rutynowa i skuteczna. Jeżeli Twoje prawo jazdy pochodzi z niepewnego źródła, posługiwanie się nim to osobne przestępstwo — a przy okazji zagrożenie dla statusu pobytowego.</p>"
+   }
+  ],
+  "title_seo": "Tydzień w kontrolach: grzywny zamiast powrotów | COSC"
+ },
+ "2026-09-12-piecioletni-zakaz-wjazdu-po-karze-wiezienia": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o decyzji powrotowej wydanej po odbyciu kary",
+  "description": "Skazanie za przestępstwo w kraju pobytu ma następstwo pobytowe. O długości zakazu rozstrzyga się w samej decyzji powrotowej.",
+  "h1": "Pięcioletni zakaz wjazdu po odbyciu kary — decyzję wykonano w ciągu doby",
+  "lead": "Wobec 34-letniego obywatela Filipin wydano decyzję zobowiązującą do powrotu z zakazem wjazdu do Polski i państw strefy Schengen na 5 lat. Dzień po zatrzymaniu opuścił Polskę.",
+  "nota_zrodlo": "Datę zatrzymania, podstawę wcześniejszej kary i przebieg wykonania decyzji podano za komunikatem Straży Granicznej.",
+  "powiazane": [
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-dowod-doreczenia-wezwania-urzad.html",
+    "Dowód doręczenia wezwania z urzędu"
+   ],
+   [
+    "artykul-oplata-skarbowa-cudzoziemiec-pelnomocnictwo.html",
+    "Opłata skarbowa i pełnomocnictwo"
+   ],
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Przebieg sprawy",
+    "html": "<p>Cudzoziemiec został zatrzymany <strong>9 września 2026 r.</strong> przez funkcjonariuszy Placówki SG w Olsztynie podczas kontroli legalności pobytu. Wcześniej odbywał w Polsce <strong>karę pozbawienia wolności za kierowanie pojazdem w stanie nietrzeźwości</strong>.</p>\n<p><strong>Dzień później</strong> opuścił Polskę drogą lotniczą.</p>\n<p>Tempo jest tu warte uwagi: od zatrzymania do wyjazdu minęła doba.</p>"
+   },
+   {
+    "h2": "Dwie rzeczy istotne dla każdego cudzoziemca",
+    "html": "<p><strong>Pierwsza:</strong> skazanie za przestępstwo popełnione w kraju pobytu <strong>ma następstwo pobytowe</strong>. Odbycie kary nie zamyka sprawy — przeciwnie, bywa momentem, w którym wszczyna się postępowanie powrotowe.</p>\n<p>Warto zauważyć, czego dotyczyła ta sprawa: <strong>jazdy po alkoholu</strong>. Nie przestępczości zorganizowanej, nie przemytu, nie fałszowania dokumentów. Czynu, który w potocznym odbiorze bywa traktowany jako „sprawa drogowa”.</p>\n<p><strong>Druga:</strong> długość zakazu ponownego wjazdu jest orzekana <strong>w samej decyzji powrotowej</strong>. To w toku tego postępowania administracyjnego — a nie po jego zakończeniu — przypada moment na przedstawienie okoliczności przemawiających za krótszym okresem zakazu.</p>"
+   },
+   {
+    "h2": "Kiedy działać",
+    "html": "<p>Zakres zakazu może wynosić od sześciu miesięcy do dziesięciu lat. W tej sprawie orzeczono pięć lat — środek skali. O tym, gdzie w tym przedziale znajdzie się konkretna sprawa, decydują okoliczności przedstawione <strong>przed</strong> wydaniem decyzji.</p>\n<p>Co bierze się pod uwagę: długość dotychczasowego legalnego pobytu, więzi rodzinne w Polsce (zwłaszcza małoletnie dzieci), stan zdrowia, charakter i okoliczności czynu, postawę po jego popełnieniu.</p>\n<p>Te okoliczności trzeba <strong>udokumentować i przedstawić w toku postępowania</strong>. Organ nie poszukuje ich z własnej inicjatywy.</p>\n<p>Praktyczny wniosek, który powtarza się we wszystkich takich sprawach: <strong>postępowanie karne i pobytowe są odrębne</strong>. Obrońca w sprawie karnej nie prowadzi tej drugiej. Sprawę pobytową warto uruchomić już przy postawieniu zarzutów — a najpóźniej przed końcem odbywania kary, bo jak pokazuje ta sprawa, między opuszczeniem zakładu a wylotem może minąć jeden dzień.</p>"
+   }
+  ],
+  "title_seo": "Zakaz na 5 lat po karze: decyzja wykonana w dobę | COSC"
+ },
+ "2026-09-15-przekroczenie-pobytu-schengen-zakazy-wjazdu-poznan": {
+  "alt": "Ilustracja redakcyjna COSC do wiadomości o zakazach wjazdu za przekroczenie dozwolonego pobytu",
+  "description": "Samo przekroczenie limitu, bez innego naruszenia, wystarcza do wszczęcia postępowania powrotowego. Organ różnicuje długość zakazu.",
+  "h1": "Zakazy wjazdu na 8 miesięcy i 2 lata za przekroczenie dozwolonego pobytu",
+  "lead": "Pięciu obywateli Gruzji, którzy pozostali w strefie Schengen dłużej, niż pozwalały przepisy, otrzymało decyzje o zobowiązaniu do powrotu z zakazami wjazdu na 8 miesięcy i 2 lata.",
+  "nota_zrodlo": "Datę i miejsca zatrzymań oraz wymiar orzeczonych zakazów podano za komunikatem Straży Granicznej.",
+  "powiazane": [
+   [
+    "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "Praca na wizie i w ruchu bezwizowym"
+   ],
+   [
+    "artykul-karta-pobytu-czasowego.html",
+    "Karta pobytu czasowego w Polsce"
+   ],
+   [
+    "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "Cofnięcie, uchylenie i wygaśnięcie zezwolenia"
+   ],
+   [
+    "artykul-zaswiadczenie-zamiast-stempla.html",
+    "Zaświadczenie zamiast stempla w paszporcie"
+   ],
+   [
+    "artykul-mos-jak-zlozyc-wniosek.html",
+    "Jak złożyć wniosek o pobyt przez portal MOS"
+   ]
+  ],
+  "sekcje": [
+   {
+    "h2": "Przebieg",
+    "html": "<p>Straż Graniczna zatrzymała ich <strong>12 września</strong>: trzech podczas kontroli na lotnisku w <strong>Poznaniu-Ławicy</strong> (ci już wyjechali z Polski), dwóch kolejnych w toku kontroli legalności pobytu prowadzonej przez Nadodrzański Oddział SG.</p>\n<p>Wszyscy otrzymali decyzje o zobowiązaniu do powrotu, <strong>30 dni na opuszczenie Polski</strong> oraz zakazy ponownego wjazdu do państw strefy Schengen — <strong>na 8 miesięcy i na 2 lata</strong>.</p>"
+   },
+   {
+    "h2": "Samo przekroczenie limitu wystarcza",
+    "html": "<p>Sprawa pokazuje, że <strong>samo przekroczenie dozwolonego okresu pobytu — bez żadnego innego naruszenia prawa — wystarcza do wszczęcia postępowania powrotowego</strong>.</p>\n<p>Nie było tu przestępstwa, nielegalnej pracy ani fałszywych dokumentów. Były przekroczone dni.</p>\n<p>A skutkiem jest nie tylko wyjazd, lecz także <strong>wpisany do systemu zakaz wjazdu obejmujący całą strefę Schengen</strong> — czyli zamknięta droga do wszystkich państw strefy, nie tylko do Polski.</p>"
+   },
+   {
+    "h2": "Dlaczego zakazy się różnią",
+    "html": "<p>Element wart uwagi: <strong>długość zakazu nie jest jednakowa</strong>. Organ różnicuje ją w zależności od okoliczności sprawy — dlatego dwie osoby zatrzymane w tej samej akcji mogą otrzymać zakazy o różnym wymiarze.</p>\n<p>Osiem miesięcy a dwa lata to różnica zasadnicza dla kogoś, kto ma w Polsce pracę albo rodzinę. O tym, który wymiar zostanie orzeczony, decydują okoliczności przedstawione <strong>w toku postępowania</strong> — skala przekroczenia, przyczyny, więzi w Polsce, postawa po ujawnieniu.</p>\n<p>Dla cudzoziemca korzystającego z ruchu bezwizowego wniosek jest jednoznaczny: <strong>kontrola dopuszczalnego limitu dni pobytu jest jego własnym obowiązkiem</strong>, a jej zaniedbanie zamyka legalny powrót do pracy lub do rodziny na okres liczony w miesiącach albo latach.</p>\n<p>Limit 90 dni w każdym okresie 180 dni liczy się <strong>łącznie dla wszystkich państw Schengen</strong> i <strong>wstecz od dnia wjazdu</strong>. Komisja Europejska udostępnia bezpłatny kalkulator — warto sprawdzić stan przed, a nie po przekroczeniu.</p>"
+   }
+  ],
+  "title_seo": "Zakazy za przekroczenie pobytu: 8 miesięcy i 2 lata | COSC"
+ },
  "2026-09-17-kontrola-legalnosci-zatrudnienia-sosnowiec-zarzad": {
   "alt": "Ilustracja redakcyjna COSC do wiadomości o kontroli obejmującej zarząd spółki",
   "description": "Pięciu z siedmiu cudzoziemców pracowało bez zezwoleń i bez pisemnych umów. Kontrola sprawdziła też status prezesa i prokurenta.",
