@@ -1,6 +1,105 @@
 {
-  "updated": "2026-12-14T08:30:00+01:00",
+  "updated": "2026-12-15T08:30:00+01:00",
   "items": [
+    {
+      "id": "2026-12-15-dzu-1663-bialorus-oplaty-wizowe-do-31-12-2027",
+      "added": "2026-12-15",
+      "category": "Legislacja",
+      "title": "Obywatele Białorusi: obniżone opłaty za wizy przedłużone do 31 grudnia 2027 r.",
+      "summary": "Rozporządzenie Ministra Spraw Zagranicznych z 8 grudnia 2026 r. (Dz.U. 2026 poz. 1663), ogłoszone 11 grudnia 2026 r., przedłuża o rok obniżone opłaty konsularne dla obywateli Białorusi — dotychczas obowiązywały do 31 grudnia 2026 r., teraz do 31 grudnia 2027 r. Opłata za przyjęcie i rozpatrzenie wniosku o wizę krajową wynosi 60 euro. Bez opłaty (0 euro) rozpatrywane są wnioski o wizę jednolitą małoletnich w wieku od 12 do 18 lat oraz osób poniżej 25 lat uczestniczących w seminariach, konferencjach, imprezach sportowych, kulturalnych lub edukacyjnych organizowanych przez organizacje niekomercyjne, a także wnioski o wizę krajową w celu przyjazdu ze względów humanitarnych. Rozporządzenie wchodzi w życie 1 stycznia 2027 r. Reguła ogólna: wysokość opłaty wizowej zależy od taryfy obowiązującej w dniu złożenia wniosku w konsulacie.",
+      "source_name": "Dziennik Ustaw Rzeczypospolitej Polskiej",
+      "author": "",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1663/text.pdf",
+      "scope": "PL",
+      "t": {
+        "en": {
+          "title": "Citizens of Belarus: reduced visa fees extended until 31 December 2027",
+          "summary": "The Regulation of the Minister of Foreign Affairs of 8 December 2026 (Dz.U. 2026 poz. 1663), published on 11 December 2026, extends by one year the reduced consular fees for citizens of Belarus — previously applicable until 31 December 2026, now until 31 December 2027. The fee for accepting and examining a national visa application is 60 euro. Free of charge (0 euro) are applications for a uniform (Schengen) visa from minors aged 12 to 18 and from persons under 25 taking part in seminars, conferences, sports, cultural or educational events organised by non-profit organisations, as well as applications for a national visa for humanitarian reasons. The regulation enters into force on 1 January 2027. General rule: the visa fee depends on the tariff in force on the day the application is lodged at the consulate."
+        },
+        "es": {
+          "title": "Ciudadanos de Bielorrusia: tasas de visado reducidas prorrogadas hasta el 31 de diciembre de 2027",
+          "summary": "El Reglamento del Ministro de Asuntos Exteriores de 8 de diciembre de 2026 (Dz.U. 2026 poz. 1663), publicado el 11 de diciembre de 2026, prorroga un año las tasas consulares reducidas para los ciudadanos de Bielorrusia: hasta ahora se aplicaban hasta el 31 de diciembre de 2026 y ahora hasta el 31 de diciembre de 2027. La tasa por la admisión y tramitación de una solicitud de visado nacional es de 60 euros. Son gratuitas (0 euros) las solicitudes de visado uniforme (Schengen) de menores de entre 12 y 18 años y de personas menores de 25 años que participen en seminarios, conferencias o eventos deportivos, culturales o educativos organizados por organizaciones sin ánimo de lucro, así como las solicitudes de visado nacional por razones humanitarias. El reglamento entra en vigor el 1 de enero de 2027. Regla general: la tasa de visado depende de la tarifa vigente el día en que se presenta la solicitud en el consulado."
+        },
+        "uk": {
+          "title": "Громадяни Білорусі: знижені візові збори продовжено до 31 грудня 2027 р.",
+          "summary": "Розпорядження Міністра закордонних справ від 8 грудня 2026 р. (Dz.U. 2026 poz. 1663), оприлюднене 11 грудня 2026 р., на рік продовжує знижені консульські збори для громадян Білорусі — раніше вони діяли до 31 грудня 2026 р., тепер до 31 грудня 2027 р. Збір за прийняття та розгляд заяви на національну візу становить 60 євро. Безкоштовно (0 євро) розглядаються заяви на єдину (шенгенську) візу неповнолітніх віком від 12 до 18 років та осіб до 25 років, які беруть участь у семінарах, конференціях, спортивних, культурних чи освітніх заходах, організованих некомерційними організаціями, а також заяви на національну візу з гуманітарних причин. Розпорядження набирає чинності 1 січня 2027 р. Загальне правило: розмір візового збору залежить від тарифу, чинного на день подання заяви до консульства."
+        },
+        "ru": {
+          "title": "Граждане Беларуси: сниженные визовые сборы продлены до 31 декабря 2027 г.",
+          "summary": "Распоряжение Министра иностранных дел от 8 декабря 2026 г. (Dz.U. 2026 poz. 1663), опубликованное 11 декабря 2026 г., на год продлевает сниженные консульские сборы для граждан Беларуси — ранее они действовали до 31 декабря 2026 г., теперь до 31 декабря 2027 г. Сбор за приём и рассмотрение заявления на национальную визу составляет 60 евро. Бесплатно (0 евро) рассматриваются заявления на единую (шенгенскую) визу несовершеннолетних в возрасте от 12 до 18 лет и лиц младше 25 лет, участвующих в семинарах, конференциях, спортивных, культурных или образовательных мероприятиях, организованных некоммерческими организациями, а также заявления на национальную визу по гуманитарным причинам. Распоряжение вступает в силу 1 января 2027 г. Общее правило: размер визового сбора зависит от тарифа, действующего на день подачи заявления в консульство."
+        },
+        "fr": {
+          "title": "Citoyens biélorusses : frais de visa réduits prolongés jusqu'au 31 décembre 2027",
+          "summary": "Le règlement du ministre des Affaires étrangères du 8 décembre 2026 (Dz.U. 2026 poz. 1663), publié le 11 décembre 2026, prolonge d'un an les droits consulaires réduits pour les citoyens de Biélorussie : applicables jusqu'ici jusqu'au 31 décembre 2026, ils le sont désormais jusqu'au 31 décembre 2027. Les frais de réception et d'examen d'une demande de visa national s'élèvent à 60 euros. Sont gratuites (0 euro) les demandes de visa uniforme (Schengen) des mineurs âgés de 12 à 18 ans et des personnes de moins de 25 ans participant à des séminaires, conférences, manifestations sportives, culturelles ou éducatives organisés par des organisations à but non lucratif, ainsi que les demandes de visa national pour raisons humanitaires. Le règlement entre en vigueur le 1er janvier 2027. Règle générale : le montant des frais de visa dépend du tarif en vigueur le jour du dépôt de la demande au consulat."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15-sg-sosnowiec-praca-bez-zezwolenia-decyzje-o-powrocie-zakaz-1-rok",
+      "added": "2026-12-15",
+      "category": "Rynek pracy",
+      "title": "Praca bez zezwolenia: sześć decyzji o powrocie z rocznym zakazem wjazdu do strefy Schengen",
+      "summary": "Decyzje zobowiązujące do powrotu z zakazem ponownego wjazdu na terytorium państw strefy Schengen na rok otrzymało sześciu cudzoziemców — pięciu obywateli Kolumbii i obywatel Nigerii — którzy według Straży Granicznej pracowali bez wymaganego zezwolenia. Ujawniła to Placówka SG w Sosnowcu podczas weekendowych kontroli legalności pobytu i zatrudnienia, w których łącznie zatrzymano 9 cudzoziemców. 13 grudnia 2026 r. funkcjonariusze stwierdzili nielegalny pobyt obywatela Zimbabwe i dwóch obywateli Indii; wobec dwóch z nich trwają czynności zmierzające do wydania decyzji powrotowych, a obywatelowi Indii, który okazał rumuńską kartę pobytu, polecono niezwłoczny powrót do państwa, które ją wydało. Reguła ogólna: wykonywanie pracy bez wymaganego zezwolenia może skutkować decyzją o zobowiązaniu do powrotu połączoną z zakazem wjazdu do całej strefy Schengen.",
+      "source_name": "Straż Graniczna",
+      "author": "",
+      "url": "https://www.strazgraniczna.pl/pl/aktualnosci/16544,Pracowity-weekend-funkcjonariuszy-z-Sosnowca.html",
+      "scope": "PL",
+      "t": {
+        "en": {
+          "title": "Working without a permit: six return decisions with a one-year Schengen entry ban",
+          "summary": "Six foreigners — five citizens of Colombia and a citizen of Nigeria — who, according to the Border Guard, were working without the required permit received return decisions with a one-year ban on re-entry to the territory of the Schengen states. This was uncovered by the Border Guard Post in Sosnowiec during weekend checks on the legality of stay and employment, in which a total of 9 foreigners were detained. On 13 December 2026 officers found that a citizen of Zimbabwe and two citizens of India were staying illegally; proceedings to issue return decisions are under way for two of them, and the Indian citizen who presented a Romanian residence card was instructed to return promptly to the state that issued it. General rule: performing work without the required permit may result in a return decision combined with an entry ban covering the entire Schengen area."
+        },
+        "es": {
+          "title": "Trabajo sin permiso: seis decisiones de retorno con prohibición de entrada en Schengen durante un año",
+          "summary": "Seis extranjeros —cinco ciudadanos de Colombia y un ciudadano de Nigeria— que, según la Guardia de Fronteras, trabajaban sin el permiso exigido recibieron decisiones de retorno con prohibición de volver a entrar en el territorio de los Estados del espacio Schengen durante un año. Lo detectó el Puesto de la Guardia de Fronteras de Sosnowiec en controles de fin de semana sobre la legalidad de la estancia y del empleo, en los que se detuvo en total a 9 extranjeros. El 13 de diciembre de 2026 los agentes constataron la estancia ilegal de un ciudadano de Zimbabue y de dos ciudadanos de la India; respecto de dos de ellos se tramitan las actuaciones para dictar decisiones de retorno, y al ciudadano indio que presentó una tarjeta de residencia rumana se le ordenó regresar sin demora al Estado que la expidió. Regla general: trabajar sin el permiso exigido puede dar lugar a una decisión de retorno acompañada de una prohibición de entrada en todo el espacio Schengen."
+        },
+        "uk": {
+          "title": "Робота без дозволу: шість рішень про зобов'язання до повернення з річною забороною в'їзду до Шенгену",
+          "summary": "Рішення про зобов'язання до повернення із забороною повторного в'їзду на територію держав Шенгенської зони на рік отримали шестеро іноземців — п'ятеро громадян Колумбії та громадянин Нігерії, які, за даними Прикордонної служби, працювали без необхідного дозволу. Це виявив Пост Прикордонної служби в Сосновці під час перевірок законності перебування та працевлаштування у вихідні, під час яких загалом затримали 9 іноземців. 13 грудня 2026 р. співробітники встановили незаконне перебування громадянина Зімбабве та двох громадян Індії; щодо двох із них тривають дії з метою видання рішень про повернення, а громадянину Індії, який пред'явив румунську карту перебування, наказали негайно повернутися до держави, яка її видала. Загальне правило: виконання роботи без необхідного дозволу може призвести до рішення про зобов'язання до повернення разом із забороною в'їзду до всієї Шенгенської зони."
+        },
+        "ru": {
+          "title": "Работа без разрешения: шесть решений об обязанности возвращения с годичным запретом въезда в Шенген",
+          "summary": "Решения об обязанности возвращения с запретом повторного въезда на территорию государств Шенгенской зоны на год получили шесть иностранцев — пять граждан Колумбии и гражданин Нигерии, которые, по данным Пограничной службы, работали без необходимого разрешения. Это выявил Пост Пограничной службы в Сосновце в ходе проверок законности пребывания и трудоустройства в выходные, в ходе которых всего задержали 9 иностранцев. 13 декабря 2026 г. сотрудники установили незаконное пребывание гражданина Зимбабве и двух граждан Индии; в отношении двух из них ведутся действия по вынесению решений о возвращении, а гражданину Индии, предъявившему румынскую карту пребывания, предписано незамедлительно вернуться в государство, которое её выдало. Общее правило: выполнение работы без необходимого разрешения может повлечь решение об обязанности возвращения вместе с запретом въезда во всю Шенгенскую зону."
+        },
+        "fr": {
+          "title": "Travail sans permis : six décisions de retour assorties d'une interdiction d'entrée Schengen d'un an",
+          "summary": "Six étrangers — cinq citoyens de Colombie et un citoyen du Nigeria — qui, selon les gardes-frontières, travaillaient sans le permis requis ont reçu des décisions d'obligation de retour assorties d'une interdiction de retour sur le territoire des États de l'espace Schengen pendant un an. Les faits ont été constatés par le Poste des gardes-frontières de Sosnowiec lors de contrôles de la légalité du séjour et de l'emploi menés le week-end, au cours desquels 9 étrangers au total ont été interpellés. Le 13 décembre 2026, les agents ont constaté le séjour irrégulier d'un citoyen du Zimbabwe et de deux citoyens indiens ; des démarches en vue de décisions de retour sont en cours pour deux d'entre eux, et le citoyen indien qui a présenté une carte de séjour roumaine s'est vu ordonner de retourner sans délai dans l'État qui l'a délivrée. Règle générale : travailler sans le permis requis peut entraîner une décision d'obligation de retour assortie d'une interdiction d'entrée dans tout l'espace Schengen."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15-sg-okecie-odmowa-wjazdu-cofniecie-wizy-schengen",
+      "added": "2026-12-15",
+      "category": "Bezpieczeństwo",
+      "title": "Odmowa wjazdu i cofnięcie wizy Schengen na Okęciu: anulowane rezerwacje i brak środków na pobyt",
+      "summary": "Decyzjami o odmowie wjazdu do Polski i cofnięciu wizy zakończyła się 13 grudnia 2026 r. odprawa obywatela Armenii, który przyleciał z Erywania na lotnisko Warszawa-Okęcie z bułgarską wizą Schengen jednokrotnego wjazdu. Według Placówki SG Warszawa-Okęcie deklarował cel turystyczny i podróż przez Polskę do Włoch, jednak okazane rezerwacje biletów i noclegów zostały wcześniej anulowane, a podróżny nie miał wystarczających środków na pokrycie kosztów pobytu. W niezgłoszonym bagażu rejestrowanym SG ujawniła 19 tys. sztuk papierosów (950 paczek) bez znaków akcyzy; według komunikatu mężczyzna usłyszy zarzuty związane z usiłowaniem przekroczenia granicy wbrew przepisom. Reguła ogólna: ważna wiza nie przesądza o wjeździe — na granicy trzeba wykazać deklarowany cel podróży i środki na pobyt, a ich brak może skutkować odmową wjazdu i cofnięciem wizy.",
+      "source_name": "Straż Graniczna",
+      "author": "",
+      "url": "https://www.strazgraniczna.pl/pl/aktualnosci/16546,Odmowa-wjazdu-do-Polski-i-cofnieta-wiza.html",
+      "scope": "PL",
+      "t": {
+        "en": {
+          "title": "Entry refused and Schengen visa revoked at Okęcie: cancelled bookings and insufficient funds",
+          "summary": "The border check of a citizen of Armenia who flew from Yerevan to Warsaw-Okęcie airport holding a single-entry Schengen visa issued by Bulgaria ended on 13 December 2026 with decisions refusing entry to Poland and revoking the visa. According to the Warsaw-Okęcie Border Guard Post, he declared a tourist purpose and travel through Poland to Italy, but the ticket and accommodation bookings he presented had been cancelled earlier and he did not have sufficient funds to cover the costs of his stay. In his undeclared checked luggage the Border Guard found 19,000 cigarettes (950 packs) without excise stamps; according to the announcement, the man will be charged in connection with an attempt to cross the border in breach of the rules. General rule: a valid visa does not guarantee entry — at the border the declared purpose of travel and the means of subsistence must be shown, and their absence may lead to refusal of entry and revocation of the visa."
+        },
+        "es": {
+          "title": "Denegación de entrada y retirada del visado Schengen en Okęcie: reservas canceladas y falta de medios",
+          "summary": "El control fronterizo de un ciudadano de Armenia que llegó en avión desde Ereván al aeropuerto de Varsovia-Okęcie con un visado Schengen de entrada única expedido por Bulgaria terminó el 13 de diciembre de 2026 con decisiones de denegación de entrada en Polonia y de retirada del visado. Según el Puesto de la Guardia de Fronteras de Varsovia-Okęcie, declaró un fin turístico y un viaje a Italia a través de Polonia, pero las reservas de billetes y alojamiento que presentó habían sido canceladas con anterioridad y no disponía de medios suficientes para cubrir los gastos de estancia. En su equipaje facturado no declarado la Guardia de Fronteras halló 19 000 cigarrillos (950 cajetillas) sin precintas fiscales; según el comunicado, el hombre será acusado en relación con la tentativa de cruzar la frontera infringiendo la normativa. Regla general: un visado válido no garantiza la entrada; en la frontera hay que acreditar el motivo declarado del viaje y los medios de subsistencia, y su falta puede dar lugar a la denegación de entrada y a la retirada del visado."
+        },
+        "uk": {
+          "title": "Відмова у в'їзді та анулювання шенгенської візи в Окенці: скасовані бронювання й брак коштів",
+          "summary": "Прикордонний контроль громадянина Вірменії, який прилетів з Єревана до аеропорту Варшава-Окенце з болгарською шенгенською візою для одноразового в'їзду, завершився 13 грудня 2026 р. рішеннями про відмову у в'їзді до Польщі та анулювання візи. За даними Посту Прикордонної служби Варшава-Окенце, він заявив туристичну мету та подорож через Польщу до Італії, однак пред'явлені бронювання квитків і житла були раніше скасовані, а мандрівник не мав достатніх коштів на покриття витрат перебування. У незадекларованому зареєстрованому багажі Прикордонна служба виявила 19 тис. сигарет (950 пачок) без акцизних марок; згідно з повідомленням, чоловікові буде висунуто обвинувачення у зв'язку зі спробою перетину кордону з порушенням правил. Загальне правило: дійсна віза не гарантує в'їзду — на кордоні необхідно підтвердити заявлену мету поїздки та кошти на перебування, а їх відсутність може призвести до відмови у в'їзді та анулювання візи."
+        },
+        "ru": {
+          "title": "Отказ во въезде и аннулирование шенгенской визы в Окенце: отменённые брони и нехватка средств",
+          "summary": "Пограничный контроль гражданина Армении, прилетевшего из Еревана в аэропорт Варшава-Окенце с болгарской шенгенской визой для однократного въезда, завершился 13 декабря 2026 г. решениями об отказе во въезде в Польшу и аннулировании визы. По данным Поста Пограничной службы Варшава-Окенце, он заявил туристическую цель и поездку через Польшу в Италию, однако предъявленные брони билетов и жилья были ранее отменены, а у путешественника не было достаточных средств для покрытия расходов на пребывание. В незадекларированном зарегистрированном багаже Пограничная служба обнаружила 19 тыс. сигарет (950 пачек) без акцизных марок; согласно сообщению, мужчине будут предъявлены обвинения в связи с попыткой пересечения границы с нарушением правил. Общее правило: действующая виза не гарантирует въезд — на границе необходимо подтвердить заявленную цель поездки и средства на пребывание, а их отсутствие может повлечь отказ во въезде и аннулирование визы."
+        },
+        "fr": {
+          "title": "Refus d'entrée et retrait du visa Schengen à Okęcie : réservations annulées et ressources insuffisantes",
+          "summary": "Le contrôle frontalier d'un citoyen arménien arrivé par avion d'Erevan à l'aéroport de Varsovie-Okęcie avec un visa Schengen à entrée unique délivré par la Bulgarie s'est soldé le 13 décembre 2026 par des décisions de refus d'entrée en Pologne et de retrait du visa. Selon le Poste des gardes-frontières de Varsovie-Okęcie, il avait déclaré un motif touristique et un voyage vers l'Italie via la Pologne, mais les réservations de billets et d'hébergement présentées avaient été annulées auparavant et il ne disposait pas de ressources suffisantes pour couvrir les frais de séjour. Dans ses bagages enregistrés non déclarés, les gardes-frontières ont découvert 19 000 cigarettes (950 paquets) sans timbres fiscaux ; selon le communiqué, l'homme sera mis en cause pour tentative de franchissement de la frontière en violation des règles. Règle générale : un visa valide ne garantit pas l'entrée — à la frontière, il faut justifier du motif déclaré du voyage et des moyens de subsistance, dont l'absence peut entraîner un refus d'entrée et le retrait du visa."
+        }
+      }
+    },
     {
       "id": "2026-12-14-sg-zarzuty-handlu-ludzmi-maloletni-zbiorki-areszt",
       "added": "2026-12-14",
