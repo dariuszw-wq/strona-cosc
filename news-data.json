@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-19T10:15:00+01:00",
+  "updated": "2026-12-22T08:14:39+01:00",
   "items": [
+    {
+      "id": "2026-12-22-cudze-dokumenty-podrobione-prawo-jazdy-granica-litwa-zakaz-wjazdu",
+      "added": "2026-12-22",
+      "category": "Bezpieczeństwo",
+      "title": "Cudze dokumenty i podrobione prawo jazdy na granicy z Litwą: odmowa wjazdu, decyzja o powrocie i 6-letni zakaz wjazdu do Schengen",
+      "summary": "Według komunikatu Straży Granicznej z 21 grudnia 2026 r. 20 grudnia w tymczasowych punktach kontroli granicznej na granicy polsko-litewskiej (Ogrodniki i Budzisko) zatrzymano dwóch cudzoziemców. Obywatel Sudanu okazał oryginalny grecki dokument podróży i greckie zezwolenie na pobyt należące do innej osoby; dobrowolnie poddał się karze 10 miesięcy pozbawienia wolności z warunkowym zawieszeniem na 2 lata, otrzymał odmowę wjazdu do Polski i został przekazany stronie litewskiej. Obywatel Białorusi przedstawił podrobione białoruskie prawo jazdy; dobrowolnie poddał się karze 8 miesięcy pozbawienia wolności z warunkowym zawieszeniem na 2 lata, a ponadto wydano wobec niego decyzję zobowiązującą do powrotu i zakaz wjazdu do Polski oraz państw Schengen na 6 lat. Posłużenie się cudzym lub podrobionym dokumentem przy kontroli granicznej grozi nie tylko odpowiedzialnością karną, lecz także odmową wjazdu albo decyzją o powrocie z wieloletnim zakazem wjazdu.",
+      "source_name": "Straż Graniczna",
+      "author": "Dawid Siwicki",
+      "url": "https://www.strazgraniczna.pl/pl/aktualnosci/16587,Granica-polsko-litewska.html",
+      "scope": "PL",
+      "t": {
+        "en": {
+          "title": "Someone else's documents and a forged driving licence at the Lithuanian border: entry refusal, return decision and a 6-year Schengen entry ban",
+          "summary": "According to a Border Guard statement of 21 December 2026, on 20 December two foreigners were detained at temporary border checkpoints on the Polish-Lithuanian border (Ogrodniki and Budzisko). A citizen of Sudan presented a genuine Greek travel document and a Greek residence permit belonging to another person; he voluntarily submitted to a penalty of 10 months' imprisonment suspended for 2 years, was refused entry to Poland and handed over to the Lithuanian side. A citizen of Belarus presented a forged Belarusian driving licence; he voluntarily submitted to a penalty of 8 months' imprisonment suspended for 2 years, and was additionally issued a return decision and a 6-year ban on entering Poland and the Schengen states. Using someone else's or a forged document at a border check risks not only criminal liability but also refusal of entry or a return decision with a multi-year entry ban."
+        },
+        "es": {
+          "title": "Documentos ajenos y permiso de conducir falsificado en la frontera con Lituania: denegación de entrada, decisión de retorno y prohibición de entrada en Schengen de 6 años",
+          "summary": "Según un comunicado de la Guardia de Fronteras del 21 de diciembre de 2026, el 20 de diciembre dos extranjeros fueron detenidos en puestos temporales de control fronterizo en la frontera polaco-lituana (Ogrodniki y Budzisko). Un ciudadano de Sudán presentó un documento de viaje griego auténtico y un permiso de residencia griego pertenecientes a otra persona; se sometió voluntariamente a una pena de 10 meses de prisión con suspensión condicional durante 2 años, se le denegó la entrada en Polonia y fue entregado a la parte lituana. Un ciudadano de Bielorrusia presentó un permiso de conducir bielorruso falsificado; se sometió voluntariamente a una pena de 8 meses de prisión con suspensión condicional durante 2 años y, además, se dictó contra él una decisión de retorno y una prohibición de entrada en Polonia y en los Estados Schengen durante 6 años. Utilizar un documento ajeno o falsificado en un control fronterizo expone no solo a responsabilidad penal, sino también a la denegación de entrada o a una decisión de retorno con prohibición de entrada de varios años."
+        },
+        "uk": {
+          "title": "Чужі документи й підроблене посвідчення водія на кордоні з Литвою: відмова у в'їзді, рішення про повернення і 6-річна заборона в'їзду до Шенгену",
+          "summary": "Згідно з повідомленням Прикордонної служби від 21 грудня 2026 р., 20 грудня в тимчасових пунктах прикордонного контролю на польсько-литовському кордоні (Огродники та Будзиско) затримали двох іноземців. Громадянин Судану пред'явив оригінальний грецький проїзний документ і грецький дозвіл на проживання, що належали іншій особі; він добровільно погодився на покарання у вигляді 10 місяців позбавлення волі з умовним відтермінуванням на 2 роки, отримав відмову у в'їзді до Польщі та був переданий литовській стороні. Громадянин Білорусі пред'явив підроблене білоруське посвідчення водія; він добровільно погодився на покарання у вигляді 8 місяців позбавлення волі з умовним відтермінуванням на 2 роки, а крім того щодо нього видано рішення про зобов'язання до повернення та заборону в'їзду до Польщі й держав Шенгену на 6 років. Використання чужого або підробленого документа під час прикордонного контролю загрожує не лише кримінальною відповідальністю, а й відмовою у в'їзді або рішенням про повернення з багаторічною забороною в'їзду."
+        },
+        "ru": {
+          "title": "Чужие документы и поддельные водительские права на границе с Литвой: отказ во въезде, решение о возвращении и 6-летний запрет въезда в Шенген",
+          "summary": "Согласно сообщению Пограничной службы от 21 декабря 2026 г., 20 декабря во временных пунктах пограничного контроля на польско-литовской границе (Огродники и Будзиско) были задержаны двое иностранцев. Гражданин Судана предъявил подлинный греческий проездной документ и греческий вид на жительство, принадлежавшие другому лицу; он добровольно согласился на наказание в виде 10 месяцев лишения свободы условно с испытательным сроком 2 года, получил отказ во въезде в Польшу и был передан литовской стороне. Гражданин Беларуси предъявил поддельное белорусское водительское удостоверение; он добровольно согласился на наказание в виде 8 месяцев лишения свободы условно с испытательным сроком 2 года, кроме того, в отношении него вынесено решение об обязательстве вернуться и запрет въезда в Польшу и государства Шенгена на 6 лет. Использование чужого или поддельного документа при пограничном контроле грозит не только уголовной ответственностью, но и отказом во въезде или решением о возвращении с многолетним запретом въезда."
+        },
+        "fr": {
+          "title": "Documents d'autrui et permis de conduire falsifié à la frontière lituanienne : refus d'entrée, décision de retour et interdiction d'entrée dans Schengen de 6 ans",
+          "summary": "Selon un communiqué de la Garde-frontières du 21 décembre 2026, le 20 décembre, deux étrangers ont été interpellés à des points de contrôle frontalier temporaires à la frontière polono-lituanienne (Ogrodniki et Budzisko). Un ressortissant du Soudan a présenté un document de voyage grec authentique et un titre de séjour grec appartenant à une autre personne ; il s'est volontairement soumis à une peine de 10 mois d'emprisonnement avec sursis pendant 2 ans, s'est vu refuser l'entrée en Pologne et a été remis à la partie lituanienne. Un ressortissant du Bélarus a présenté un permis de conduire bélarusse falsifié ; il s'est volontairement soumis à une peine de 8 mois d'emprisonnement avec sursis pendant 2 ans et a en outre fait l'objet d'une décision de retour et d'une interdiction d'entrée en Pologne et dans les États Schengen pendant 6 ans. L'usage d'un document d'autrui ou falsifié lors d'un contrôle frontalier expose non seulement à une responsabilité pénale, mais aussi à un refus d'entrée ou à une décision de retour assortie d'une interdiction d'entrée de plusieurs années."
+        }
+      }
+    },
     {
       "id": "2026-12-19-przeglad-tygodnia",
       "added": "2026-12-19",
