@@ -573,3 +573,57 @@ function coscModernHeader(host) {
   if (document.body) start();
   else document.addEventListener('DOMContentLoaded', start);
 })();
+
+// Udostępnianie artykułów i porad w języku otwartej strony.
+(function () {
+  function addFacebookShare() {
+    const title = document.querySelector('h1');
+    const page = location.pathname.split('/').pop().replace(/\.html$/, '');
+    if (!title || !page || document.getElementById('cosc-share-fb')) return;
+    if (/^(gra-|formularz-|wniosek-karta-pobytu-|narzedzia$|regulamin$|polityka-prywatnosci$)/.test(page)) return;
+    // Starsze poradniki bez og:type=article.
+    const guides = [
+      '90-dias-schengen-polonia',
+      'family-reunification-poland',
+      'me-negaron-la-tarjeta-de-residencia',
+      'permanent-residence-permit-poland',
+      'punkty-potwierdzajace-profil-zaufany',
+      'reagrupacion-familiar-polonia',
+      'residencia-permanente-polonia',
+      'visa-nacional-polonia-desde-colombia',
+      'cambiar-de-empleador-polonia',
+      'jaki-wniosek-o-pobyt-zlozyc',
+      'karta-pobytu-prawnik-czy-pracodawca',
+      'mos-online-application',
+      'mos-solicitud-en-linea',
+      'preguntas-frecuentes',
+      'primeros-pasos-en-polonia',
+      'tarjeta-de-residencia-polonia',
+      'temporary-residence-permit-poland',
+      'trabajo-legal-polonia-colombianos',
+      'work-permit-poland'
+    ];
+    if (!document.querySelector('meta[property="og:type"][content="article"], article.story') &&
+        !page.startsWith('artykul-') && !guides.includes(page)) return;
+
+    const labels = {
+      pl: 'Udostępnij na Facebooku', en: 'Share on Facebook',
+      es: 'Compartir en Facebook', fr: 'Partager sur Facebook',
+      uk: 'Поділитися у Facebook', ru: 'Поделиться на Facebook'
+    };
+    const link = document.createElement('a');
+    link.id = 'cosc-share-fb';
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.href = 'https://www.facebook.com/sharer/sharer.php?u=' +
+      encodeURIComponent('https://cosc.org.pl' + location.pathname);
+    link.innerHTML = '<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-7H7.9V12h2.54V9.8c0-2.51 1.49-3.9 3.78-3.9 1.1 0 2.24.2 2.24.2v2.46H15.2c-1.24 0-1.64.77-1.64 1.56V12h2.78l-.45 2.88h-2.33v7A10 10 0 0 0 22 12Z"/></svg>';
+    link.append(labels[document.documentElement.lang.slice(0,2)] || labels.pl);
+    const style = document.createElement('style');
+    style.textContent = '#cosc-share-fb{display:flex;width:fit-content;max-width:100%;box-sizing:border-box;align-items:center;gap:8px;margin:14px 0 18px;padding:10px 15px;min-height:44px;background:#4636c9;color:white;border:1px solid white;border-radius:9px;font:600 15px/1.35 "IBM Plex Sans",sans-serif;text-decoration:none;letter-spacing:normal;text-transform:none}#cosc-share-fb:hover{background:#16244c}#cosc-share-fb:focus-visible{outline:3px solid #d4213d;outline-offset:3px}@media print{#cosc-share-fb{display:none}}';
+    document.head.append(style);
+    title.after(link);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addFacebookShare);
+  else addFacebookShare();
+})();
