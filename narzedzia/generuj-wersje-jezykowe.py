@@ -171,6 +171,8 @@ def rewrite_href(v, page, lang, local_map):
     dir_link = v.endswith('/')
     if dir_link:
         target = (target.rstrip('/') + '/index.html').lstrip('/')
+    if target in ('formularz-pobyt-czasowy-praca-NOWA.html','wniosek-karta-pobytu-stalego.html','wniosek-karta-pobytu-dla-czlonkow-rodziny.html'):
+        return '/'+lang+'/'+target+frag
     dest = (lang + '/' + local_map[target]) if target in local_map else target
     out = os.path.relpath(dest, os.path.dirname(lang + '/' + page)).replace(os.sep, '/')
     if dir_link and out.endswith('index.html'):
@@ -282,7 +284,7 @@ def main():
     from pathlib import Path
     catalog=json.loads(Path('narzedzia/dzialy.json').read_text('utf8'))
     EXCLUDE.update(i['urls']['pl'] for i in catalog['items'])
-    EXCLUDE.update(['analizy.html','gry.html','quizy.html'])
+    EXCLUDE.update(['wniosek-karta-pobytu-stalego.html','wniosek-karta-pobytu-dla-czlonkow-rodziny.html','analizy.html','gry.html','quizy.html'])
     pages = [p for p in pages if p not in EXCLUDE and not any(re.search(r, p) for r in EXCLUDE_RE)]
     if os.path.exists('cudzoziemcy/index.html'): pages.append('cudzoziemcy/index.html')
 

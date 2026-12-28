@@ -162,7 +162,7 @@ for lang,a in zip(langs,labels):
     for i in news:article(i)
     sitemap='sitemap'+('' if lang=='pl' else '-'+lang)+'.xml'
     xml=P(sitemap).read_text('utf8')
-    extra=''.join(f'  <url><loc>{site}{path(file,lang)}</loc></url>\n' for file in [listing,*directories["files"],*manifest.values()] if site+path(file,lang)+'<' not in xml)
+    extra=''.join(f'  <url><loc>{site}{path(file,lang)}</loc></url>\n' for file in [listing,'formularz-pobyt-czasowy-praca-NOWA.html','wniosek-karta-pobytu-stalego.html','wniosek-karta-pobytu-dla-czlonkow-rodziny.html',*directories["files"],*manifest.values()] if site+path(file,lang)+'<' not in xml)
     for item in catalog['items']:
         loc=site+'/'+item['urls'][lang]
         if loc+'<' not in xml:extra+=f'  <url><loc>{loc}</loc></url>\n'

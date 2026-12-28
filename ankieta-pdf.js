@@ -7,8 +7,8 @@ window.CoscPdf = (function(){
   "use strict";
 
   var PAGE_W = 595.28; // A4 portrait (pt) — pasek na całą szerokość strony
-  var ASSET_TOP = 'cosc-pasek-gora.png';
-  var ASSET_BOT = 'cosc-pasek-dol.png';
+  var ASSET_TOP = '/cosc-pasek-gora.png';
+  var ASSET_BOT = '/cosc-pasek-dol.png';
   var WWW = 'https://cosc.org.pl';
   var TOP = null, BOT = null; // {dataURL,w,h}
 

@@ -95,4 +95,5 @@ for lang in gen.LANGS:
  for item in json.loads((REPO/'narzedzia/dzialy.json').read_text('utf8'))['items']:
   output=output.replace('href="/'+item['urls']['pl']+'"','href="/'+item['urls'][lang]+'"')
  output=output.replace('href="artykuly.html" style=','href="analizy.html" style=')
+ output=output.replace('href="/formularz-pobyt-czasowy-praca-NOWA.html','href="/'+lang+'/formularz-pobyt-czasowy-praca-NOWA.html')
  save(lang+'/index.html',output)

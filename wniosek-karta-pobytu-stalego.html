@@ -1,22 +1,23 @@
 <!DOCTYPE html>
+
 <html lang="pl">
 <head>
-<script src="formularz-silnik.js"></script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ankieta — wniosek o kartę pobytu stałego (pobyt stały) | COSC</title>
+<script src="/formularz-silnik.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ankieta danych do wniosku o zezwolenie na pobyt stały | COSC</title>
 <!-- wersja hiszpanska (dodane 03.08.2026) -->
-<meta name="description" content="Wypełnij ankietę do wniosku o zezwolenie na pobyt stały (art. 195 ustawy o cudzoziemcach). Dane trafiają bezpiecznie do kancelarii, która pomoże.">
-<link rel="canonical" href="https://cosc.org.pl/wniosek-karta-pobytu-stalego.html">
-<link rel="alternate" hreflang="pl" href="https://cosc.org.pl/wniosek-karta-pobytu-stalego.html">
-<link rel="alternate" hreflang="en" href="https://cosc.org.pl/en/permanent-residence-permit-poland.html">
-<link rel="alternate" hreflang="es" href="https://cosc.org.pl/es/residencia-permanente-polonia.html">
-<link rel="alternate" hreflang="uk" href="https://cosc.org.pl/uk/wniosek-karta-pobytu-stalego.html">
-<link rel="alternate" hreflang="ru" href="https://cosc.org.pl/ru/wniosek-karta-pobytu-stalego.html">
-<link rel="alternate" hreflang="fr" href="https://cosc.org.pl/fr/wniosek-karta-pobytu-stalego.html">
-<link rel="alternate" hreflang="x-default" href="https://cosc.org.pl/wniosek-karta-pobytu-stalego.html">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="i18n/i18n.css">
+<meta content="Ankieta danych do wniosku o zezwolenie na pobyt stały | COSC" name="description"/>
+
+
+
+
+
+
+
+
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+
 <style>
 :root{
   --violet:#4636c9; --violet-d:#37248F; --violet-l:#6d6ae0;
@@ -88,7 +89,7 @@ main{padding:32px 0 60px}
 .radiogroup{display:flex;gap:10px;flex-wrap:wrap}
 .radiopill{position:relative}
 .radiopill input{position:absolute;opacity:0;width:100%;height:100%;cursor:pointer;margin:0}
-.radiopill span{display:block;padding:10px 22px;border:1.5px solid var(--line);border-radius:9px;font-size:14px;font-weight:700;color:var(--ink);cursor:pointer;transition:.15s}
+.radiopill > span{display:block;padding:10px 22px;border:1.5px solid var(--line);border-radius:9px;font-size:14px;font-weight:700;color:var(--ink);cursor:pointer;transition:.15s}
 .radiopill input:checked + span{background:var(--violet);border-color:var(--violet);color:#fff}
 .radiopill input:focus-visible + span{box-shadow:0 0 0 3px rgba(109,84,224,.35)}
 
@@ -171,303 +172,255 @@ header{background:linear-gradient(100deg,#6d28d9 0%,#4636c9 55%,#3b2fbf 100%);po
   .hero h1{font-size:clamp(23px,6.4vw,44px);overflow-wrap:break-word}
 }
 </style>
+<meta content="article" property="og:type"/>
+<meta content="Ankieta danych do wniosku o zezwolenie na pobyt stały" property="og:title"/>
+<meta content="Ankieta danych do wniosku o zezwolenie na pobyt stały | COSC" property="og:description"/>
+<meta content="https://cosc.org.pl/wniosek-karta-pobytu-stalego.html" property="og:url"/>
+<meta content="https://cosc.org.pl/og/wniosek-karta-pobytu-stalego.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://cosc.org.pl/og/wniosek-karta-pobytu-stalego.png" name="twitter:image"/>
 
-<meta property="og:type" content="article">
-<meta property="og:title" content="Ankieta — wniosek o kartę pobytu stałego (pobyt stały) | COSC">
-<meta property="og:description" content="Wypełnij ankietę do wniosku o zezwolenie na pobyt stały (art. 195 ustawy o cudzoziemcach). Dane trafiają bezpiecznie do kancelarii, która pomoże.">
-<meta property="og:url" content="https://cosc.org.pl/wniosek-karta-pobytu-stalego.html">
-<meta property="og:image" content="https://cosc.org.pl/og/wniosek-karta-pobytu-stalego.png">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://cosc.org.pl/og/wniosek-karta-pobytu-stalego.png">
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "WebPage",
- "name": "Ankieta — wniosek o kartę pobytu stałego (pobyt stały)",
- "description": "Wypełnij ankietę do wniosku o zezwolenie na pobyt stały (art. 195 ustawy o cudzoziemcach). Dane trafiają bezpiecznie do kancelarii, która pomoże.",
- "url": "https://cosc.org.pl/wniosek-karta-pobytu-stalego.html",
- "inLanguage": "pl-PL",
- "isPartOf": {
-  "@type": "WebSite",
-  "name": "COSC",
-  "url": "https://cosc.org.pl/"
- },
- "publisher": {
-  "@type": "Organization",
-  "name": "Centrum Obsługi Spraw Cudzoziemców",
-  "url": "https://cosc.org.pl/",
-  "logo": {
-   "@type": "ImageObject",
-   "url": "https://cosc.org.pl/favicon-96.png"
-  }
- }
-}
-</script>
-<link rel="stylesheet" href="/cosc-shared.css?v=all-20261106-1">
-<script src="/cosc-shared.js?v=all-20261106-1" defer></script>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-</head>
+<link href="/cosc-shared.css?v=all-20261106-1" rel="stylesheet"/>
+<script defer="" src="/cosc-shared.js?v=all-20261106-1"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cosc.org.pl/wniosek-karta-pobytu-stalego.html" hreflang="pl" rel="alternate"/><link href="https://cosc.org.pl/en/wniosek-karta-pobytu-stalego.html" hreflang="en" rel="alternate"/><link href="https://cosc.org.pl/es/wniosek-karta-pobytu-stalego.html" hreflang="es" rel="alternate"/><link href="https://cosc.org.pl/uk/wniosek-karta-pobytu-stalego.html" hreflang="uk" rel="alternate"/><link href="https://cosc.org.pl/ru/wniosek-karta-pobytu-stalego.html" hreflang="ru" rel="alternate"/><link href="https://cosc.org.pl/fr/wniosek-karta-pobytu-stalego.html" hreflang="fr" rel="alternate"/><link href="https://cosc.org.pl/wniosek-karta-pobytu-stalego.html" hreflang="x-default" rel="alternate"/><link href="https://cosc.org.pl/wniosek-karta-pobytu-stalego.html" rel="canonical"/><style>.cosc-form .dot{min-width:0}.cosc-form .dot .lbl{overflow-wrap:anywhere}.cosc-form .field{min-width:0}.cosc-form select{max-width:100%}.cosc-form .hero,.cosc-form .card{overflow-wrap:anywhere}</style><style>@media(max-width:720px){.cosc-form .progress{position:relative;padding-bottom:32px;gap:2px;flex-wrap:nowrap}.cosc-form .progress .dot .lbl{display:none}.cosc-form .progress .dot.active .lbl{display:block;position:absolute;bottom:2px;left:0;right:0;font-size:12px;line-height:1.35}.cosc-form .progress .dot .num{width:26px;height:26px}}</style></head>
 <body class="cosc-unified cosc-reading">
-
 <header id="site-header"></header>
-<div class="flagbar" aria-hidden="true"></div><div class="accent-line"></div>
-
+<div aria-hidden="true" class="flagbar"></div><div class="accent-line"></div>
 <div class="hero cosc-page-intro"><div class="wrap">
-<a class="back" href="index.html">← Strona główna</a>
-<span class="eyebrow">Ankieta · Karta pobytu stałego</span>
-<h1>Ankieta danych do wniosku o zezwolenie na pobyt stały</h1>
-<p>Wypełnij formularz raz — przygotujemy Twój wniosek o pobyt stały szybciej i bez błędów. Podstawa prawna: art. 195 ustawy z 12.12.2013 r. o cudzoziemcach.</p>
+<a class="back" href="/"><span data-ft="← Strona główna">← Strona główna</span></a>
+<span class="eyebrow"><span data-ft="Ankieta · Karta pobytu stałego">Ankieta · Karta pobytu stałego</span></span>
+<h1><span data-ft="Ankieta danych do wniosku o zezwolenie na pobyt stały">Ankieta danych do wniosku o zezwolenie na pobyt stały</span></h1>
+<p><span data-ft="Wypełnij formularz raz — przygotujemy Twój wniosek o pobyt stały szybciej i bez błędów. Podstawa prawna: art. 195 ustawy z 12.12.2013 r. o cudzoziemcach.">Wypełnij formularz raz — przygotujemy Twój wniosek o pobyt stały szybciej i bez błędów. Podstawa prawna: art. 195 ustawy z 12.12.2013 r. o cudzoziemcach.</span></p>
 </div></div>
-
 <main><div class="wrap">
-
 <div class="progress" id="progress"></div>
-
-<form class="card" id="ankieta" novalidate>
-  <input type="hidden" name="rodzaj_wniosku" id="rodzajWniosku">
-
-  <!-- KROK 0: RODO -->
-  <div class="step-panel active" data-step="0">
-    <h2>Zgoda na przetwarzanie danych</h2>
-    <p class="hint">Zanim zaczniemy — potrzebujemy Twojej zgody.</p>
-    <div class="consent-box">
-      Wyrażam zgodę na przetwarzanie moich danych osobowych przez Dariusz Włodarczyk Kancelaria (NIP 1250476187, ul. Kuropatwy 34S, 02-892 Warszawa) w zakresie niezbędnym do przygotowania i złożenia wniosku lub pisma, którego dotyczy niniejsza ankieta — w szczególności w sprawie legalizacji pobytu, pracy lub uzyskania świadczeń bądź zasiłków — oraz do kontaktu w tej sprawie. Zgodę można wycofać w każdej chwili, pisząc na office@cosc.org.pl.
-    </div>
-    <div class="field">
-      <label>Czy wyrażasz zgodę? <span class="req">*</span></label>
-      <div class="radiogroup">
-        <label class="radiopill"><input type="radio" name="rodo_zgoda" value="tak" required><span>Tak, wyrażam zgodę</span></label>
-        <label class="radiopill"><input type="radio" name="rodo_zgoda" value="nie" required><span>Nie</span></label>
-      </div>
-    </div>
-    <div id="rodoWarn" class="status-box err hidden">Niestety bez zgody na przetwarzanie danych osobowych nie możemy przyjąć zgłoszenia i pomóc w złożeniu wniosku. Skontaktuj się z nami bezpośrednio, jeśli masz pytania: <a href="mailto:office@cosc.org.pl">office@cosc.org.pl</a>.</div>
-  </div>
-
-  <!-- KROK 1: DANE OSOBOWE -->
-  <div class="step-panel" data-step="1">
-    <h2>A. Dane osobowe</h2>
-    <p class="hint">Wpisuj dane dokładnie tak, jak są zapisane w paszporcie. Szara podpowiedź w polu znika, gdy zaczniesz pisać.</p>
-    <div class="row2">
-      <div class="field"><label>Imię <span class="req">*</span></label><input type="text" name="imie" placeholder="Pełne imię lub oba imiona — jak w paszporcie" required><div class="fh">Wpisz wszystkie imiona, dokładnie jak w paszporcie.</div></div>
-      <div class="field"><label>Nazwisko <span class="req">*</span></label><input type="text" name="nazwisko" placeholder="Wszystkie człony nazwiska — pełne" required><div class="fh">Jeśli masz nazwisko dwuczłonowe, wpisz oba człony.</div></div>
-    </div>
-    <div class="row2">
-      <div class="field"><label>Data urodzenia <span class="req">*</span></label><input type="date" name="data_urodzenia" required><div class="fh">Format: dzień – miesiąc – rok.</div></div>
-      <div class="field"><label>Płeć <span class="req">*</span></label>
-        <select name="plec" required><option value="">— Proszę wybrać —</option><option>kobieta</option><option>mężczyzna</option></select>
-      </div>
-    </div>
-    <div class="row2">
-      <div class="field"><label>Kraj urodzenia <span class="req">*</span></label><select name="kraj_urodzenia" class="ls-country" required></select><div class="fh">Państwo, w którym się urodziłeś(-aś).</div></div>
-      <div class="field"><label>Narodowość <span class="req">*</span></label><select name="narodowosc" class="ls-nationality" required></select><div class="fh">Zwykle taka sama jak obywatelstwo.</div></div>
-    </div>
-    <div class="row2">
-      <div class="field"><label>Obywatelstwo <span class="req">*</span></label><select name="obywatelstwo" class="ls-citizenship" required></select></div>
-      <div class="field"><label>Stan cywilny <span class="req">*</span></label>
-        <select name="stan_cywilny" required><option value="">— Proszę wybrać —</option>
-          <option>kawaler</option><option>panna</option><option>żonaty</option><option>zamężna</option>
-          <option>wdowiec</option><option>wdowa</option><option>rozwiedziony</option><option>rozwiedziona</option>
-        </select>
-      </div>
-    </div>
-    <div class="row2">
-      <div class="field"><label>Wykształcenie <span class="req">*</span></label>
-        <select name="wyksztalcenie" required><option value="">— Proszę wybrać —</option>
-          <option>brak</option><option>podstawowe</option><option>zawodowe</option><option>średnie</option><option>wyższe</option>
-        </select>
-      </div>
-      <div class="field"><label>Kolor oczu <span class="req">*</span></label>
-        <select name="kolor_oczu" required><option value="">— Proszę wybrać —</option>
-          <option>brązowozielony</option><option>brązowy</option><option>czarny</option><option>czerwony</option><option>niebieski</option>
-          <option>nieokreślony</option><option>piwny</option><option>szaroniebieski</option><option>szarozielony</option><option>szary</option>
-          <option>wielokolorowy</option><option>zielononiebieski</option><option>zielony</option>
-        </select>
-      </div>
-    </div>
-    <div class="row2">
-      <div class="field"><label>Seria i numer paszportu <span class="req">*</span></label><input type="text" name="numer_paszportu" placeholder="np. AB1234567" required><div class="fh">Przepisz dokładnie ze strony ze zdjęciem.</div></div>
-      <div class="field"><label>Data ważności paszportu <span class="req">*</span></label><input type="date" name="waznosc_paszportu" required><div class="fh">Do kiedy paszport jest ważny (data z paszportu). Uwaga: data nie może być wcześniejsza niż dzisiejsza.</div></div>
-    </div>
-    <div class="row2">
-      <div class="field"><label>Adres e-mail <span class="req">*</span></label><input type="email" name="email" placeholder="np. jan.kowalski@gmail.com" required><div class="fh">Na ten adres będziemy się z Tobą kontaktować.</div></div>
-      <div class="field"><label>Telefon własny (z kraju pochodzenia, najlepiej z WhatsApp) <span class="req">*</span></label><input type="tel" name="telefon_wlasny" placeholder="Z kierunkowym kraju, np. +57 300 123 4567" required><div class="fh">Najlepiej numer z WhatsApp.</div></div>
-    </div>
-    <div class="field"><label>Telefon polski (numer kupiony w Polsce)</label><input type="tel" name="telefon_pl" placeholder="np. +48 600 100 200"><div class="fh">Zostaw puste, jeśli nie masz jeszcze polskiego numeru.</div></div>
-  </div>
-
-  <!-- KROK 2: PODSTAWA POBYTU STALEGO -->
-  <div class="step-panel" data-step="2">
-    <h2>B. Podstawa ubiegania się o pobyt stały</h2>
-    <p class="hint">Wskaż podstawę z art. 195 ustawy z 12.12.2013 r. o cudzoziemcach. Jeśli nie masz pewności — wybierz „Inna podstawa”.</p>
-    <div class="field"><label>Województwo miejsca pobytu <span class="req">*</span></label><select name="wojewodztwo_pobytu" class="ls-province" required></select></div>
-    <div class="field"><label>Adres pobytu w Polsce (ulica, kod pocztowy, miasto) <span class="req">*</span></label><input type="text" name="adres_pobytu" placeholder="np. ul. Kwiatowa 5 m. 10, 00-001 Warszawa" required><div class="fh">Adres, pod którym teraz mieszkasz w Polsce.</div></div>
-    <div class="field"><label>Podstawa ubiegania się o pobyt stały <span class="req">*</span></label>
-      <select name="podstawa_pobytu_stalego" required><option value="">— Proszę wybrać —</option>
-        <option>Małoletnie dziecko obywatela RP pod jego władzą rodzicielską</option>
-        <option>Małoletnie dziecko cudzoziemca z pobytem stałym / rezydenta długoterminowego UE</option>
-        <option>Małżonek obywatela RP (min. 3 lata małżeństwa i min. 2 lata pobytu czasowego w związku z małżeństwem)</option>
-        <option>Osoba polskiego pochodzenia zamierzająca osiedlić się na stałe</option>
-        <option>Posiadacz ważnej Karty Polaka zamierzający osiedlić się na stałe</option>
-        <option>Ofiara handlu ludźmi (warunki ustawowe)</option>
-        <option>Ochrona międzynarodowa / azyl / pobyt tolerowany (warunki ustawowe)</option>
-        <option>Inna podstawa — proszę o poradę</option>
-      </select>
-      <div class="fh">Katalog podstaw: art. 195 ustawy o cudzoziemcach.</div>
-    </div>
-    <div class="field"><label>Krótki opis Twojej sytuacji / podstawy <span class="req">*</span></label><textarea name="opis_podstawy" placeholder="Np. imię obywatela RP i pokrewieństwo, data ślubu, numer Karty Polaka, pochodzenie polskie itp." required></textarea></div>
-    <div class="row2">
-      <div class="field"><label>Od kiedy nieprzerwanie przebywasz w Polsce? <span class="req">*</span></label><input type="date" name="pobyt_w_pl_od" required><div class="fh">Data początku nieprzerwanego pobytu w RP.</div></div>
-      <div class="field"><label>Aktualny tytuł pobytowy <span class="req">*</span></label>
-        <select name="aktualny_tytul" required><option value="">— Proszę wybrać —</option><option>Zezwolenie na pobyt czasowy</option><option>Wiza krajowa (D)</option><option>Ruch bezwizowy</option><option>Karta Polaka</option><option>Ochrona / status uchodźcy</option><option>Inny</option></select>
-      </div>
-    </div>
-  </div>
-
-  <!-- KROK 3: RODZINA -->
-  <div class="step-panel" data-step="3">
-    <h2>C. Członkowie rodziny na terytorium RP</h2>
-    <p class="hint">Czy członkowie Twojej rodziny znajdują się na terytorium Polski?</p>
-    <div class="field">
-      <div class="radiogroup">
-        <label class="radiopill"><input type="radio" name="rodzina_w_pl" value="tak" required><span>Tak</span></label>
-        <label class="radiopill"><input type="radio" name="rodzina_w_pl" value="nie" required><span>Nie</span></label>
-      </div>
-    </div>
-    <div id="famWrap" class="hidden">
-      <div id="famList"></div>
-      <button type="button" class="btn-add" id="famAdd">+ Dodaj kolejnego członka rodziny</button>
-    </div>
-  </div>
-
-  <!-- KROK 4: HISTORIA POBYTU -->
-  <div class="step-panel" data-step="4">
-    <h2>D. Pobyt na terytorium RP</h2>
-    <div class="row3">
-      <div class="field"><label>Data ostatniego wjazdu do Polski <span class="req">*</span></label><input type="date" name="data_ostatniego_wjazdu" id="dataOstWjazdu" required><div class="fh">Kiedy ostatni raz wjechałeś(-aś) do Polski.</div></div>
-      <div class="field"><label>Liczba dni od ostatniego wjazdu</label><input type="text" name="dni_od_ostatniego_wjazdu" id="dniOdWjazdu" readonly tabindex="-1" placeholder="—"><div class="fh">Policzy się automatycznie.</div></div>
-      <div class="field"><label>Podstawa pobytu <span class="req">*</span></label>
-        <select name="podstawa_pobytu" required><option value="">— Proszę wybrać —</option>
-          <option>Wiza</option><option>Ruch bezwizowy</option><option>Karta pobytu</option><option>Inny dokument</option>
-        </select>
-      </div>
-    </div>
-    <div class="field">
-      <label>Czy złożyłeś(-aś) już wniosek o tymczasową kartę pobytu w Polsce? <span class="req">*</span></label>
-      <div class="radiogroup">
-        <label class="radiopill"><input type="radio" name="wniosek_zlozony" value="tak" required><span>Tak</span></label>
-        <label class="radiopill"><input type="radio" name="wniosek_zlozony" value="nie" required><span>Nie</span></label>
-      </div>
-    </div>
-    <div id="wniosekZlozonyBox" class="hidden row2">
-      <div class="field"><label>W jakim województwie złożono wniosek?</label><select name="wojewodztwo_wniosku" class="ls-province"></select></div>
-      <div class="field"><label>Data złożenia wniosku</label><input type="date" name="data_zlozenia_wniosku" id="dataZlozeniaWniosku">
-        <label style="display:flex;align-items:center;gap:8px;margin-top:8px;font-size:14px;cursor:pointer"><input type="checkbox" name="data_wniosku_nie_pamietam" value="tak" onchange="var d=document.getElementById('dataZlozeniaWniosku'); d.disabled=this.checked; if(this.checked) d.value='';"> Nie pamiętam daty złożenia wniosku</label></div>
-    </div>
-    <div class="field">
-      <label>Czy byłeś(-aś) w Polsce w przeszłości (wcześniejsze pobyty)?</label>
-      <div class="radiogroup">
-        <label class="radiopill"><input type="radio" name="wczesniejsze_pobyty" value="tak"><span>Tak</span></label>
-        <label class="radiopill"><input type="radio" name="wczesniejsze_pobyty" value="nie"><span>Nie</span></label>
-      </div>
-    </div>
-    <div class="field hidden" id="rpWrap">
-      <label>Podróże i pobyty na terytorium RP</label>
-      <div id="rpList"></div>
-      <button type="button" class="btn-add" id="rpAdd">+ Dodaj pobyt</button>
-    </div>
-    <div class="field">
-      <label>Czy w okresie ostatnich 5 lat podróżowałeś(-aś) poza terytorium RP (pobyty zagraniczne)?</label>
-      <div class="radiogroup">
-        <label class="radiopill"><input type="radio" name="wyjazdy_zagraniczne" value="tak"><span>Tak</span></label>
-        <label class="radiopill"><input type="radio" name="wyjazdy_zagraniczne" value="nie"><span>Nie</span></label>
-      </div>
-    </div>
-    <div class="field hidden" id="zagrWrap">
-      <label>Podróże i pobyty zagraniczne poza terytorium RP w okresie ostatnich 5 lat</label>
-      <div id="zagrList"></div>
-      <button type="button" class="btn-add" id="zagrAdd">+ Dodaj wyjazd</button>
-    </div>
-  </div>
-
-  <!-- KROK 5: PYTANIA DODATKOWE -->
-  <div class="step-panel" data-step="5">
-    <h2>E. Pytania dodatkowe</h2>
-    <p class="hint">Te pytania są wymagane we wniosku urzędowym — odpowiadaj zgodnie z prawdą.</p>
-    <div class="field">
-      <label>Czy jest Pan(i) zatrzymany(-a), umieszczony(-a) w strzeżonym ośrodku lub areszcie dla cudzoziemców, objęty(-a) zakazem opuszczania kraju, odbywa karę pozbawienia wolności lub zastosowano wobec Pana(i) tymczasowe aresztowanie? <span class="req">*</span></label>
-      <div class="radiogroup">
-        <label class="radiopill"><input type="radio" name="q_zatrzymanie" value="tak" required><span>Tak</span></label>
-        <label class="radiopill"><input type="radio" name="q_zatrzymanie" value="nie" required><span>Nie</span></label>
-      </div>
-    </div>
-    <div class="field"><label>Jeśli tak — kiedy, za jaki czyn, jaki zapadł wyrok i czy został wykonany?</label><textarea name="q_zatrzymanie_opis" placeholder="Wypełnij tylko, jeśli powyżej zaznaczono „Tak”. Napisz krótko: kiedy, za co, jaki wyrok."></textarea></div>
-    <div class="field">
-      <label>Czy był(a) Pan(i) karany(-a) sądownie na terytorium RP? <span class="req">*</span></label>
-      <div class="radiogroup">
-        <label class="radiopill"><input type="radio" name="q_karany" value="tak" required><span>Tak</span></label>
-        <label class="radiopill"><input type="radio" name="q_karany" value="nie" required><span>Nie</span></label>
-      </div>
-    </div>
-    <div class="field">
-      <label>Czy toczy się przeciwko Panu(i) postępowanie karne lub w sprawach o wykroczenia na terytorium RP? <span class="req">*</span></label>
-      <div class="radiogroup">
-        <label class="radiopill"><input type="radio" name="q_postepowanie" value="tak" required><span>Tak</span></label>
-        <label class="radiopill"><input type="radio" name="q_postepowanie" value="nie" required><span>Nie</span></label>
-      </div>
-    </div>
-    <div class="field">
-      <label>Czy ciążą na Panu(i) zobowiązania z orzeczeń sądowych, postanowień i decyzji administracyjnych (w tym alimentacyjne) na terytorium RP lub poza nim? <span class="req">*</span></label>
-      <div class="radiogroup">
-        <label class="radiopill"><input type="radio" name="q_zobowiazania" value="tak" required><span>Tak</span></label>
-        <label class="radiopill"><input type="radio" name="q_zobowiazania" value="nie" required><span>Nie</span></label>
-      </div>
-    </div>
-  </div>
-
-  <!-- KROK 6: PODSUMOWANIE -->
-  <div class="step-panel" data-step="6">
-    <h2>Podsumowanie i wysyłka</h2>
-    <p class="hint">Sprawdź podstawowe dane przed wysłaniem. W kolejnym kroku skontaktujemy się z Tobą, aby wspólnie wypełnić i złożyć wniosek w portalu MOS.</p>
-    <div class="summary" id="summary"></div>
-    <div class="field"><label>Uwagi dodatkowe (opcjonalnie)</label><textarea name="uwagi" placeholder="Jeśli chcesz coś dodać lub o coś zapytać, napisz tutaj."></textarea></div>
-    <div class="consent-box">Po wysłaniu ankiety prześlij nam też skan paszportu (wszystkie zapisane strony) na WhatsApp: <strong>+48 539 999 549</strong> lub e-mailem: <strong>office@cosc.org.pl</strong>.</div>
-    <div id="statusBox" class="status-box"></div>
-  </div>
-
-  <div class="nav-btns">
-    <button type="button" class="btn btn-ghost" id="prevBtn">← Wstecz</button>
-    <button type="button" class="btn btn-primary" id="nextBtn">Dalej →</button>
-    <button type="button" class="btn btn-submit hidden" id="submitBtn">Wyślij ankietę</button>
-  </div>
-
+<form class="card" id="ankieta" novalidate="">
+<input id="rodzajWniosku" name="rodzaj_wniosku" type="hidden"/>
+<!-- KROK 0: RODO -->
+<div class="step-panel active" data-step="0">
+<h2><span data-ft="Zgoda na przetwarzanie danych">Zgoda na przetwarzanie danych</span></h2>
+<p class="hint"><span data-ft="Zanim zaczniemy — potrzebujemy Twojej zgody.">Zanim zaczniemy — potrzebujemy Twojej zgody.</span></p>
+<div class="consent-box"> <span data-ft="Wyrażam zgodę na przetwarzanie moich danych osobowych przez Dariusz Włodarczyk Kancelaria (NIP 1250476187, ul. Kuropatwy 34S, 02-892 Warszawa) w zakresie niezbędnym do przygotowania i złożenia wniosku lub pisma, którego dotyczy niniejsza ankieta — w szczególności w sprawie legalizacji pobytu, pracy lub uzyskania świadczeń bądź zasiłków — oraz do kontaktu w tej sprawie. Zgodę można wycofać w każdej chwili, pisząc na office@cosc.org.pl.">Wyrażam zgodę na przetwarzanie moich danych osobowych przez Dariusz Włodarczyk Kancelaria (NIP 1250476187, ul. Kuropatwy 34S, 02-892 Warszawa) w zakresie niezbędnym do przygotowania i złożenia wniosku lub pisma, którego dotyczy niniejsza ankieta — w szczególności w sprawie legalizacji pobytu, pracy lub uzyskania świadczeń bądź zasiłków — oraz do kontaktu w tej sprawie. Zgodę można wycofać w każdej chwili, pisząc na office@cosc.org.pl.</span> </div>
+<div class="field">
+<label><span data-ft="Czy wyrażasz zgodę?">Czy wyrażasz zgodę?</span> <span class="req">*</span></label>
+<div class="radiogroup">
+<label class="radiopill"><input name="rodo_zgoda" required="" type="radio" value="tak"/><span><span data-ft="Tak, wyrażam zgodę">Tak, wyrażam zgodę</span></span></label>
+<label class="radiopill"><input name="rodo_zgoda" required="" type="radio" value="nie"/><span><span data-ft="Nie">Nie</span></span></label>
+</div>
+</div>
+<div class="status-box err hidden" id="rodoWarn"><span data-ft="Niestety bez zgody na przetwarzanie danych osobowych nie możemy przyjąć zgłoszenia i pomóc w złożeniu wniosku. Skontaktuj się z nami bezpośrednio, jeśli masz pytania:">Niestety bez zgody na przetwarzanie danych osobowych nie możemy przyjąć zgłoszenia i pomóc w złożeniu wniosku. Skontaktuj się z nami bezpośrednio, jeśli masz pytania:</span> <a href="mailto:office@cosc.org.pl">office@cosc.org.pl</a>.</div>
+</div>
+<!-- KROK 1: DANE OSOBOWE -->
+<div class="step-panel" data-step="1">
+<h2><span data-ft="A. Dane osobowe">A. Dane osobowe</span></h2>
+<p class="hint"><span data-ft="Wpisuj dane dokładnie tak, jak są zapisane w paszporcie. Szara podpowiedź w polu znika, gdy zaczniesz pisać.">Wpisuj dane dokładnie tak, jak są zapisane w paszporcie. Szara podpowiedź w polu znika, gdy zaczniesz pisać.</span></p>
+<div class="row2">
+<div class="field"><label><span data-ft="Imię">Imię</span> <span class="req">*</span></label><input data-ft-placeholder="Pełne imię lub oba imiona — jak w paszporcie" name="imie" placeholder="Pełne imię lub oba imiona — jak w paszporcie" required="" type="text"/><div class="fh"><span data-ft="Wpisz wszystkie imiona, dokładnie jak w paszporcie.">Wpisz wszystkie imiona, dokładnie jak w paszporcie.</span></div></div>
+<div class="field"><label><span data-ft="Nazwisko">Nazwisko</span> <span class="req">*</span></label><input data-ft-placeholder="Wszystkie człony nazwiska — pełne" name="nazwisko" placeholder="Wszystkie człony nazwiska — pełne" required="" type="text"/><div class="fh"><span data-ft="Jeśli masz nazwisko dwuczłonowe, wpisz oba człony.">Jeśli masz nazwisko dwuczłonowe, wpisz oba człony.</span></div></div>
+</div>
+<div class="row2">
+<div class="field"><label><span data-ft="Data urodzenia">Data urodzenia</span> <span class="req">*</span></label><input name="data_urodzenia" required="" type="date"/><div class="fh"><span data-ft="Format: dzień – miesiąc – rok.">Format: dzień – miesiąc – rok.</span></div></div>
+<div class="field"><label><span data-ft="Płeć">Płeć</span> <span class="req">*</span></label>
+<select name="plec" required=""><option data-ft="— Proszę wybrać —" value="">— Proszę wybrać —</option><option data-ft="kobieta" value="kobieta">kobieta</option><option data-ft="mężczyzna" value="mężczyzna">mężczyzna</option></select>
+</div>
+</div>
+<div class="row2">
+<div class="field"><label><span data-ft="Kraj urodzenia">Kraj urodzenia</span> <span class="req">*</span></label><select class="ls-country" name="kraj_urodzenia" required=""></select><div class="fh"><span data-ft="Państwo, w którym się urodziłeś(-aś).">Państwo, w którym się urodziłeś(-aś).</span></div></div>
+<div class="field"><label><span data-ft="Narodowość">Narodowość</span> <span class="req">*</span></label><select class="ls-nationality" name="narodowosc" required=""></select><div class="fh"><span data-ft="Zwykle taka sama jak obywatelstwo.">Zwykle taka sama jak obywatelstwo.</span></div></div>
+</div>
+<div class="row2">
+<div class="field"><label><span data-ft="Obywatelstwo">Obywatelstwo</span> <span class="req">*</span></label><select class="ls-citizenship" name="obywatelstwo" required=""></select></div>
+<div class="field"><label><span data-ft="Stan cywilny">Stan cywilny</span> <span class="req">*</span></label>
+<select name="stan_cywilny" required=""><option data-ft="— Proszę wybrać —" value="">— Proszę wybrać —</option>
+<option data-ft="kawaler" value="kawaler">kawaler</option><option data-ft="panna" value="panna">panna</option><option data-ft="żonaty" value="żonaty">żonaty</option><option data-ft="zamężna" value="zamężna">zamężna</option>
+<option data-ft="wdowiec" value="wdowiec">wdowiec</option><option data-ft="wdowa" value="wdowa">wdowa</option><option data-ft="rozwiedziony" value="rozwiedziony">rozwiedziony</option><option data-ft="rozwiedziona" value="rozwiedziona">rozwiedziona</option>
+</select>
+</div>
+</div>
+<div class="row2">
+<div class="field"><label><span data-ft="Wykształcenie">Wykształcenie</span> <span class="req">*</span></label>
+<select name="wyksztalcenie" required=""><option data-ft="— Proszę wybrać —" value="">— Proszę wybrać —</option>
+<option data-ft="brak" value="brak">brak</option><option data-ft="podstawowe" value="podstawowe">podstawowe</option><option data-ft="zawodowe" value="zawodowe">zawodowe</option><option data-ft="średnie" value="średnie">średnie</option><option data-ft="wyższe" value="wyższe">wyższe</option>
+</select>
+</div>
+<div class="field"><label><span data-ft="Kolor oczu">Kolor oczu</span> <span class="req">*</span></label>
+<select name="kolor_oczu" required=""><option data-ft="— Proszę wybrać —" value="">— Proszę wybrać —</option>
+<option data-ft="brązowozielony" value="brązowozielony">brązowozielony</option><option data-ft="brązowy" value="brązowy">brązowy</option><option data-ft="czarny" value="czarny">czarny</option><option data-ft="czerwony" value="czerwony">czerwony</option><option data-ft="niebieski" value="niebieski">niebieski</option>
+<option data-ft="nieokreślony" value="nieokreślony">nieokreślony</option><option data-ft="piwny" value="piwny">piwny</option><option data-ft="szaroniebieski" value="szaroniebieski">szaroniebieski</option><option data-ft="szarozielony" value="szarozielony">szarozielony</option><option data-ft="szary" value="szary">szary</option>
+<option data-ft="wielokolorowy" value="wielokolorowy">wielokolorowy</option><option data-ft="zielononiebieski" value="zielononiebieski">zielononiebieski</option><option data-ft="zielony" value="zielony">zielony</option>
+</select>
+</div>
+</div>
+<div class="row2">
+<div class="field"><label><span data-ft="Seria i numer paszportu">Seria i numer paszportu</span> <span class="req">*</span></label><input data-ft-placeholder="np. AB1234567" name="numer_paszportu" placeholder="np. AB1234567" required="" type="text"/><div class="fh"><span data-ft="Przepisz dokładnie ze strony ze zdjęciem.">Przepisz dokładnie ze strony ze zdjęciem.</span></div></div>
+<div class="field"><label><span data-ft="Data ważności paszportu">Data ważności paszportu</span> <span class="req">*</span></label><input name="waznosc_paszportu" required="" type="date"/><div class="fh"><span data-ft="Do kiedy paszport jest ważny (data z paszportu). Uwaga: data nie może być wcześniejsza niż dzisiejsza.">Do kiedy paszport jest ważny (data z paszportu). Uwaga: data nie może być wcześniejsza niż dzisiejsza.</span></div></div>
+</div>
+<div class="row2">
+<div class="field"><label><span data-ft="Adres e-mail">Adres e-mail</span> <span class="req">*</span></label><input data-ft-placeholder="np. jan.kowalski@gmail.com" name="email" placeholder="np. jan.kowalski@gmail.com" required="" type="email"/><div class="fh"><span data-ft="Na ten adres będziemy się z Tobą kontaktować.">Na ten adres będziemy się z Tobą kontaktować.</span></div></div>
+<div class="field"><label><span data-ft="Telefon własny (z kraju pochodzenia, najlepiej z WhatsApp)">Telefon własny (z kraju pochodzenia, najlepiej z WhatsApp)</span> <span class="req">*</span></label><input data-ft-placeholder="Z kierunkowym kraju, np. +57 300 123 4567" name="telefon_wlasny" placeholder="Z kierunkowym kraju, np. +57 300 123 4567" required="" type="tel"/><div class="fh"><span data-ft="Najlepiej numer z WhatsApp.">Najlepiej numer z WhatsApp.</span></div></div>
+</div>
+<div class="field"><label><span data-ft="Telefon polski (numer kupiony w Polsce)">Telefon polski (numer kupiony w Polsce)</span></label><input data-ft-placeholder="np. +48 600 100 200" name="telefon_pl" placeholder="np. +48 600 100 200" type="tel"/><div class="fh"><span data-ft="Zostaw puste, jeśli nie masz jeszcze polskiego numeru.">Zostaw puste, jeśli nie masz jeszcze polskiego numeru.</span></div></div>
+</div>
+<!-- KROK 2: PODSTAWA POBYTU STALEGO -->
+<div class="step-panel" data-step="2">
+<h2><span data-ft="B. Podstawa ubiegania się o pobyt stały">B. Podstawa ubiegania się o pobyt stały</span></h2>
+<p class="hint"><span data-ft="Wskaż podstawę z art. 195 ustawy z 12.12.2013 r. o cudzoziemcach. Jeśli nie masz pewności — wybierz „Inna podstawa”.">Wskaż podstawę z art. 195 ustawy z 12.12.2013 r. o cudzoziemcach. Jeśli nie masz pewności — wybierz „Inna podstawa”.</span></p>
+<div class="field"><label><span data-ft="Województwo miejsca pobytu">Województwo miejsca pobytu</span> <span class="req">*</span></label><select class="ls-province" name="wojewodztwo_pobytu" required=""></select></div>
+<div class="field"><label><span data-ft="Adres pobytu w Polsce (ulica, kod pocztowy, miasto)">Adres pobytu w Polsce (ulica, kod pocztowy, miasto)</span> <span class="req">*</span></label><input data-ft-placeholder="np. ul. Kwiatowa 5 m. 10, 00-001 Warszawa" name="adres_pobytu" placeholder="np. ul. Kwiatowa 5 m. 10, 00-001 Warszawa" required="" type="text"/><div class="fh"><span data-ft="Adres, pod którym teraz mieszkasz w Polsce.">Adres, pod którym teraz mieszkasz w Polsce.</span></div></div>
+<div class="field"><label><span data-ft="Podstawa ubiegania się o pobyt stały">Podstawa ubiegania się o pobyt stały</span> <span class="req">*</span></label>
+<select name="podstawa_pobytu_stalego" required=""><option data-ft="— Proszę wybrać —" value="">— Proszę wybrać —</option>
+<option data-ft="Małoletnie dziecko obywatela RP pod jego władzą rodzicielską" value="Małoletnie dziecko obywatela RP pod jego władzą rodzicielską">Małoletnie dziecko obywatela RP pod jego władzą rodzicielską</option>
+<option data-ft="Małoletnie dziecko cudzoziemca z pobytem stałym / rezydenta długoterminowego UE" value="Małoletnie dziecko cudzoziemca z pobytem stałym / rezydenta długoterminowego UE">Małoletnie dziecko cudzoziemca z pobytem stałym / rezydenta długoterminowego UE</option>
+<option data-ft="Małżonek obywatela RP (min. 3 lata małżeństwa i min. 2 lata pobytu czasowego w związku z małżeństwem)" value="Małżonek obywatela RP (min. 3 lata małżeństwa i min. 2 lata pobytu czasowego w związku z małżeństwem)">Małżonek obywatela RP (min. 3 lata małżeństwa i min. 2 lata pobytu czasowego w związku z małżeństwem)</option>
+<option data-ft="Osoba polskiego pochodzenia zamierzająca osiedlić się na stałe" value="Osoba polskiego pochodzenia zamierzająca osiedlić się na stałe">Osoba polskiego pochodzenia zamierzająca osiedlić się na stałe</option>
+<option data-ft="Posiadacz ważnej Karty Polaka zamierzający osiedlić się na stałe" value="Posiadacz ważnej Karty Polaka zamierzający osiedlić się na stałe">Posiadacz ważnej Karty Polaka zamierzający osiedlić się na stałe</option>
+<option data-ft="Ofiara handlu ludźmi (warunki ustawowe)" value="Ofiara handlu ludźmi (warunki ustawowe)">Ofiara handlu ludźmi (warunki ustawowe)</option>
+<option data-ft="Ochrona międzynarodowa / azyl / pobyt tolerowany (warunki ustawowe)" value="Ochrona międzynarodowa / azyl / pobyt tolerowany (warunki ustawowe)">Ochrona międzynarodowa / azyl / pobyt tolerowany (warunki ustawowe)</option>
+<option data-ft="Inna podstawa — proszę o poradę" value="Inna podstawa — proszę o poradę">Inna podstawa — proszę o poradę</option>
+</select>
+<div class="fh"><span data-ft="Katalog podstaw: art. 195 ustawy o cudzoziemcach.">Katalog podstaw: art. 195 ustawy o cudzoziemcach.</span></div>
+</div>
+<div class="field"><label><span data-ft="Krótki opis Twojej sytuacji / podstawy">Krótki opis Twojej sytuacji / podstawy</span> <span class="req">*</span></label><textarea data-ft-placeholder="Np. imię obywatela RP i pokrewieństwo, data ślubu, numer Karty Polaka, pochodzenie polskie itp." name="opis_podstawy" placeholder="Np. imię obywatela RP i pokrewieństwo, data ślubu, numer Karty Polaka, pochodzenie polskie itp." required=""></textarea></div>
+<div class="row2">
+<div class="field"><label><span data-ft="Od kiedy nieprzerwanie przebywasz w Polsce?">Od kiedy nieprzerwanie przebywasz w Polsce?</span> <span class="req">*</span></label><input name="pobyt_w_pl_od" required="" type="date"/><div class="fh"><span data-ft="Data początku nieprzerwanego pobytu w RP.">Data początku nieprzerwanego pobytu w RP.</span></div></div>
+<div class="field"><label><span data-ft="Aktualny tytuł pobytowy">Aktualny tytuł pobytowy</span> <span class="req">*</span></label>
+<select name="aktualny_tytul" required=""><option data-ft="— Proszę wybrać —" value="">— Proszę wybrać —</option><option data-ft="Zezwolenie na pobyt czasowy" value="Zezwolenie na pobyt czasowy">Zezwolenie na pobyt czasowy</option><option data-ft="Wiza krajowa (D)" value="Wiza krajowa (D)">Wiza krajowa (D)</option><option data-ft="Ruch bezwizowy" value="Ruch bezwizowy">Ruch bezwizowy</option><option data-ft="Karta Polaka" value="Karta Polaka">Karta Polaka</option><option data-ft="Ochrona / status uchodźcy" value="Ochrona / status uchodźcy">Ochrona / status uchodźcy</option><option data-ft="Inny" value="Inny">Inny</option></select>
+</div>
+</div>
+</div>
+<!-- KROK 3: RODZINA -->
+<div class="step-panel" data-step="3">
+<h2><span data-ft="C. Członkowie rodziny na terytorium RP">C. Członkowie rodziny na terytorium RP</span></h2>
+<p class="hint"><span data-ft="Czy członkowie Twojej rodziny znajdują się na terytorium Polski?">Czy członkowie Twojej rodziny znajdują się na terytorium Polski?</span></p>
+<div class="field">
+<div class="radiogroup">
+<label class="radiopill"><input name="rodzina_w_pl" required="" type="radio" value="tak"/><span><span data-ft="Tak">Tak</span></span></label>
+<label class="radiopill"><input name="rodzina_w_pl" required="" type="radio" value="nie"/><span><span data-ft="Nie">Nie</span></span></label>
+</div>
+</div>
+<div class="hidden" id="famWrap">
+<div id="famList"></div>
+<button class="btn-add" id="famAdd" type="button"><span data-ft="+ Dodaj kolejnego członka rodziny">+ Dodaj kolejnego członka rodziny</span></button>
+</div>
+</div>
+<!-- KROK 4: HISTORIA POBYTU -->
+<div class="step-panel" data-step="4">
+<h2><span data-ft="D. Pobyt na terytorium RP">D. Pobyt na terytorium RP</span></h2>
+<div class="row3">
+<div class="field"><label><span data-ft="Data ostatniego wjazdu do Polski">Data ostatniego wjazdu do Polski</span> <span class="req">*</span></label><input id="dataOstWjazdu" name="data_ostatniego_wjazdu" required="" type="date"/><div class="fh"><span data-ft="Kiedy ostatni raz wjechałeś(-aś) do Polski.">Kiedy ostatni raz wjechałeś(-aś) do Polski.</span></div></div>
+<div class="field"><label><span data-ft="Liczba dni od ostatniego wjazdu">Liczba dni od ostatniego wjazdu</span></label><input id="dniOdWjazdu" name="dni_od_ostatniego_wjazdu" placeholder="—" readonly="" tabindex="-1" type="text"/><div class="fh"><span data-ft="Policzy się automatycznie.">Policzy się automatycznie.</span></div></div>
+<div class="field"><label><span data-ft="Podstawa pobytu">Podstawa pobytu</span> <span class="req">*</span></label>
+<select name="podstawa_pobytu" required=""><option data-ft="— Proszę wybrać —" value="">— Proszę wybrać —</option>
+<option data-ft="Wiza" value="Wiza">Wiza</option><option data-ft="Ruch bezwizowy" value="Ruch bezwizowy">Ruch bezwizowy</option><option data-ft="Karta pobytu" value="Karta pobytu">Karta pobytu</option><option data-ft="Inny dokument" value="Inny dokument">Inny dokument</option>
+</select>
+</div>
+</div>
+<div class="field">
+<label><span data-ft="Czy złożyłeś(-aś) już wniosek o tymczasową kartę pobytu w Polsce?">Czy złożyłeś(-aś) już wniosek o tymczasową kartę pobytu w Polsce?</span> <span class="req">*</span></label>
+<div class="radiogroup">
+<label class="radiopill"><input name="wniosek_zlozony" required="" type="radio" value="tak"/><span><span data-ft="Tak">Tak</span></span></label>
+<label class="radiopill"><input name="wniosek_zlozony" required="" type="radio" value="nie"/><span><span data-ft="Nie">Nie</span></span></label>
+</div>
+</div>
+<div class="hidden row2" id="wniosekZlozonyBox">
+<div class="field"><label><span data-ft="W jakim województwie złożono wniosek?">W jakim województwie złożono wniosek?</span></label><select class="ls-province" name="wojewodztwo_wniosku"></select></div>
+<div class="field"><label><span data-ft="Data złożenia wniosku">Data złożenia wniosku</span></label><input id="dataZlozeniaWniosku" name="data_zlozenia_wniosku" type="date"/>
+<label style="display:flex;align-items:center;gap:8px;margin-top:8px;font-size:14px;cursor:pointer"><input name="data_wniosku_nie_pamietam" onchange="var d=document.getElementById('dataZlozeniaWniosku'); d.disabled=this.checked; if(this.checked) d.value='';" type="checkbox" value="tak"/> <span data-ft="Nie pamiętam daty złożenia wniosku">Nie pamiętam daty złożenia wniosku</span></label></div>
+</div>
+<div class="field">
+<label><span data-ft="Czy byłeś(-aś) w Polsce w przeszłości (wcześniejsze pobyty)?">Czy byłeś(-aś) w Polsce w przeszłości (wcześniejsze pobyty)?</span></label>
+<div class="radiogroup">
+<label class="radiopill"><input name="wczesniejsze_pobyty" type="radio" value="tak"/><span><span data-ft="Tak">Tak</span></span></label>
+<label class="radiopill"><input name="wczesniejsze_pobyty" type="radio" value="nie"/><span><span data-ft="Nie">Nie</span></span></label>
+</div>
+</div>
+<div class="field hidden" id="rpWrap">
+<label><span data-ft="Podróże i pobyty na terytorium RP">Podróże i pobyty na terytorium RP</span></label>
+<div id="rpList"></div>
+<button class="btn-add" id="rpAdd" type="button"><span data-ft="+ Dodaj pobyt">+ Dodaj pobyt</span></button>
+</div>
+<div class="field">
+<label><span data-ft="Czy w okresie ostatnich 5 lat podróżowałeś(-aś) poza terytorium RP (pobyty zagraniczne)?">Czy w okresie ostatnich 5 lat podróżowałeś(-aś) poza terytorium RP (pobyty zagraniczne)?</span></label>
+<div class="radiogroup">
+<label class="radiopill"><input name="wyjazdy_zagraniczne" type="radio" value="tak"/><span><span data-ft="Tak">Tak</span></span></label>
+<label class="radiopill"><input name="wyjazdy_zagraniczne" type="radio" value="nie"/><span><span data-ft="Nie">Nie</span></span></label>
+</div>
+</div>
+<div class="field hidden" id="zagrWrap">
+<label><span data-ft="Podróże i pobyty zagraniczne poza terytorium RP w okresie ostatnich 5 lat">Podróże i pobyty zagraniczne poza terytorium RP w okresie ostatnich 5 lat</span></label>
+<div id="zagrList"></div>
+<button class="btn-add" id="zagrAdd" type="button"><span data-ft="+ Dodaj wyjazd">+ Dodaj wyjazd</span></button>
+</div>
+</div>
+<!-- KROK 5: PYTANIA DODATKOWE -->
+<div class="step-panel" data-step="5">
+<h2><span data-ft="E. Pytania dodatkowe">E. Pytania dodatkowe</span></h2>
+<p class="hint"><span data-ft="Te pytania są wymagane we wniosku urzędowym — odpowiadaj zgodnie z prawdą.">Te pytania są wymagane we wniosku urzędowym — odpowiadaj zgodnie z prawdą.</span></p>
+<div class="field">
+<label><span data-ft="Czy jest Pan(i) zatrzymany(-a), umieszczony(-a) w strzeżonym ośrodku lub areszcie dla cudzoziemców, objęty(-a) zakazem opuszczania kraju, odbywa karę pozbawienia wolności lub zastosowano wobec Pana(i) tymczasowe aresztowanie?">Czy jest Pan(i) zatrzymany(-a), umieszczony(-a) w strzeżonym ośrodku lub areszcie dla cudzoziemców, objęty(-a) zakazem opuszczania kraju, odbywa karę pozbawienia wolności lub zastosowano wobec Pana(i) tymczasowe aresztowanie?</span> <span class="req">*</span></label>
+<div class="radiogroup">
+<label class="radiopill"><input name="q_zatrzymanie" required="" type="radio" value="tak"/><span><span data-ft="Tak">Tak</span></span></label>
+<label class="radiopill"><input name="q_zatrzymanie" required="" type="radio" value="nie"/><span><span data-ft="Nie">Nie</span></span></label>
+</div>
+</div>
+<div class="field"><label><span data-ft="Jeśli tak — kiedy, za jaki czyn, jaki zapadł wyrok i czy został wykonany?">Jeśli tak — kiedy, za jaki czyn, jaki zapadł wyrok i czy został wykonany?</span></label><textarea data-ft-placeholder="Wypełnij tylko, jeśli powyżej zaznaczono „Tak”. Napisz krótko: kiedy, za co, jaki wyrok." name="q_zatrzymanie_opis" placeholder="Wypełnij tylko, jeśli powyżej zaznaczono „Tak”. Napisz krótko: kiedy, za co, jaki wyrok."></textarea></div>
+<div class="field">
+<label><span data-ft="Czy był(a) Pan(i) karany(-a) sądownie na terytorium RP?">Czy był(a) Pan(i) karany(-a) sądownie na terytorium RP?</span> <span class="req">*</span></label>
+<div class="radiogroup">
+<label class="radiopill"><input name="q_karany" required="" type="radio" value="tak"/><span><span data-ft="Tak">Tak</span></span></label>
+<label class="radiopill"><input name="q_karany" required="" type="radio" value="nie"/><span><span data-ft="Nie">Nie</span></span></label>
+</div>
+</div>
+<div class="field">
+<label><span data-ft="Czy toczy się przeciwko Panu(i) postępowanie karne lub w sprawach o wykroczenia na terytorium RP?">Czy toczy się przeciwko Panu(i) postępowanie karne lub w sprawach o wykroczenia na terytorium RP?</span> <span class="req">*</span></label>
+<div class="radiogroup">
+<label class="radiopill"><input name="q_postepowanie" required="" type="radio" value="tak"/><span><span data-ft="Tak">Tak</span></span></label>
+<label class="radiopill"><input name="q_postepowanie" required="" type="radio" value="nie"/><span><span data-ft="Nie">Nie</span></span></label>
+</div>
+</div>
+<div class="field">
+<label><span data-ft="Czy ciążą na Panu(i) zobowiązania z orzeczeń sądowych, postanowień i decyzji administracyjnych (w tym alimentacyjne) na terytorium RP lub poza nim?">Czy ciążą na Panu(i) zobowiązania z orzeczeń sądowych, postanowień i decyzji administracyjnych (w tym alimentacyjne) na terytorium RP lub poza nim?</span> <span class="req">*</span></label>
+<div class="radiogroup">
+<label class="radiopill"><input name="q_zobowiazania" required="" type="radio" value="tak"/><span><span data-ft="Tak">Tak</span></span></label>
+<label class="radiopill"><input name="q_zobowiazania" required="" type="radio" value="nie"/><span><span data-ft="Nie">Nie</span></span></label>
+</div>
+</div>
+</div>
+<!-- KROK 6: PODSUMOWANIE -->
+<div class="step-panel" data-step="6">
+<h2><span data-ft="Podsumowanie i wysyłka">Podsumowanie i wysyłka</span></h2>
+<p class="hint"><span data-ft="Sprawdź podstawowe dane przed wysłaniem. W kolejnym kroku skontaktujemy się z Tobą, aby wspólnie wypełnić i złożyć wniosek w portalu MOS.">Sprawdź podstawowe dane przed wysłaniem. W kolejnym kroku skontaktujemy się z Tobą, aby wspólnie wypełnić i złożyć wniosek w portalu MOS.</span></p>
+<div class="summary" id="summary"></div>
+<div class="field"><label><span data-ft="Uwagi dodatkowe (opcjonalnie)">Uwagi dodatkowe (opcjonalnie)</span></label><textarea data-ft-placeholder="Jeśli chcesz coś dodać lub o coś zapytać, napisz tutaj." name="uwagi" placeholder="Jeśli chcesz coś dodać lub o coś zapytać, napisz tutaj."></textarea></div>
+<div class="consent-box"><span data-ft="Po wysłaniu ankiety prześlij nam też skan paszportu (wszystkie zapisane strony) na WhatsApp:">Po wysłaniu ankiety prześlij nam też skan paszportu (wszystkie zapisane strony) na WhatsApp:</span> <strong>+48 539 999 549</strong> <span data-ft="lub e-mailem:">lub e-mailem:</span> <strong>office@cosc.org.pl</strong>.</div>
+<div class="status-box" id="statusBox"></div>
+</div>
+<div class="nav-btns">
+<button class="btn btn-ghost" id="prevBtn" type="button"><span data-ft="← Wstecz">← Wstecz</span></button>
+<button class="btn btn-primary" id="nextBtn" type="button"><span data-ft="Dalej →">Dalej →</span></button>
+<button class="btn btn-submit hidden" id="submitBtn" type="button"><span data-ft="Wyślij ankietę">Wyślij ankietę</span></button>
+</div>
 </form>
-
 </div></main>
-
 <footer>
-  <div class="wrap">
-    <div class="fcol">
-      <b>Dariusz Włodarczyk Kancelaria</b>
-      Prawnik — specjalizacja: legalizacja pobytu i pracy cudzoziemców<br>
-      ul. Kuropatwy 34 S, 02-892 Warszawa<br>
-      ul. Fabryczna 18, 05-077 Warszawa<br>
-      tel. <a href="tel:+48539999549">+48 539 999 549</a>, <a href="tel:+48790299935">+48 790 299 935</a><br>
+<div class="wrap">
+<div class="fcol">
+<b>Dariusz Włodarczyk Kancelaria</b> <span data-ft="Prawnik — specjalizacja: legalizacja pobytu i pracy cudzoziemców">Prawnik — specjalizacja: legalizacja pobytu i pracy cudzoziemców</span><br/>
+      ul. Kuropatwy 34 S, 02-892 Warszawa<br/> <span data-ft="ul. Fabryczna 18, 05-077 Warszawa">ul. Fabryczna 18, 05-077 Warszawa</span><br/> <span data-ft="tel.">tel.</span> <a href="tel:+48539999549">+48 539 999 549</a>, <a href="tel:+48790299935">+48 790 299 935</a><br/>
       NIP 1250476187
     </div>
-    <div class="fcol">
-      <b>Kontakt</b>
-      <a href="mailto:office@cosc.org.pl">office@cosc.org.pl</a><br>
-      <a href="mailto:dariusz.w@kancelaria-trc.pl">dariusz.w@kancelaria-trc.pl</a><br>
-      <a href="https://cosc.org.pl">cosc.org.pl</a><br>
-      e-Doręczenia: AE:PL-60844-48896-IAUEF-28
-    </div>
-  </div>
-  <div class="fbottom">© Dariusz Włodarczyk Kancelaria 2026 · Centrum Obsługi Spraw Cudzoziemców</div>
-<nav class="lang-static" aria-label="Ta strona w innych językach"><span>Ta strona w innych językach:</span> <strong lang="pl">Polski</strong> · <a href="https://cosc.org.pl/en/permanent-residence-permit-poland.html" hreflang="en" lang="en">English</a> · <a href="https://cosc.org.pl/es/residencia-permanente-polonia.html" hreflang="es" lang="es">Español</a> · <a href="https://cosc.org.pl/uk/wniosek-karta-pobytu-stalego.html" hreflang="uk" lang="uk">Українська</a> · <a href="https://cosc.org.pl/ru/wniosek-karta-pobytu-stalego.html" hreflang="ru" lang="ru">Русский</a> · <a href="https://cosc.org.pl/fr/wniosek-karta-pobytu-stalego.html" hreflang="fr" lang="fr">Français</a></nav>
-</footer>
+<div class="fcol">
+<b><span data-ft="Kontakt">Kontakt</span></b>
+<a href="mailto:office@cosc.org.pl">office@cosc.org.pl</a><br/>
+<a href="mailto:dariusz.w@kancelaria-trc.pl">dariusz.w@kancelaria-trc.pl</a><br/>
+<a href="https://cosc.org.pl"><span data-ft="cosc.org.pl">cosc.org.pl</span></a><br/> <span data-ft="e-Doręczenia: AE:PL-60844-48896-IAUEF-28">e-Doręczenia: AE:PL-60844-48896-IAUEF-28</span> </div>
+</div>
+<div class="fbottom">© Dariusz Włodarczyk Kancelaria 2026 · Centrum Obsługi Spraw Cudzoziemców</div>
 
-<script src="ankieta-listy.js"></script>
+</footer>
+<script src="/ankieta-listy.js"></script><script src="/ankieta-jezyki.js"></script>
 <script>
 /* ================== KONFIGURACJA ================== */
 // TODO(Dariusz): po wdrożeniu Google Apps Script wklej tutaj adres URL Web Appu (patrz instrukcja).
@@ -494,9 +447,9 @@ let FORM_NAME = "Karta pobytu stałego (art. 195)";
   const rw = document.getElementById('rodzajWniosku');
   if(v){
     FORM_NAME = v.name;
-    document.title = v.title;
-    const h1 = document.querySelector('.hero h1'); if(h1) h1.textContent = v.h1;
-    const eb = document.querySelector('.hero .eyebrow'); if(eb) eb.textContent = 'Ankieta · ' + v.e;
+    document.title = formText(v.h1)+" | COSC";
+    const h1 = document.querySelector('.hero h1'); if(h1) h1.textContent = formText(v.h1);
+    const eb = document.querySelector('.hero .eyebrow'); if(eb) eb.textContent = formText('Ankieta')+' · '+formText(v.e);
     if(rw) rw.value = v.name;
     if(v.zasilek){
       const sf = document.getElementById('swiadczenieField');
@@ -524,12 +477,24 @@ const PROVINCES = ["Dolnośląskie","Kujawsko-pomorskie","Lubelskie","Lubuskie",
 
 const KINSHIP = ["Babcia","Brat","Bratanek","Bratanica","Bratowa","Ciotka","Córka","Syn","Dziadek","Kuzyn","Kuzynka","Matka","Ojciec","Partner/Partnerka","Pasierb","Pasierbica","Prawnuczka","Prawnuk","Siostra","Siostrzenica","Siostrzeniec","Stryjek","Stryjenka","Teść","Teściowa","Wnuczka","Współmałżonek (mąż, żona)","Wujek","Zięć"];
 
+function summaryValue(name){
+    const el=form.elements.namedItem(name);
+    if(!el)return '';
+    if(el.tagName==='SELECT')return el.value?el.selectedOptions[0].textContent:'';
+    if(name==='rodzaj_wniosku')return formText(el.value);
+    return el.value==='tak'&&name==='rodzina_w_pl'?T().yes:el.value==='nie'&&name==='rodzina_w_pl'?T().no:el.value;
+  }
 function curLang(){ try{ return (window.COSCi18n&&window.COSCi18n.current&&window.COSCi18n.current())||((document.documentElement.getAttribute('lang')||'pl').slice(0,2)); }catch(e){ return 'pl'; } }
 function T(){ return (window.FORM_L10N&&window.FORM_L10N[curLang()])||(window.FORM_L10N&&window.FORM_L10N.pl)||null; }
 function fillSelect(sel, list){
   const t = T();
   sel.innerHTML = '<option value="">'+(t?t.select:'— Proszę wybrać —')+'</option>' + list.map(v=>`<option>${v}</option>`).join('');
 }
+// Distinguish both Dominicas and both Congos at the same indexes in all languages.
+NATIONALITIES.splice(36,1,'dominikańska (Dominikana)','dominikańska (Dominika)');
+CITIZENSHIPS.splice(36,1,'dominikańskie (Dominikana)','dominikańskie (Dominika)');
+NATIONALITIES.splice(79,0,'kongijska (Demokratyczna Republika Konga)');
+CITIZENSHIPS.splice(79,0,'kongijskie (Demokratyczna Republika Konga)');
 function refillStaticSelects(){
   const t = T(); const lang = curLang();
   const countryL = (lang==='pl'||!t||!Array.isArray(t.countries)) ? COUNTRIES : t.countries;
@@ -548,7 +513,7 @@ const stepLabels = ["Zgoda","Dane","Podstawa","Rodzina","Historia","Pytania","Wy
 let current = 0;
 
 function renderProgress(){
-  const labels = (T() && T().steps) || stepLabels;
+  const labels = [...(T()?.steps || stepLabels)]; if(stepLabels[2]!=='Pobyt') labels[2]=formText(stepLabels[2]);
   progressEl.innerHTML = labels.map((lbl,i)=>`
     <div class="dot ${i===current?'active':(i<current?'done':'')}">
       <div class="num">${i<current?'✓':i+1}</div>
@@ -556,20 +521,23 @@ function renderProgress(){
     </div>`).join('');
 }
 
-function showStep(i){
+function showStep(i,scroll=true){
   panels.forEach(p=>p.classList.toggle('active', +p.dataset.step === i));
   document.getElementById('prevBtn').disabled = i===0;
   document.getElementById('nextBtn').classList.toggle('hidden', i===panels.length-1);
   document.getElementById('submitBtn').classList.toggle('hidden', i!==panels.length-1);
   if(i===panels.length-1) buildSummary();
   renderProgress();
-  window.scrollTo({top: form.offsetTop - 20, behavior:'smooth'});
+  if(scroll) window.scrollTo({top: form.offsetTop - 100, behavior:'smooth'});
 }
 
 function validateStep(i){
   const panel = panels[i];
   const invalid = panel.querySelector(':invalid');
-  if(invalid){ panel.querySelector('input,select,textarea').reportValidity ? invalid.reportValidity() : null; invalid.focus(); return false; }
+  if(invalid){ if(!invalid.validity.customError){
+    invalid.setCustomValidity(formText(invalid.validity.valueMissing?'Proszę wypełnić to pole.':'Proszę sprawdzić poprawność danych.'));
+    invalid.reportValidity(); invalid.setCustomValidity(''); invalid.focus();return false;
+  } panel.querySelector('input,select,textarea').reportValidity ? invalid.reportValidity() : null; invalid.focus(); return false; }
   if(i===0){
     const val = panel.querySelector('input[name=rodo_zgoda]:checked');
     const warn = document.getElementById('rodoWarn');
@@ -588,7 +556,7 @@ function goPrev(){
   current = Math.max(current-1, 0);
   showStep(current);
 }
-showStep(0); renderProgress();
+showStep(0,false);
 
 /* pokaż/ukryj sekcje warunkowe */
 form.addEventListener('change', e=>{
@@ -710,7 +678,7 @@ addZagrRow();
 
 /* ================== PODSUMOWANIE ================== */
 function buildSummary(){
-  const fd = new FormData(form);
+  const fd = {get: summaryValue};
   const S = [];
   const rows = [
     ['Imię i nazwisko', `${fd.get('imie')||''} ${fd.get('nazwisko')||''}`.trim()],
@@ -727,7 +695,10 @@ function buildSummary(){
     ['Województwo pobytu', fd.get('wojewodztwo_pobytu')||'—'],
     ['Rodzina w Polsce', fd.get('rodzina_w_pl')||'—'],
   ];
-  document.getElementById('summary').innerHTML = rows.map(([k,v])=>`<div class="srow"><b>${k}</b><span>${v}</span></div>`).join('');
+  document.getElementById('summary').replaceChildren(...rows.map(([k,v])=>{
+    const row=document.createElement('div'), label=document.createElement('b'), val=document.createElement('span');
+    row.className='srow';label.textContent=formText(k);val.textContent=v;row.append(label,val);return row;
+  }));
 }
 
 /* ================== WYSYŁKA ================== */
@@ -797,7 +768,7 @@ async function submitForm(){
     try{
       if(window.CoscPdf && !document.getElementById('pdfDlBtn')){
         const b=document.createElement('button'); b.type='button'; b.id='pdfDlBtn'; b.className='btn-add';
-        b.style.cssText='margin-top:12px;font-weight:700'; b.textContent='📄 Pobierz kopię ankiety (PDF)';
+        b.style.cssText='margin-top:12px;font-weight:700'; b.textContent=formText('📄 Pobierz kopię ankiety (PDF)');
         b.disabled=false;
         b.addEventListener('click', function(){ window.CoscPdf.download(window._coscAnkietaDane||{}); });
         statusBox.insertAdjacentElement('afterend', b);
@@ -806,7 +777,7 @@ async function submitForm(){
   }catch(err){
     statusBox.className = 'status-box err';
     statusBox.innerHTML = t.msgErr || 'Nie udało się wysłać ankiety automatycznie. Skontaktuj się z nami bezpośrednio: <a href="https://wa.me/48539999549">WhatsApp +48 539 999 549</a> lub <a href="mailto:office@cosc.org.pl">office@cosc.org.pl</a>, a Twoje odpowiedzi prześlemy ręcznie.';
-    btn.disabled = false; btn.textContent = 'Spróbuj wysłać ponownie';
+    btn.disabled = false; btn.textContent = t.retry;
   }
 }
 
@@ -859,14 +830,12 @@ function localizeDynamic(){
 /* po zmianie języka i18n podmienia innerHTML — przetłumacz treści JS i przywróć stan przycisków kroku */
 document.addEventListener('cosc:langchange', function(){ try{ localizeDynamic(); }catch(e){} try{ showStep(current); }catch(e){} });
 </script>
-<script src="ankieta-pdf.js"></script>
-
-
+<script src="/ankieta-pdf.js"></script>
 <script>
 (function(){var b=document.querySelector('.burger'),m=document.querySelector('.menu');if(b&&m){b.addEventListener('click',function(){m.classList.toggle('open')});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open')})});}})();
 </script>
-<script src="/site-header.js?v=all-20261106-1"></script>
-<script src="i18n/i18n.js?v=all-20261106-1"></script>
+<script src="/site-header.js?v=forms1"></script>
+
 <script>
 /* Walidacja: data ważności paszportu nie może być wcześniejsza niż dzisiejsza */
 (function(){
@@ -876,11 +845,11 @@ document.addEventListener('cosc:langchange', function(){ try{ localizeDynamic();
   i.setAttribute('min',min);
   function chk(){
     if(i.value && i.value<min){
-      i.setCustomValidity('Data ważności paszportu nie może być wcześniejsza niż dzisiejsza data — paszport musi być ważny. / Passport expiry date cannot be earlier than today.');
+      i.setCustomValidity(formText('Data ważności paszportu nie może być wcześniejsza niż dzisiejsza data — paszport musi być ważny.'));
     } else { i.setCustomValidity(''); }
   }
   i.addEventListener('input',chk); i.addEventListener('change',chk); chk();
 })();
 </script>
-</body>
+<script src="/ankieta-zmiana.js"></script></body>
 </html>
