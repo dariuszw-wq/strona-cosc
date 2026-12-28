@@ -3,6 +3,7 @@ import json,re,html,os,shutil,runpy
 from pathlib import Path as P
 from datetime import datetime
 os.chdir(P(__file__).resolve().parents[1])
+runpy.run_path('narzedzia/oznacz_si.py')['process']()
 site='https://cosc.org.pl'
 langs='pl en es uk ru fr'.split()
 labels=[
@@ -28,6 +29,11 @@ def content(i,l):return i if l=='pl' else i['t'][l]
 def date(i):return '.'.join(i['added'].split('-')[::-1])
 listing='aktualnosci.html'
 news=sorted([i for i in read('news-data.json')['items'] if i['url'].startswith('http')],key=lambda i:i['added'],reverse=True)
+orderfile='narzedzia/portal-order.json'
+order=read(orderfile) if P(orderfile).exists() else []
+rank={key:n for n,key in enumerate(order)}
+news.sort(key=lambda i:(i['added'],-rank.get(i['id'],-1)),reverse=True)
+save(orderfile,json.dumps([i['id'] for i in news],indent=1))
 extended=read('news-rozszerzenia.json')
 manifest=read('news-strony.json')
 theme=runpy.run_path('narzedzia/przypisz-foto-wiadomosci.py')['motyw']
@@ -69,6 +75,9 @@ save('narzedzia/portal-images.json',json.dumps(photos,indent=1,sort_keys=True))
 assert len(photos)==len(news) and set(manifest)==set(photos)
 save('news-strony.json',json.dumps(manifest,ensure_ascii=False,indent=1,sort_keys=True))
 def page(file,title,desc,img,body,data):
+    social='/og/'+P(img).stem+'-si.jpg'
+    if P(social[1:]).is_file():img=social
+    img+='?v=si1'
     url=site+path(file,lang)
     links=''.join(f'<link rel="alternate" hreflang="{k}" href="{site}{path(file,k)}">\n' for k in langs)
     links+=f'<link rel="alternate" hreflang="x-default" href="{site}/{file}">'

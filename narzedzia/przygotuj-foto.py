@@ -56,7 +56,12 @@ def main():
         im = Image.open(io.BytesIO(dane))
     else:
         im = Image.open(url)
-    znakuj(kadruj(im)).save(wy, 'JPEG', quality=88, optimize=True)
+    if '--si' in sys.argv[3:]:
+        from oznacz_si import mark
+        gotowe = mark(kadruj(im))
+    else:
+        gotowe = znakuj(kadruj(im))
+    gotowe.save(wy, 'JPEG', quality=88, optimize=True)
     print('%s  (%d kB)' % (os.path.basename(wy), os.path.getsize(wy) // 1024))
 
 if __name__ == '__main__':
