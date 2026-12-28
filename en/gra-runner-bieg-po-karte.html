@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Run for the Residence Card | COSC</title>
+<meta content="Collect all documents, avoid obstacles and run to the office!" name="description"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--navy:#16244c;--navy-d:#111a3a;--gold:#4636c9;--gold-l:#6d6ae0;--cream:#f4f6fb}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:'IBM Plex Sans',sans-serif;background:var(--navy-d);display:flex;flex-direction:column;align-items:center;min-height:100vh;color:#fff}
+h1{font-family:'IBM Plex Serif',serif;font-size:clamp(22px,4vw,34px);margin:16px 0 4px;color:var(--gold-l);text-align:center}
+.sub{font-size:13px;color:#B9C2D4;margin-bottom:12px;text-align:center;padding:0 16px}
+#stage{position:relative;width:min(96vw,900px)}
+canvas{display:block;width:100%;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.45);touch-action:none}
+#hud{position:absolute;top:10px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none;font-weight:800}
+.pill{background:rgba(19,32,58,.75);border:1px solid rgba(201,169,97,.5);border-radius:999px;padding:6px 14px;font-size:14px}
+#docs{display:flex;gap:6px}
+#docs span{background:rgba(19,32,58,.75);border:1px solid rgba(201,169,97,.5);border-radius:10px;padding:5px 8px;font-size:16px;opacity:.35;transition:.25s}
+#docs span.got{opacity:1;transform:scale(1.12);border-color:var(--gold)}
+#overlay{position:absolute;inset:0;background:rgba(19,32,58,.88);border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;backdrop-filter:blur(3px)}
+#overlay h2{font-family:'IBM Plex Serif',serif;font-size:clamp(26px,5vw,42px);color:var(--gold-l);margin-bottom:10px}
+#overlay p{max-width:520px;color:#D7DDE9;font-size:15px;line-height:1.55;margin-bottom:8px}
+#overlay .keys{font-size:13px;color:#8fa0c0;margin:8px 0 18px}
+.btn{background:var(--gold);color:var(--navy);border:none;font-family:'IBM Plex Sans',sans-serif;font-weight:800;font-size:16px;padding:14px 34px;border-radius:12px;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--gold-l);transform:translateY(-2px)}
+.btn.line{background:transparent;border:1.5px solid var(--gold);color:var(--gold-l);margin-top:10px;font-size:14px;padding:10px 22px}
+.hidden{display:none!important}
+.ovbrand{display:flex;align-items:center;gap:9px;margin-top:22px;opacity:.9}
+.ovbrand .mk{width:26px;height:26px;border:1.5px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:11px;font-weight:700;font-family:'IBM Plex Serif',serif}
+.ovbrand b{font-size:13px;color:var(--cream);font-weight:600}
+footer{font-size:12px;color:#7c89a5;margin:14px 0 20px;text-align:center;padding:0 16px}
+footer a{color:var(--gold-l)}
+
+/* COSC-CANON-HEADER — ujednolicony pasek (wzór: index.html) */
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(100deg,#6d28d9 0%,#4636c9 55%,#3b2fbf 100%);position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(19,32,58,.25)}
+.flagbar{height:8px;background:linear-gradient(to bottom,#f5f5f5 50%,#d4213d 50%);border-bottom:1px solid rgba(22,36,76,.18);position:sticky;top:66px;z-index:49}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo .name{color:#fff;font-size:14px;line-height:1.3;font-weight:600;max-width:220px;font-family:'IBM Plex Serif',serif}
+.flag{flex-shrink:0;width:44px;height:29px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.4);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.flag-pl{flex-direction:column;width:34px;height:34px;border-radius:6px;margin-left:4px}
+.flag-pl .fw{flex:1;width:100%;background:#f5f5f5}
+.flag-pl .fr{flex:1;width:100%;background:#d4213d}
+.menu{display:flex;gap:24px;align-items:center}
+.menu a{color:#E9ECF3;text-decoration:none;font-size:14px;font-weight:500}
+.menu a:hover{color:#6d6ae0}
+.menu a.on{color:#6d6ae0}
+.lang{display:flex;gap:2px;border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:2px}
+.lang a{padding:4px 8px;font-size:11.5px;font-weight:700;border-radius:6px;text-decoration:none;color:#cfd6e4}
+.lang a.on{background:#4636c9;color:#16244c}
+.burger{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer}
+@media(max-width:900px){
+  header .nav{position:relative;justify-content:center}
+  header .logo{justify-content:center;text-align:center}
+  .lang{position:absolute;right:54px;top:50%;transform:translateY(-50%)}
+  .burger{display:block;position:absolute;right:14px;top:50%;transform:translateY(-50%)}
+  .menu{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;background:#2f2699;padding:6px 0;box-shadow:0 12px 24px rgba(0,0,0,.25);z-index:48}
+  .menu.open{display:flex}
+  .menu a{padding:13px 22px;width:100%;font-size:15px;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+
+</style>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style id="fix-mobilny-2026-07-25">
+/* Poprawka mobilna: flaga PL nie nachodzi na logo, tytul hero nie jest uciety */
+@media(max-width:900px){
+  header .nav{justify-content:flex-start;padding-right:104px;box-sizing:border-box}
+  header .logo{justify-content:flex-start;text-align:left}
+  header .logo .flag-pl{display:flex!important;width:34px;height:34px}
+  header .logo .name{max-width:none}
+  .hero h1{font-size:clamp(23px,6.4vw,44px);overflow-wrap:break-word}
+}
+</style>
+
+<meta content="article" property="og:type"/>
+
+<meta content="Collect all documents, avoid obstacles and run to the office!" property="og:description"/>
+<meta content="https://cosc.org.pl/en/gra-runner-bieg-po-karte.html" property="og:url"/>
+<meta content="https://cosc.org.pl/og/gra-runner-bieg-po-karte.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://cosc.org.pl/og/gra-runner-bieg-po-karte.png" name="twitter:image"/>
+
+<link href="/cosc-shared.css?v=all-20261106-1" rel="stylesheet"/>
+<script defer="" src="/cosc-shared.js?v=all-20261106-1"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Run for the Residence Card", "headline": "Run for the Residence Card", "url": "https://cosc.org.pl/en/gra-runner-bieg-po-karte.html", "inLanguage": "en", "description": "Collect all documents, avoid obstacles and run to the office!"}</script><link href="https://cosc.org.pl/en/gra-runner-bieg-po-karte.html" rel="canonical"/><link href="https://cosc.org.pl/gra-runner-bieg-po-karte.html" hreflang="pl" rel="alternate"/><link href="https://cosc.org.pl/en/gra-runner-bieg-po-karte.html" hreflang="en" rel="alternate"/><link href="https://cosc.org.pl/es/gra-runner-bieg-po-karte.html" hreflang="es" rel="alternate"/><link href="https://cosc.org.pl/uk/gra-runner-bieg-po-karte.html" hreflang="uk" rel="alternate"/><link href="https://cosc.org.pl/ru/gra-runner-bieg-po-karte.html" hreflang="ru" rel="alternate"/><link href="https://cosc.org.pl/fr/gra-runner-bieg-po-karte.html" hreflang="fr" rel="alternate"/><link href="https://cosc.org.pl/gra-runner-bieg-po-karte.html" hreflang="x-default" rel="alternate"/><link href="/dzialy.css" rel="stylesheet"/><meta property="og:title" content="Run for the Residence Card"/><meta name="twitter:title" content="Run for the Residence Card"/></head>
+<body class="cosc-unified cosc-game">
+<header id="site-header"></header><nav class="section-return"><a href="/en/gry.html">← Games</a></nav>
+<div aria-hidden="true" class="flagbar"></div>
+<h1>Run for the Residence Card</h1>
+<div class="sub">Collect all documents, avoid obstacles and run to the office!</div>
+<div id="stage">
+<canvas height="480" id="cv" width="900"></canvas>
+<div class="hidden" id="hud">
+<div class="pill">⭐ <span id="score">0</span></div>
+<div id="docs">
+<span id="d0" title="Paszport">🛂</span><span id="d1" title="Zdjęcie">📷</span><span id="d2" title="Umowa o pracę">📄</span><span id="d3" title="Ubezpieczenie">🏥</span><span id="d4" title="Opłata">💳</span>
+</div>
+<div class="pill">❤️ <span id="lives">3</span></div>
+</div>
+<div id="overlay">
+<h2 id="ovTitle">Run for the Residence Card</h2>
+<p id="ovText">Your mission: collect a set of documents 🛂 📷 📄 🏥 💳 and run to the office, avoiding obstacles - queues, formal deficiencies and running out of time. Three lanes, just like in a real city!</p>
+<p class="keys" id="ovKeys">⬅️ ➡️ / A D - change lane · ⬆️ / space - jump<br/>on phone: swipe left/right/up</p>
+<button class="btn" id="startBtn">▶ Start</button>
+<a class="btn line" href="/en/index.html">← Return to the website</a>
+<div class="ovbrand"><span class="mk">CO</span><b>Foreigners Affairs Service Center</b></div>
+</div>
+</div>
+<footer>You don’t have to collect documents on the run. <a href="/en/contact.html">We can help</a>. © 2026 Centrum Obsługi Spraw Cudzoziemców</footer>
+<script>
+(()=>{
+const cv=document.getElementById('cv'),cx=cv.getContext('2d');
+const W=900,H=480,LANES=[300,375,450];
+const hud=document.getElementById('hud'),ov=document.getElementById('overlay');
+const ovT=document.getElementById('ovTitle'),ovX=document.getElementById('ovText'),ovK=document.getElementById('ovKeys');
+const sEl=document.getElementById('score'),lEl=document.getElementById('lives');
+const DOCS=[{e:'🛂',n:'Passport'},{e:'📷',n:'Photo'},{e:'📄',n:'Agreement'},{e:'🏥',n:'Insurance'},{e:'💳',n:'Fee'}];
+const OBST=[{e:'🚧',n:'Formal deficiencies'},{e:'🧍🧍🧍',n:'Queue'},{e:'⏰',n:'Deadline!'},{e:'🗄️',n:'Bureaucracy'}];
+let st,raf,last=0;
+
+function reset(){
+ st={run:false,t:0,speed:5.2,dist:0,goal:5200,score:0,lives:3,lane:1,x:180,y:0,vy:0,jump:false,
+ inv:0,got:[false,false,false,false,false],items:[],parts:[],clouds:[],bgs:[],spawn:0,win:false,over:false,finishX:null};
+ for(let i=0;i<5;i++)st.clouds.push({x:Math.random()*W,y:30+Math.random()*90,s:.3+Math.random()*.4,w:60+Math.random()*60});
+ for(let i=0;i<10;i++)st.bgs.push({x:i*110,w:70+Math.random()*50,h:90+Math.random()*130,c:i%2?'#26365C':'#2E4070',win:2+Math.floor(Math.random()*3)});
+ st.got.forEach((g,i)=>document.getElementById('d'+i).classList.remove('got'));
+ sEl.textContent=0;lEl.textContent=3;
+}
+function spawn(){
+ const needDoc=st.got.some(g=>!g)&&Math.random()<.45;
+ const lane=Math.floor(Math.random()*3);
+ if(needDoc){
+  const missing=DOCS.map((d,i)=>i).filter(i=>!st.got[i]);
+  const di=Math.random()<.55?missing[Math.floor(Math.random()*missing.length)]:Math.floor(Math.random()*5);
+  st.items.push({type:'doc',di,e:DOCS[di].e,x:W+40,lane,r:22});
+ }else if(Math.random()<.75){
+  const o=OBST[Math.floor(Math.random()*OBST.length)];
+  st.items.push({type:'ob',e:o.e,n:o.n,x:W+40,lane,r:26});
+ }else{
+  st.items.push({type:'star',e:'⭐',x:W+40,lane,r:18});
+ }
+}
+function burst(x,y,col){for(let i=0;i<14;i++)st.parts.push({x,y,vx:(Math.random()-.5)*6,vy:-Math.random()*5-1,l:1,col});}
+
+/* ---------- rysowanie ---------- */
+function sky(){
+ const g=cx.createLinearGradient(0,0,0,H);
+ g.addColorStop(0,'#7FB3E8');g.addColorStop(.55,'#BFDCF5');g.addColorStop(.72,'#E8DFC8');
+ cx.fillStyle=g;cx.fillRect(0,0,W,H);
+ cx.beginPath();cx.arc(760,70,34,0,7);cx.fillStyle='#FFE9A8';cx.fill();
+ cx.beginPath();cx.arc(760,70,46,0,7);cx.fillStyle='rgba(255,233,168,.35)';cx.fill();
+ st.clouds.forEach(c=>{cx.fillStyle='rgba(255,255,255,.85)';
+  cx.beginPath();cx.ellipse(c.x,c.y,c.w,c.w*.32,0,0,7);cx.ellipse(c.x+c.w*.4,c.y-8,c.w*.5,c.w*.24,0,0,7);cx.fill();});
+}
+function city(){
+ st.bgs.forEach(b=>{
+  cx.fillStyle=b.c;cx.fillRect(b.x,290-b.h,b.w,b.h);
+  cx.fillStyle='rgba(255,236,170,.75)';
+  for(let r=0;r<Math.floor(b.h/34);r++)for(let k=0;k<b.win;k++)
+   if((r*3+k+Math.floor(b.x))%3!==0)cx.fillRect(b.x+8+k*(b.w-16)/b.win,296-b.h+r*34,9,12);
+ });
+ cx.fillStyle='#7FA86B';cx.fillRect(0,282,W,14);
+}
+function road(){
+ cx.fillStyle='#3D4757';cx.fillRect(0,296,W,190);
+ cx.fillStyle='#4A5568';cx.fillRect(0,296,W,6);
+ cx.strokeStyle='rgba(255,255,255,.5)';cx.lineWidth=4;cx.setLineDash([34,26]);
+ cx.lineDashOffset=-(st.dist*1.4)%60;
+ [338,412].forEach(y=>{cx.beginPath();cx.moveTo(0,y);cx.lineTo(W,y);cx.stroke();});
+ cx.setLineDash([]);
+}
+function office(x){
+ cx.save();cx.translate(x,0);
+ cx.fillStyle='#F0E6D2';cx.fillRect(0,120,240,176);
+ cx.fillStyle='#16244c';cx.fillRect(0,104,240,26);
+ cx.fillStyle='#4636c9';cx.font='700 15px Inter';cx.textAlign='center';
+ cx.fillText('VOIVODESHIP OFFICE',120,122,218);
+ cx.fillStyle='#8fa0c0';
+ for(let r=0;r<3;r++)for(let k=0;k<5;k++)cx.fillRect(16+k*46,140+r*44,30,30);
+ cx.fillStyle='#7A5A2E';cx.fillRect(96,236,48,60);
+ cx.fillStyle='#4636c9';cx.beginPath();cx.arc(134,266,3.5,0,7);cx.fill();
+ cx.fillStyle='#C0392B';cx.fillRect(70,296,100,150);
+ cx.fillStyle='rgba(255,255,255,.25)';cx.fillRect(70,296,100,8);
+ cx.restore();
+}
+function runner(){
+ const y=LANES[st.lane]+st.y,x=st.x,t=st.t;
+ const bob=st.jump?0:Math.sin(t*.32)*3;
+ const legA=st.jump?.5:Math.sin(t*.32)*.9, armA=st.jump?-.8:Math.sin(t*.32+Math.PI)*.8;
+ if(st.inv>0&&Math.floor(t/4)%2)return;
+ cx.save();cx.translate(x,y+bob);
+ cx.fillStyle='rgba(0,0,0,.22)';cx.beginPath();cx.ellipse(0,34,26,7,0,0,7);cx.fill();
+ cx.strokeStyle='#25314F';cx.lineWidth=8;cx.lineCap='round';
+ cx.beginPath();cx.moveTo(-2,6);cx.lineTo(-2+Math.sin(legA)*14,26+Math.abs(Math.cos(legA))*6);cx.stroke();
+ cx.beginPath();cx.moveTo(4,6);cx.lineTo(4-Math.sin(legA)*14,26+Math.abs(Math.cos(legA))*6);cx.stroke();
+ cx.fillStyle='#4636c9';
+ cx.beginPath();cx.ellipse(-2+Math.sin(legA)*14,30+Math.abs(Math.cos(legA))*6,7,4,0,0,7);cx.fill();
+ cx.beginPath();cx.ellipse(4-Math.sin(legA)*14,30+Math.abs(Math.cos(legA))*6,7,4,0,0,7);cx.fill();
+ cx.fillStyle='#16244c';cx.beginPath();cx.roundRect(-13,-22,26,32,9);cx.fill();
+ cx.fillStyle='#f4f6fb';cx.fillRect(-4,-20,8,24);
+ cx.fillStyle='#C0392B';cx.fillRect(-2,-20,4,18);
+ cx.strokeStyle='#16244c';cx.lineWidth=7;
+ cx.beginPath();cx.moveTo(9,-14);cx.lineTo(9+Math.cos(armA)*13,-2+Math.sin(armA)*10);cx.stroke();
+ const hx=9+Math.cos(armA)*13,hy=-2+Math.sin(armA)*10;
+ cx.fillStyle='#8B5E2B';cx.beginPath();cx.roundRect(hx-9,hy,20,14,3);cx.fill();
+ cx.fillStyle='#4636c9';cx.fillRect(hx-2,hy,5,3);
+ cx.beginPath();cx.moveTo(-9,-14);cx.lineTo(-9-Math.cos(armA)*12,-2-Math.sin(armA)*9);cx.stroke();
+ cx.fillStyle='#E8B88A';cx.beginPath();cx.arc(0,-32,11,0,7);cx.fill();
+ cx.fillStyle='#3B2E22';cx.beginPath();cx.arc(0,-36,11,Math.PI,0);cx.fill();
+ cx.fillStyle='#16244c';cx.beginPath();cx.arc(4,-32,1.8,0,7);cx.fill();
+ cx.strokeStyle='#B98A5E';cx.lineWidth=1.5;cx.beginPath();cx.arc(3,-27,3,.2,2.4);cx.stroke();
+ cx.restore();
+}
+function items(){
+ cx.textAlign='center';cx.textBaseline='middle';
+ st.items.forEach(it=>{
+  const y=LANES[it.lane];
+  if(it.type==='ob'){
+   cx.fillStyle='rgba(0,0,0,.2)';cx.beginPath();cx.ellipse(it.x,y+30,28,7,0,0,7);cx.fill();
+   cx.font='34px serif';cx.fillText(it.e,it.x,y);
+   cx.font='700 10px Inter';cx.fillStyle='#111a3a';cx.fillText(it.n,it.x,y+26);
+  }else{
+   const fl=Math.sin((st.t+it.x)*.15)*5;
+   cx.font=it.type==='doc'?'30px serif':'24px serif';
+   cx.save();cx.shadowColor='#FFE9A8';cx.shadowBlur=12;cx.fillText(it.e,it.x,y-14+fl);cx.restore();
+  }
+ });
+ st.parts.forEach(p=>{cx.globalAlpha=p.l;cx.fillStyle=p.col;cx.fillRect(p.x,p.y,4,4);cx.globalAlpha=1;});
+}
+function brand(){
+ cx.save();cx.globalAlpha=.92;
+ cx.fillStyle='rgba(19,32,58,.78)';cx.beginPath();cx.roundRect(12,H-40,336,30,15);cx.fill();
+ cx.strokeStyle='#4636c9';cx.lineWidth=1.5;cx.beginPath();cx.arc(29,H-25,10,0,7);cx.stroke();
+ cx.fillStyle='#4636c9';cx.font='700 10px "IBM Plex Serif",serif';cx.textAlign='center';cx.textBaseline='middle';
+ cx.fillText('CO',29,H-24.5);
+ cx.font='600 12.5px Inter';cx.textAlign='left';cx.fillStyle='#f4f6fb';
+ cx.fillText('Foreigners Affairs Service Center',46,H-24.5);
+ cx.restore();
+}
+function progress(){
+ const p=Math.min(st.dist/st.goal,1);
+ cx.fillStyle='rgba(19,32,58,.75)';cx.beginPath();cx.roundRect(W/2-160,52,320,14,7);cx.fill();
+ cx.fillStyle='#4636c9';cx.beginPath();cx.roundRect(W/2-160,52,320*p,14,7);cx.fill();
+ cx.font='14px serif';cx.textAlign='center';cx.fillText('🏃',W/2-160+320*p,59);cx.fillText('🏛️',W/2+172,59);
+}
+
+/* ---------- logika ---------- */
+function step(dt){
+ st.t++;st.dist+=st.speed;st.speed=Math.min(9,st.speed+.0006*dt);
+ if(st.inv>0)st.inv--;
+ st.clouds.forEach(c=>{c.x-=c.s;if(c.x<-c.w)c.x=W+c.w;});
+ st.bgs.forEach(b=>{b.x-=st.speed*.25;if(b.x<-b.w)b.x=W+Math.random()*40;});
+ if(st.jump){st.vy+=.9;st.y+=st.vy;if(st.y>=0){st.y=0;st.jump=false;}}
+ st.spawn-=st.speed;if(st.spawn<=0&&st.dist<st.goal-700){spawn();st.spawn=170+Math.random()*160;}
+ st.items.forEach(it=>{it.x-=st.speed;
+  if(!it.hit&&Math.abs(it.x-st.x)<30&&it.lane===st.lane){
+   if(it.type==='ob'){
+    if(st.jump&&st.y<-26){}
+    else if(st.inv<=0){it.hit=true;st.lives--;st.inv=80;lEl.textContent=st.lives;burst(st.x,LANES[st.lane]-10,'#C0392B');if(st.lives<=0)end(false);}
+   }else{
+    it.hit=true;burst(it.x,LANES[it.lane]-14,'#FFD86B');
+    if(it.type==='doc'){if(!st.got[it.di]){st.got[it.di]=true;document.getElementById('d'+it.di).classList.add('got');st.score+=50;}else st.score+=15;}
+    else st.score+=10;
+    sEl.textContent=st.score;
+   }
+  }});
+ st.items=st.items.filter(it=>it.x>-60&&!(it.hit&&it.type!=='ob'));
+ st.parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.25;p.l-=.03;});
+ st.parts=st.parts.filter(p=>p.l>0);
+ if(st.dist>=st.goal){
+  if(st.finishX===null)st.finishX=W+40;
+  st.finishX-=st.speed;
+  if(st.finishX<=st.x+140)end(st.got.every(g=>g)?'full':'part');
+ }
+}
+function draw(){
+ sky();city();road();
+ if(st.finishX!==null)office(st.finishX);
+ items();runner();progress();brand();
+}
+function loop(ts){
+ const dt=Math.min(ts-last,50);last=ts;
+ if(st.run){step(dt);draw();raf=requestAnimationFrame(loop);}
+}
+function start(){reset();st.run=true;ov.classList.add('hidden');hud.classList.remove('hidden');last=performance.now();raf=requestAnimationFrame(loop);}
+function end(res){
+ st.run=false;cancelAnimationFrame(raf);hud.classList.add('hidden');ov.classList.remove('hidden');
+ if(res==='full'){ovT.textContent='🎉 Residence card obtained!';
+  ovX.innerHTML='Complete set of documents, application submitted, <b>'+st.score+' pkt</b>! In real MOS you can do this too - with us without running.';}
+ else if(res==='part'){ovT.textContent='🏛️ You\'ve reached it... but there are formal deficiencies';
+  ovX.innerHTML='Result: <b>'+st.score+' pkt</b>. Some documents are missing - the office will ask you to complete them. Try to collect the set!';}
+ else{ovT.textContent='⏰ It didn\'t work this time';
+  ovX.innerHTML='Result: <b>'+st.score+' pkt</b>. Queues and formalities can be merciless. Once again?';}
+ ovK.textContent='';
+ document.getElementById('startBtn').textContent='↻ Play again';
+}
+/* sterowanie */
+function move(d){if(!st.run)return;st.lane=Math.max(0,Math.min(2,st.lane+d));}
+function jump(){if(st.run&&!st.jump){st.jump=true;st.vy=-13;}}
+addEventListener('keydown',e=>{
+ if(e.code==='ArrowLeft'||e.code==='KeyA')move(-1);
+ if(e.code==='ArrowRight'||e.code==='KeyD')move(1);
+ if(e.code==='ArrowUp'||e.code==='Space'||e.code==='KeyW'){e.preventDefault();jump();}
+});
+let tx=0,ty=0;
+cv.addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY;},{passive:true});
+cv.addEventListener('touchend',e=>{
+ const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;
+ if(Math.abs(dx)>Math.abs(dy)){if(Math.abs(dx)>24)move(dx>0?1:-1);}
+ else if(dy<-24)jump();
+},{passive:true});
+document.getElementById('startBtn').addEventListener('click',start);
+reset();sky();city();road();runner();brand();
+})();
+</script>
+<script>
+(function(){var b=document.querySelector('.burger'),m=document.querySelector('.menu');if(b&&m){b.addEventListener('click',function(){m.classList.toggle('open')});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open')})});}})();
+</script>
+<script src="/site-header.js?v=all-20261106-1"></script>
+
+</body>
+</html>

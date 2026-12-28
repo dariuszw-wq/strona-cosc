@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- SEO: tytuł ≤ ~60 znaków + marka -->
+<title>PIP remote inspection - how it works and what the inspector can do | COSC</title>
+<!-- SEO: opis 140–160 znaków, ze słowem kluczowym -->
+<meta content="Until July 7, 2026, an inspection by the National Labor Inspectorate meant an inspector's visit to the plant. From July 8, 2026, the entire inspection or its " name="description"/>
+
+<meta content="article" property="og:type"/>
+
+<meta content="Until July 7, 2026, an inspection by the National Labor Inspectorate meant an inspector's visit to the plant. From July 8, 2026, the entire inspection or its " property="og:description"/>
+<meta content="https://cosc.org.pl/en/artykul-pip-kontrola-zdalna-przebieg.html" property="og:url"/>
+<meta content="https://cosc.org.pl/og/artykul-pip-kontrola-zdalna-przebieg.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://cosc.org.pl/og/artykul-pip-kontrola-zdalna-przebieg.png" name="twitter:image"/>
+
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--navy:#16244c;--navy-d:#111a3a;--gold:#4636c9;--gold-l:#6d6ae0;--cream:#f4f6fb;--ink:#16244c;--mut:#5B6478;--line:#e6e9f0;--ok:#2E7D4F;--red:#d4213d}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'IBM Plex Sans',sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:16.5px}
+h1,h2,h3{font-family:'IBM Plex Serif',serif;color:var(--navy);line-height:1.15}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(100deg,#6d28d9 0%,#4636c9 55%,#3b2fbf 100%);padding:14px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;max-width:1120px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:600;font-size:14px}
+.logo .mark{width:38px;height:38px;border:1.5px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Serif',serif;font-weight:700;color:var(--gold);font-size:14px}
+header a.back{color:var(--gold-l);text-decoration:none;font-size:13.5px;font-weight:600}
+.hero{background:linear-gradient(160deg,#4636c9,#2f2699);color:#fff;padding:52px 0 44px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.hero h1{color:#fff;font-size:clamp(30px,4.4vw,44px);font-weight:600;max-width:760px}
+.meta{margin-top:16px;font-size:13.5px;color:#B9C2D4}
+article{padding:44px 0 20px}
+article h2{font-size:29px;margin:38px 0 14px}
+article h3{font-size:22px;margin:26px 0 10px}
+article p{margin:0 0 14px}
+article ol,article ul{margin:0 0 16px 22px}
+article li{margin-bottom:8px}
+.toc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin-bottom:8px}
+.toc strong{color:var(--navy)}
+.toc ol{margin:10px 0 0 20px}
+.box{background:#fff;border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:18px 22px;margin:22px 0;box-shadow:0 2px 10px rgba(19,32,58,.06)}
+.box.warn{border-left-color:#B33A3A}
+.box strong{color:var(--navy)}
+.step{display:flex;gap:16px;margin:18px 0}
+.step .n{flex:0 0 40px;height:40px;border-radius:50%;background:var(--navy);color:var(--gold);font-family:'IBM Plex Serif',serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
+.cta{background:linear-gradient(160deg,#4636c9,#2f2699);color:#fff;border-radius:16px;padding:32px;margin:40px 0;text-align:center}
+.cta h2{color:#fff;margin:0 0 10px}
+.cta p{color:#dce4f5;max-width:520px;margin:0 auto 18px}
+/* Przycisk CTA: białe tło + CZERWONY napis (standard COSC) */
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;padding:14px 28px;border-radius:10px;background:#fff;color:var(--red)}
+.disclaimer{font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding:22px 0 8px;margin-top:34px}
+.disclaimer a{color:var(--navy)}
+footer{background:var(--navy);color:#B9C2D4;text-align:center;font-size:13px;padding:22px 16px;margin-top:36px}
+
+.flagbar{height:8px;background:linear-gradient(to bottom,#f5f5f5 50%,#d4213d 50%);border-bottom:1px solid rgba(22,36,76,.18)}
+.flag{flex-shrink:0;width:40px;height:26px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.4);overflow:hidden;display:inline-flex;align-items:center;justify-content:center}
+.flag-ue{background:#1e3a8a}
+.flag-pl{flex-direction:column;display:inline-flex}
+.flag-pl .fw{flex:1;width:100%;background:#f5f5f5}
+.flag-pl .fr{flex:1;width:100%;background:#d4213d}
+.logo{display:inline-flex;align-items:center;gap:10px}
+
+/* COSC-CANON-HEADER — ujednolicony pasek (wzór: index.html) */
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(100deg,#6d28d9 0%,#4636c9 55%,#3b2fbf 100%);position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(19,32,58,.25)}
+.flagbar{height:8px;background:linear-gradient(to bottom,#f5f5f5 50%,#d4213d 50%);border-bottom:1px solid rgba(22,36,76,.18);position:sticky;top:66px;z-index:49}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo .name{color:#fff;font-size:14px;line-height:1.3;font-weight:600;max-width:220px;font-family:'IBM Plex Serif',serif}
+.flag{flex-shrink:0;width:44px;height:29px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.4);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.flag-pl{flex-direction:column;width:34px;height:34px;border-radius:6px;margin-left:4px}
+.flag-pl .fw{flex:1;width:100%;background:#f5f5f5}
+.flag-pl .fr{flex:1;width:100%;background:#d4213d}
+.menu{display:flex;gap:24px;align-items:center}
+.menu a{color:#E9ECF3;text-decoration:none;font-size:14px;font-weight:500}
+.menu a:hover{color:#6d6ae0}
+.menu a.on{color:#6d6ae0}
+.lang{display:flex;gap:2px;border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:2px}
+.lang a{padding:4px 8px;font-size:11.5px;font-weight:700;border-radius:6px;text-decoration:none;color:#cfd6e4}
+.lang a.on{background:#4636c9;color:#16244c}
+.burger{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer}
+@media(max-width:900px){
+  header .nav{position:relative;justify-content:center}
+  header .logo{justify-content:center;text-align:center}
+  .lang{position:absolute;right:54px;top:50%;transform:translateY(-50%)}
+  .burger{display:block;position:absolute;right:14px;top:50%;transform:translateY(-50%)}
+  .menu{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;background:#2f2699;padding:6px 0;box-shadow:0 12px 24px rgba(0,0,0,.25);z-index:48}
+  .menu.open{display:flex}
+  .menu a{padding:13px 22px;width:100%;font-size:15px;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+</style>
+<style id="fix-mobilny-2026-07-25">
+@media(max-width:900px){
+  header .nav{justify-content:flex-start;padding-right:104px;box-sizing:border-box}
+  header .logo{justify-content:flex-start;text-align:left}
+  header .logo .flag-pl{display:flex!important;width:34px;height:34px}
+  header .logo .name{max-width:none}
+  .hero h1{font-size:clamp(23px,6.4vw,44px);overflow-wrap:break-word}
+}
+</style>
+
+<link href="/cosc-shared.css?v=all-20261106-1" rel="stylesheet"/>
+<script defer="" src="/cosc-shared.js?v=all-20261106-1"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "PIP remote inspection - how it works and what the inspector can do", "headline": "PIP remote inspection - how it works and what the inspector can do", "url": "https://cosc.org.pl/en/artykul-pip-kontrola-zdalna-przebieg.html", "inLanguage": "en", "description": "Until July 7, 2026, an inspection by the National Labor Inspectorate meant an inspector's visit to the plant. From July 8, 2026, the entire inspection or its "}</script><link href="https://cosc.org.pl/en/artykul-pip-kontrola-zdalna-przebieg.html" rel="canonical"/><link href="https://cosc.org.pl/artykul-pip-kontrola-zdalna-przebieg.html" hreflang="pl" rel="alternate"/><link href="https://cosc.org.pl/en/artykul-pip-kontrola-zdalna-przebieg.html" hreflang="en" rel="alternate"/><link href="https://cosc.org.pl/es/artykul-pip-kontrola-zdalna-przebieg.html" hreflang="es" rel="alternate"/><link href="https://cosc.org.pl/uk/artykul-pip-kontrola-zdalna-przebieg.html" hreflang="uk" rel="alternate"/><link href="https://cosc.org.pl/ru/artykul-pip-kontrola-zdalna-przebieg.html" hreflang="ru" rel="alternate"/><link href="https://cosc.org.pl/fr/artykul-pip-kontrola-zdalna-przebieg.html" hreflang="fr" rel="alternate"/><link href="https://cosc.org.pl/artykul-pip-kontrola-zdalna-przebieg.html" hreflang="x-default" rel="alternate"/><link href="/dzialy.css" rel="stylesheet"/><meta property="og:title" content="PIP remote inspection - how it works and what the inspector can do"/><meta name="twitter:title" content="PIP remote inspection - how it works and what the inspector can do"/></head>
+<body class="cosc-unified cosc-document">
+<!-- ===== PASEK NAGŁÓWKA (nie zmieniać) ===== -->
+<header id="site-header"></header><nav class="section-return"><a href="/en/analizy.html">← Articles and analysis</a></nav>
+<div aria-hidden="true" class="flagbar"></div>
+<!-- ===== HERO ===== -->
+<div class="hero cosc-page-intro"><div class="wrap">
+<span class="eyebrow">Offices · PIP inspection</span>
+<h1>PIP remote inspection - how it works and what the inspector can do</h1>
+<div class="meta">Publication date: August 29, 2026 · Author: Dariusz Włodarczyk TRC Law Firm · Reading time: approx. 6 min</div>
+</div></div>
+<!-- ===== TREŚĆ ===== -->
+<article><img alt="" class="guide-photo" height="334" src="/img/poradnik-9.jpg" width="506"/><div class="wrap">
+<p>Until July 7, 2026, an inspection by the National Labor Inspectorate meant an inspector's visit to the plant. From July 8, 2026, the entire inspection or its individual activities can be performed remotely. We explain what it is, when it is permissible and whether the remote mode limits the inspector in any way.</p>
+<!-- Spis treści: pozycje = liczba sekcji H2 -->
+<div class="toc"><strong>Table of contents</strong>
+<ol>
+<li><a href="#sek1">Legal basis and conditions for remote mode</a></li>
+<li><a href="#sek2">Legitimacy and authorization - how to verify them</a></li>
+<li><a href="#sek3">Can a remote inspector do less? No</a></li>
+<li><a href="#sek4">Practical risks and what to do</a></li>
+<li><a href="#zrodla">Legal basis and sources</a></li>
+</ol></div>
+<h2 id="sek1">1. Legal basis and premises of the remote mode</h2>
+<p>The remote mode was introduced by the added Article 26 section 5 of the PIP Act. Pursuant to it, control or individual control activities may be carried out remotely - via a postal operator within the meaning of the Postal Law or by means of electronic communication within the meaning of Article 2 point 5 of the Act of 18 July 2002 on the provision of electronic services.</p>
+<p>The regulation does not give the inspector any discretion. The remote mode is permissible in justified cases and only when: it does not conflict with the purpose of the inspection and may make it more efficient, or the nature of the activity conducted by the inspected entity justifies it. All these conditions result directly from Article 26(2). 5.</p>
+<h2 id="sek2">2. Legitimacy and authorization - how to verify them</h2>
+<p>In a remote inspection, the presentation of an official ID card and the authorization to carry out an inspection take place via electronic means of communication (Article 26(7) of the PIP Act). This is not a formality that can be omitted - it is the same requirement that in a traditional audit allows you to determine who controls the company and to what extent.</p>
+<p>It is worth saving the message in which the inspector gives the authorization along with the metadata. The scope of the authorization determines the limits of the inspection, and in the event of a dispute about what the inspector could demand, this is basic evidence.</p>
+<div class="box"><strong>Transmission security is not optional.</strong> Art. 26 section 8 of the PIP Act requires that remote activities be carried out using technical and organizational means ensuring an appropriate level of security - including confidentiality, availability and integrity of data transmission, using cryptographic mechanisms appropriate to the threats.</div>
+<h2 id="sek3">3. Can a remote inspector do less? No</h2>
+<p>Art. 26 section 6 of the Act on the National Labor Inspectorate stipulates that carrying out inspections or individual inspection activities remotely does not limit the exercise of the rights by the labor inspector under Article 26, section 1 and 2 and Article 23 section 1. Remotely, the inspector may, among other things, request the submission of personal files and documents related to the performance of work in paper or electronic form (Article 23(1)(5)) and request online transmission (Article 23(1)(2a).</p>
+<p>Remote control is therefore not "lighter control". It is the same proceeding conducted through a different channel - with the same effects: protocol, decisions, speech, and in matters of qualification of contracts also an order under Article 11(1). 2 and a possible decision under Article 11 section 1 point 7a.</p>
+<h2 id="sek4">4. Practical risks and what to do</h2>
+<p>The main risk of remote mode is the loss of control over what goes into the files. When the inspector visits, you can see which documents have been copied. When sending files, it is easy to send more than the authorization allows - and Article 23(1) 1 point 8 allows the inspector to make copies of documents in electronic form and request them from the inspected entity.</p>
+<p>Rule of thumb: each file transferred to the inspector should be recorded in the internal transfer register, with the date, file name and basis for the request. This register is later the basis for objections to the inspection report, to which the inspected entity is entitled pursuant to Article 31(1). 10 of the PIP Act.</p>
+<div class="box warn"><strong>Termination of the contract during the inspection does not close the case.</strong> If between the date of commencement of the inspection and the expiry of the deadline for filing an appeal, the civil law contract is terminated on the employer's initiative or the actual provision of work ceases on his initiative, the date of conclusion of the employment contract in the decision is the date of commencement of the inspection (Article 34(2g) of the PIP Act).</div>
+<!-- ===== PANEL CTA (OBOWIĄZKOWY, NA KOŃCU) =====
+     niebieskie tło · napisy białe · przycisk z CZERWONYM napisem -->
+<div class="cta">
+<h2>Have you received a message about the initiation of remote control?</h2>
+<p>We will verify the scope of the authorization, determine what the inspector may request, and prepare a set of documents to be transferred - without sending data that is not included in the request.</p>
+<a class="btn" href="/en/contact.html">Schedule a free consultation</a>
+<!-- CTA w serwisie COSC prowadzi ZAWSZE na kontakt.html (spójność całego serwisu). Adresu wa.me nie stosujemy w artykułach COSC — to konwencja serwisu ekartapobytu.pl. -->
+</div>
+<!-- ===== NOTA PRAWNA + ŹRÓDŁA ===== -->
+<div class="disclaimer">
+<p><strong>Legal notice:</strong> The article is for informational purposes only and does not constitute legal advice. Legal status: August 2026 (Act of April 13, 2007 on the National Labor Inspectorate, Journal of Laws of 2024, item 1712, as amended, as amended by the Act of March 11, 2026, Journal of Laws of 2026, item 473). Every case is different - consult a lawyer before making a decision. Data administrator: Dariusz Włodarczyk TRC Law Firm.</p>
+<p class="src" id="zrodla"><strong>Legal basis and sources:</strong> Article 23 section 1 point 2a, 5 and 8, Article 26 section 1-2 and 5-8, Article 31 section 10 and Article 34 section 2g of the Act of 13 April 2007 on the National Labor Inspectorate (Journal of Laws of 2024, item 1712, as amended); Article 2 point 5 of the Act of July 18, 2002 on the provision of electronic services (Journal of Laws of 2024, item 1513); Act of November 23, 2012 - Postal Law (Journal of Laws of 2025, item 366, as amended). Text of the amending act: <a href="https://dziennikustaw.gov.pl/DU/2026/473" rel="noopener noreferrer nofollow" target="_blank">Journal of Laws 2026, item 473</a>. Own discussion of the Foreigners Service Center.</p>
+</div>
+</div></article>
+<!-- ====================================================================
+ REGULA REDAKCYJNA COSC (obowiazkowa): KAZDY artykul MUSI zawierac
+ sekcje "Powiazane artykuly" z MIN. 3 linkami wewnetrznymi do innych
+ artykulow z tego samego klastra tematycznego. Bez tego artykul jest
+ "sierota" i Google traktuje go jako mniej wazny.
+ Po dodaniu nowego artykulu uruchom ponownie silnik powiazan, aby
+ wpiac go w pierscien klastra (patrz: raport audytu SEO).
+===================================================================== -->
+<!-- POWIAZANE-ARTYKULY -->
+<style>.powiazane-artykuly{max-width:820px;margin:40px auto;padding:22px 26px;background:#f4f7fb;border:1px solid #d6e0ef;border-radius:12px;font-family:inherit}.powiazane-artykuly h2{font-size:1.15rem;margin:0 0 12px;color:#0b3a6f}.powiazane-artykuly ul{margin:0;padding-left:18px}.powiazane-artykuly li{margin:6px 0}.powiazane-artykuly a{color:#0b57d0;text-decoration:none}.powiazane-artykuly a:hover{text-decoration:underline}</style>
+<nav aria-label="Related articles" class="powiazane-artykuly"><h2>Related articles</h2><ul>
+<li><a href="/en/artykul-transmisja-online-kontrola-pip.html">Online broadcast during inspection - employer's rights and obligations</a></li>
+<li><a href="/en/artykul-pip-przygotowanie-do-kontroli-zdalnej.html">Can PIP request documents electronically?</a></li>
+<li><a href="/en/artykul-pip-przygotowanie-do-kontroli-zdalnej.html">How to prepare your company for remote PIP inspection</a></li>
+<li><a href="/en/artykul-pip-nowe-uprawnienia-8-lipca-2026.html">New PIP rights from July 8, 2026.</a></li>
+<li><a href="/en/artykul-kontrola-zdalna-pip-obowiazki-pracodawcy.html">PIP remote inspection - employer's obligations step by step</a></li>
+</ul></nav>
+<!-- /POWIAZANE-ARTYKULY -->
+<footer>© COSC</footer>
+<script>
+(function(){var b=document.querySelector('.burger'),m=document.querySelector('.menu');if(b&&m){b.addEventListener('click',function(){m.classList.toggle('open')});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open')})});}})();
+</script>
+<script src="/site-header.js?v=all-20261106-1"></script>
+
+</body>
+</html>

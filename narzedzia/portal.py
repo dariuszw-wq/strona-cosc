@@ -39,7 +39,8 @@ manifest=read('news-strony.json')
 theme=runpy.run_path('narzedzia/przypisz-foto-wiadomosci.py')['motyw']
 import unicodedata
 translations=read('narzedzia/portal-i18n.json') if P('narzedzia/portal-i18n.json').exists() else {}
-guides=read('narzedzia/poradniki.json')
+catalog=read('narzedzia/dzialy.json')
+directories=runpy.run_path('narzedzia/dzialy.py')
 def slug(s):
     letters=dict(zip('абвгдеёжзийклмнопрстуфхцчшщъыьэюяіїєґł','a b v g d e yo zh z i y k l m n o p r s t u f kh ts ch sh shch - y - e yu ya i yi ye g l'.split()))
     s=''.join(letters.get(c,c) for c in s.lower())
@@ -78,6 +79,7 @@ def page(file,title,desc,img,body,data):
     social='/og/'+P(img).stem+'-si.jpg'
     if P(social[1:]).is_file():img=social
     img+='?v=si1'
+    style='<link rel="stylesheet" href="/dzialy.css">' if file in directories['files'] else ''
     url=site+path(file,lang)
     links=''.join(f'<link rel="alternate" hreflang="{k}" href="{site}{path(file,k)}">\n' for k in langs)
     links+=f'<link rel="alternate" hreflang="x-default" href="{site}/{file}">'
@@ -88,11 +90,11 @@ def page(file,title,desc,img,body,data):
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
 {links}
-<meta property="og:url" content="{url}"><meta property="og:type" content="{'website' if file in (listing,'artykuly.html') else 'article'}">
+<meta property="og:url" content="{url}"><meta property="og:type" content="{'website' if file in [listing,*directories['files']] else 'article'}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{site}{img}"><meta name="robots" content="max-image-preview:large">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Serif:wght@600;700&amp;display=swap">
-<link rel="stylesheet" href="/cosc-v2.css"><link rel="stylesheet" href="/portal.css">
+<link rel="stylesheet" href="/cosc-v2.css"><link rel="stylesheet" href="/portal.css">{style}
 <script defer src="/site-header.js?v=portal1"></script><script defer src="/cosc-shared.js?v=all-20261106-1"></script>
 <script type="application/ld+json">{json.dumps(dict(data,**{'@context':'https://schema.org','url':url,'inLanguage':lang}),ensure_ascii=False).replace('<','&lt;')}</script>
 </head><body class="cosc-modern cosc-unified cosc-document"><header id="site-header"></header>
@@ -153,21 +155,16 @@ def article(i):
 <h2 class="rule">{a[6]}</h2>{grid(related)}{more}'''
     if len(re.sub('<[^>]+>', '',html.unescape(prose)).strip())<500:raise ValueError((key,lang,'short'))
     page(file,title,desc,picture,body,{'@type':'NewsArticle','headline':title,'datePublished':i['added'],'image':[site+picture],'articleSection':a[cat(i)],'author':{'@type':'Organization','name':'COSC','url':site+'/'},'mainEntityOfPage':site+path(file,lang)})
-def directory():
-    sections=''
-    for heading,links in guides[lang].items():
-        entries=''.join(f'<li><a href="{esc(href)}">{esc(name)}</a></li>' for href,name in links.items())
-        sections+=f'<h2 class="rule">{esc(heading)}</h2><ul class="directory">{entries}</ul>'
-    title=a[7]+' · '+list(guides[lang])[1]
-    body=f'<div class="mast"><h1>{a[7]}</h1><a href="{base}{listing}">← {a[0]}</a></div>'+sections
-    page('artykuly.html',title,', '.join(guides[lang]),'/img/urzad-punkt-obslugi-cudzoziemca.jpg',body,{'@type':'CollectionPage','name':a[7]})
 for lang,a in zip(langs,labels):
     base=prefix(lang)
     portal()
-    directory()
+    directories['render'](catalog,lang,base,page)
     for i in news:article(i)
     sitemap='sitemap'+('' if lang=='pl' else '-'+lang)+'.xml'
     xml=P(sitemap).read_text('utf8')
-    extra=''.join(f'  <url><loc>{site}{path(file,lang)}</loc></url>\n' for file in [listing,"artykuly.html",*manifest.values()] if site+path(file,lang)+'<' not in xml)
+    extra=''.join(f'  <url><loc>{site}{path(file,lang)}</loc></url>\n' for file in [listing,*directories["files"],*manifest.values()] if site+path(file,lang)+'<' not in xml)
+    for item in catalog['items']:
+        loc=site+'/'+item['urls'][lang]
+        if loc+'<' not in xml:extra+=f'  <url><loc>{loc}</loc></url>\n'
     save(sitemap,xml.replace('</urlset>',extra+'</urlset>'))
     print(lang,len(news))

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Saurez-vous repérer une arnaque ? 🕵️ | COSC</title>
+<meta content="10 vrais pièges. 3 vies. Survivez dans la jungle officielle." name="description"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--navy:#16244c;--navy-d:#111a3a;--gold:#4636c9;--gold-l:#6d6ae0;--cream:#f4f6fb;--ink:#16244c;--mut:#5B6478;--line:#e6e9f0;--ok:#2E7D4F;--red:#B33A3A}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'IBM Plex Sans',sans-serif;background:linear-gradient(160deg,var(--navy),var(--navy-d));min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px;color:var(--ink)}
+.game{width:100%;max-width:460px;background:var(--cream);border-radius:20px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.4)}
+.top{background:var(--navy);color:#fff;padding:18px 20px;position:relative;overflow:hidden}
+.top h1{font-family:'IBM Plex Serif',serif;font-size:22px;color:#fff;line-height:1.2}
+.top p{font-size:12px;color:#B9C3D6;margin-top:4px}
+.zycie{display:flex;gap:5px;position:absolute;top:16px;right:16px;font-size:15px}
+.zycie span.dead{filter:grayscale(1);opacity:.35;transform:scale(.85)}
+.stamps{display:flex;gap:6px;padding:12px 20px;background:#fff;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.stampslot{width:30px;height:30px;border:2px dashed var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;color:#C8C2B4;transition:.3s}
+.stampslot.won{border:2.5px solid var(--ok);color:var(--ok);animation:pop .45s cubic-bezier(.2,1.5,.4,1)}
+.stampslot.lost{border:2.5px solid var(--red);color:var(--red);animation:shake .4s}
+@keyframes pop{0%{transform:scale(.4) rotate(-20deg)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.body{padding:20px 20px 24px}
+.scen{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.pyt{font-family:'IBM Plex Serif',serif;font-size:19.5px;font-weight:700;color:var(--navy);line-height:1.3;margin-bottom:16px;min-height:96px}
+.odp{display:flex;flex-direction:column;gap:10px}
+.odp button{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:13px;font-family:inherit;font-size:14px;text-align:left;cursor:pointer;transition:.2s;color:var(--ink)}
+.odp button:active{transform:scale(.98)}
+.odp button.ok{background:#EEF7F1;border-color:var(--ok);color:var(--ok);font-weight:700}
+.odp button.zle{background:#FBEEEE;border-color:var(--red);color:var(--red)}
+.fb{margin-top:14px;border-radius:12px;padding:13px;font-size:13px;line-height:1.5;display:none}
+.fb.show{display:block;animation:fadein .3s}
+.fb.good{background:#EEF7F1;border:1px solid #BFE0CC}
+.fb.bad{background:#FBEEEE;border:1px solid #E8C4C4}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+.next{margin-top:14px;width:100%;background:var(--gold);color:var(--navy);border:none;border-radius:10px;padding:13px;font-family:inherit;font-weight:800;font-size:14.5px;cursor:pointer;display:none}
+.next.show{display:block}
+.final{text-align:center;display:none;padding:8px 0}
+.final .medal{width:96px;height:96px;margin:0 auto 14px;border-radius:50%;border:3px solid var(--gold);display:flex;align-items:center;justify-content:center;font-size:40px;animation:pop .6s cubic-bezier(.2,1.5,.4,1)}
+.final h2{font-family:'IBM Plex Serif',serif;font-size:25px;color:var(--navy);margin-bottom:6px}
+.final p{font-size:14px;color:var(--mut);margin-bottom:16px}
+.final .cta{display:block;background:var(--navy);color:#fff;text-decoration:none;font-weight:800;font-size:14.5px;padding:14px;border-radius:12px;margin-bottom:10px}
+.final .cta.gold{background:var(--gold);color:var(--navy)}
+.again{background:none;border:none;color:var(--mut);font-size:12.5px;text-decoration:underline;cursor:pointer;font-family:inherit}
+.disc{font-size:10.5px;color:#9AA3B5;margin-top:16px;line-height:1.4}
+.pasek{height:6px;background:var(--line)}
+.pasek div{height:100%;width:0;background:var(--gold);transition:width .4s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* COSC-CANON-HEADER — ujednolicony pasek (wzór: index.html) */
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(100deg,#6d28d9 0%,#4636c9 55%,#3b2fbf 100%);position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(19,32,58,.25)}
+.flagbar{height:8px;background:linear-gradient(to bottom,#f5f5f5 50%,#d4213d 50%);border-bottom:1px solid rgba(22,36,76,.18);position:sticky;top:66px;z-index:49}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo .name{color:#fff;font-size:14px;line-height:1.3;font-weight:600;max-width:220px;font-family:'IBM Plex Serif',serif}
+.flag{flex-shrink:0;width:44px;height:29px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.4);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.flag-pl{flex-direction:column;width:34px;height:34px;border-radius:6px;margin-left:4px}
+.flag-pl .fw{flex:1;width:100%;background:#f5f5f5}
+.flag-pl .fr{flex:1;width:100%;background:#d4213d}
+.menu{display:flex;gap:24px;align-items:center}
+.menu a{color:#E9ECF3;text-decoration:none;font-size:14px;font-weight:500}
+.menu a:hover{color:#6d6ae0}
+.menu a.on{color:#6d6ae0}
+.lang{display:flex;gap:2px;border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:2px}
+.lang a{padding:4px 8px;font-size:11.5px;font-weight:700;border-radius:6px;text-decoration:none;color:#cfd6e4}
+.lang a.on{background:#4636c9;color:#16244c}
+.burger{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer}
+@media(max-width:900px){
+  header .nav{position:relative;justify-content:center}
+  header .logo{justify-content:center;text-align:center}
+  .lang{position:absolute;right:54px;top:50%;transform:translateY(-50%)}
+  .burger{display:block;position:absolute;right:14px;top:50%;transform:translateY(-50%)}
+  .menu{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;background:#2f2699;padding:6px 0;box-shadow:0 12px 24px rgba(0,0,0,.25);z-index:48}
+  .menu.open{display:flex}
+  .menu a{padding:13px 22px;width:100%;font-size:15px;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+
+</style>
+<style id="fix-mobilny-2026-07-25">
+/* Poprawka mobilna: flaga PL nie nachodzi na logo, tytul hero nie jest uciety */
+@media(max-width:900px){
+  header .nav{justify-content:flex-start;padding-right:104px;box-sizing:border-box}
+  header .logo{justify-content:flex-start;text-align:left}
+  header .logo .flag-pl{display:flex!important;width:34px;height:34px}
+  header .logo .name{max-width:none}
+  .hero h1{font-size:clamp(23px,6.4vw,44px);overflow-wrap:break-word}
+}
+</style>
+
+<meta content="article" property="og:type"/>
+
+<meta content="10 vrais pièges. 3 vies. Survivez dans la jungle officielle." property="og:description"/>
+<meta content="https://cosc.org.pl/fr/gra-czy-dasz-sie-oszukac-v2.html" property="og:url"/>
+<meta content="https://cosc.org.pl/og/gra-czy-dasz-sie-oszukac-v2.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://cosc.org.pl/og/gra-czy-dasz-sie-oszukac-v2.png" name="twitter:image"/>
+
+<link href="/cosc-shared.css?v=all-20261106-1" rel="stylesheet"/>
+<script defer="" src="/cosc-shared.js?v=all-20261106-1"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Saurez-vous repérer une arnaque ? 🕵️", "headline": "Saurez-vous repérer une arnaque ? 🕵️", "url": "https://cosc.org.pl/fr/gra-czy-dasz-sie-oszukac-v2.html", "inLanguage": "fr", "description": "10 vrais pièges. 3 vies. Survivez dans la jungle officielle."}</script><link href="https://cosc.org.pl/fr/gra-czy-dasz-sie-oszukac-v2.html" rel="canonical"/><link href="https://cosc.org.pl/gra-czy-dasz-sie-oszukac-v2.html" hreflang="pl" rel="alternate"/><link href="https://cosc.org.pl/en/gra-czy-dasz-sie-oszukac-v2.html" hreflang="en" rel="alternate"/><link href="https://cosc.org.pl/es/gra-czy-dasz-sie-oszukac-v2.html" hreflang="es" rel="alternate"/><link href="https://cosc.org.pl/uk/gra-czy-dasz-sie-oszukac-v2.html" hreflang="uk" rel="alternate"/><link href="https://cosc.org.pl/ru/gra-czy-dasz-sie-oszukac-v2.html" hreflang="ru" rel="alternate"/><link href="https://cosc.org.pl/fr/gra-czy-dasz-sie-oszukac-v2.html" hreflang="fr" rel="alternate"/><link href="https://cosc.org.pl/gra-czy-dasz-sie-oszukac-v2.html" hreflang="x-default" rel="alternate"/><link href="/dzialy.css" rel="stylesheet"/><meta property="og:title" content="Saurez-vous repérer une arnaque ? 🕵️"/><meta name="twitter:title" content="Saurez-vous repérer une arnaque ? 🕵️"/></head>
+<body class="cosc-unified cosc-game">
+<header id="site-header"></header><nav class="section-return"><a href="/fr/quizy.html">← Quiz</a></nav>
+<div aria-hidden="true" class="flagbar"></div>
+<div class="game">
+<div class="top">
+<h1>Saurez-vous repérer une arnaque ? 🕵️</h1>
+<p>10 vrais pièges. 3 vies. Survivez dans la jungle officielle.</p>
+<div class="zycie" id="zycie"><span>❤️</span><span>❤️</span><span>❤️</span></div>
+</div>
+<div class="pasek"><div id="pas"></div></div>
+<div class="stamps" id="stamps"></div>
+<div class="body">
+<div id="quiz">
+<div class="scen" id="scen"></div>
+<div class="pyt" id="pyt"></div>
+<div class="odp" id="odp"></div>
+<div class="fb" id="fb"></div>
+<button class="next" id="next">Situation suivante →</button>
+</div>
+<div class="final" id="final">
+<div class="medal" id="medal">🏆</div>
+<h2 id="f-tit"></h2>
+<p id="f-txt"></p>
+<a class="cta gold" href="https://wa.me/48539999549">Renseignez-vous sur votre situation sur WhatsApp - gratuitement</a>
+<a class="cta" href="/fr/uslugi.html">Voyez comment nous aidons vraiment</a>
+<button class="again" onclick="location.reload()">Rejouer</button>
+</div>
+<p class="disc">Le quiz est destiné à des fins éducatives et de divertissement et ne constitue pas un conseil juridique. Les situations décrites nécessitent une évaluation juridique individuelle - la situation juridique en juillet 2026 nécessite une vérification. Centre de services des Affaires étrangères.</p>
+</div>
+</div>
+<script>
+const Q=[
+ {s:"Piège 1 · \"Avocat Internet\"",p:"Vous trouvez un \"avocat pour les affaires polonaises\". Il ne parle pas polonais, mais prétend connaître le droit polonais. Il promet une application et une \"accélération au bureau\". Je veux un prépaiement. Que fais-tu?",
+  o:["Je paie - il parle ma langue, il me comprend","ARRÊTEZ. Je vérifie qui il est avant de payer quoi que ce soit","Je paie la moitié et le reste par carte"],ok:1,
+  g:"Bravo ! Un avocat qui traite des affaires en Pologne doit connaître le polonais : il écrit des lettres et lit des dossiers dans cette langue. Vous ne pouvez pas acheter « accélérer au bureau ». Le choix le plus sûr : un avocat polonais avec un cabinet d'avocats en Pologne - vous pouvez le vérifier dans les registres, il a une adresse, une responsabilité professionnelle et il ne quittera pas soudainement le pays en laissant votre dossier derrière vous.",
+  b:"Vous venez de perdre de l'argent. Après le paiement anticipé, « l'avocat » cesse de répondre au téléphone - et quitte souvent simplement le pays. Une personne qui ne parle pas polonais et qui n’a pas de bureau en Pologne n’écrira pas une seule lettre au bureau à votre place. Choisissez un avocat polonais qui figure dans les registres et à une adresse permanente."},
+ {s:"Piège 2 · Ancien employeur",p:"Dans votre candidature, vous avez indiqué l'adresse d'une entreprise dans laquelle vous ne travaillez plus. Le bureau y envoie une convocation. L'ancien employeur n'en parle à personne. A quoi es-tu confronté ?",
+  o:["Rien, le bureau me trouvera tout seul","Un appel manqué peut mettre fin au dossier et même conduire à une décision vous obligeant à revenir","Le bureau vous appellera si quelque chose d'important se produit"],ok:1,
+  g:"Exactement. La correspondance envoyée à l'adresse indiquée est généralement considérée comme livrée. Convocation manquée = vices de forme = affaire perdue. TOUJOURS mettre à jour votre adresse et vos coordonnées auprès du bureau.",
+  b:"Malheureusement, le bureau considère comme livrée une lettre envoyée à l'adresse indiquée, même si vous ne l'avez jamais vue. C’est ainsi que les gens perdent leur dossier et leur séjour légal. Mettez à jour votre adresse immédiatement après tout changement !"},
+ {s:"Piège 3 \"Je vais te donner un coup de pouce\"",p:"L'intermédiaire murmure : « J'ai un ami au bureau, pour 2 000 PLN, votre dossier sera placé en tête de la file d'attente. Que fais-tu?",
+  o:["Je paie - tout le monde le fait","Je refuse. Il s'agit d'un crime proposé qui pourrait détruire MON cas.","Je négocie jusqu'à 1 000 PLN"],ok:1,
+  g:"Oui ! C'est une proposition de corruption – un crime qui VOUS implique également. Même une tentative peut entraîner un refus, une inscription au registre et une interdiction d'entrée. Par « accélération » légale, on entend uniquement : un dossier complet, sans aucun défaut et un rappel conforme à la procédure.",
+  b:"Terrible. Vous venez de participer à un acte de corruption, un délit qui peut mettre un terme à votre affaire, entraîner une inscription au registre et une interdiction d'entrée. Et « l’ami du bureau » le plus souvent… n’existe pas."},
+ {s:"Piège 4 · Contrat fictif",p:"Vous n'avez pas de travail et vous en avez besoin pour votre carte. Quelqu'un propose : \"Vous pouvez acheter un contrat de travail - uniquement sur papier, 3 000 PLN.\" Que fais-tu?",
+  o:["Je l'achète - le papier c'est du papier","Je refuse. Les documents fictifs sont un crime et une cause perdue","J'achète, mais je négocie un prix inférieur"],ok:1,
+  g:"Bravo ! Utiliser des documents fictifs est un délit. Des offices vérifient les employeurs (ZUS, inspections). Détection = refus, éventuelle interdiction d'entrée et procédure pénale. Mieux vaut un vrai travail à un tarif inférieur qu'un faux travail.",
+  b:"Catastrophe. Les bureaux contrôlent les employeurs du ZUS et effectuent des inspections. Contrat fictif = refus, risque d'interdiction d'entrée et de poursuite pénale. 3 000 PLN ont été consacrés à votre propre problème."},
+ {s:"Passeport Piège 5 en \"dépôt\"",p:"Le \"help office\" dit : laissez-nous votre passeport pendant que votre dossier est en cours, ce sera plus rapide. Que fais-tu?",
+  o:["Je vais en rester là - les professionnels savent mieux","Jamais. Tout ce dont j'ai besoin, ce sont des scans : le passeport reste avec moi","je le laisse dès réception"],ok:1,
+  g:"Oui! Le passeport est VOTRE document. Les scans suffisent pour s'appliquer au MOS. Retenir le passeport de quelqu'un d'autre est un outil de pression et de dépendance - cela peut constituer un élément d'un crime.",
+  b:"Dangereux! Sans passeport, vous êtes à la merci du « bureau ». Il s'agit d'une méthode classique de dépendance des clients. Les scans suffisent pour le cas - vous ne montrez l'original au bureau que lorsque vous êtes appelé."},
+ {s:"Piège 6 · Application papier",p:"Nous sommes en juillet 2026. Un ami conseille : \"Imprimez la demande de carte et envoyez-la par mail, je l'ai fait en 2024 et ça a fonctionné.\" Que fais-tu?",
+  o:["J'écoute mon ami - il a réussi","Je soumets en ligne via le système MOS - à partir du 27 avril 2026, uniquement de cette façon","J'apporte l'imprimé au bureau en personne"],ok:1,
+  g:"Exactement ! À partir du 27 avril 2026, les demandes de résidence sont soumises UNIQUEMENT par voie électronique via MOS. Une demande papier ne sera pas prise en compte - et vous risquez de perdre votre date limite et votre séjour légal. Les conseils des collègues peuvent être obsolètes.",
+  b:"Le piège des conseils dépassés ! A partir du 27 avril 2026, les candidatures papier ne sont plus prises en compte. Vous perdrez votre rendez-vous - et avec lui votre séjour légal. Les lois changent ; votre ami n'est pas responsable de votre cas."},
+ {s:"Piège 7 · Avocat de l'employeur",p:"Employeur : « Notre avocat gère votre dossier, vous n'avez besoin de rien savoir. » Vous perdez votre emploi pendant l'affaire. Quel avocat va vous aider maintenant ?",
+  o:["Le même - il connaît mon cas","Personne - L'avocat de l'entreprise travaillait pour l'entreprise. J'ai besoin du mien","Le bureau m'aidera automatiquement"],ok:1,
+  g:"C'est vrai. L'avocat d'un employeur représente l'employeur : une fois que vous n'êtes plus un employé, vous n'êtes plus son entreprise. Le meilleur avocat est un avocat INDÉPENDANT de votre employeur, qui travaille uniquement pour vous. Ayez le vôtre et sachez TOUJOURS ce qui se passe dans votre cas.",
+  b:"Une leçon douloureuse : l'avocat de l'entreprise a disparu avec son travail. Personne ne vous a informé des appels. Votre carte, votre dossier - votre avocat. N'abandonnez jamais le contrôle de votre propre destin."},
+ {s:"Piège 8 · Jours sans visa",p:"Vous venez du Brésil, en Pologne sans visa. Combien de temps peut-on séjourner légalement dans l’espace Schengen ?",
+  o:["90 jours sur toute période de 180 jours","180 jours dans une année civile","Combien est-ce que je veux si j'ai un billet aller-retour"],ok:0,
+  g:"Oui – 90 jours sur toute période de 180 jours, comptés à rebours. Voulez-vous rester plus longtemps ? Faites une demande de séjour AVANT la fin de la limite - pendant votre séjour légal.",
+  b:"NON! La limite est de 90/180. Chaque jour au-delà de la limite = séjour illégal, risque d'interdiction d'entrée dans tout l'espace Schengen. Comptez vos journées et agissez avant qu'elles ne soient terminées."},
+ {s:"Piège 9 · Lettre ignorée",p:"Vous recevez une lettre du bureau en polonais. Vous ne comprenez rien, alors vous remettez cela « à plus tard ». Un mois passe. Qu'est-ce qui aurait pu se passer ?",
+  o:["Rien - le bureau vous le rappellera","Le délai de convocation est dépassé. L'affaire aurait pu être close","Le bureau enverra la version anglaise"],ok:1,
+  g:"Exactement. Les lettres officielles ont des DÉLAIS – souvent 7 ou 14 jours. Dépasser ces limites peut signifier laisser le dossier sans considération. Vous ne comprenez pas l'écriture ? Prenez une photo et envoyez-la à quelqu'un qui comprend - LE MÊME JOUR.",
+  b:"Malheureusement, cette lettre prévoyait un délai de 7 jours pour corriger les lacunes. Passé. Les bureaux n'envoient pas de rappels ni de traductions. Chaque lettre du bureau = urgente, même si vous ne la comprenez pas."},
+ {s:"Piège 10 · \"Visa de l'agent\" avant l'arrivée",p:"Vous êtes toujours dans votre pays. Un agent de Facebook propose un « visa de travail polonais garanti » pour 2 000 dollars, payable à l'avance par virement bancaire. Que fais-tu?",
+  o:["Je paie - je veux partir rapidement","Je vérifie : seul le consulat polonais délivre un visa, et je vérifie les offres d'emploi à la source","Je paie la moitié maintenant et la moitié à l'aéroport"],ok:1,
+  g:"Bravo ! Le visa est délivré uniquement par le consul polonais – aucun agent ne peut le « garantir ». Vérifiez auprès de l'employeur (KRS/CEIDG), exigez des documents, ne payez pas les étrangers à l'avance. Des milliers de personnes perdent toutes leurs économies avant même de partir.",
+  b:"Vous venez d'approvisionner le compte d'un fraudeur. Le visa est délivré UNIQUEMENT par le consulat polonais. Le « visa garanti par un agent Facebook » est l’un des stratagèmes les plus courants pour voler les personnes qui rêvent de travailler en Europe."}
+];
+let i=0,score=0,lives=3;
+const stamps=document.getElementById('stamps');
+Q.forEach(()=>{const d=document.createElement('div');d.className='stampslot';d.textContent='✦';stamps.appendChild(d)});
+function show(){
+ const q=Q[i];
+ document.getElementById('scen').textContent=q.s;
+ document.getElementById('pyt').textContent=q.p;
+ document.getElementById('pas').style.width=(i/Q.length*100)+'%';
+ const box=document.getElementById('odp');box.innerHTML='';
+ q.o.forEach((t,k)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>pick(k,b);box.appendChild(b)});
+ const fb=document.getElementById('fb');fb.className='fb';fb.textContent='';
+ document.getElementById('next').classList.remove('show');
+}
+function pick(k,btn){
+ const q=Q[i],fb=document.getElementById('fb'),good=k===q.ok;
+ document.querySelectorAll('#odp button').forEach((b,j)=>{b.disabled=true;if(j===q.ok)b.classList.add('ok')});
+ if(!good){btn.classList.add('zle');lives--;
+  const hearts=document.querySelectorAll('#zycie span');
+  if(hearts[lives])hearts[lives].classList.add('dead');
+  if(navigator.vibrate)navigator.vibrate([30,40,30]);
+ }else{score++;if(navigator.vibrate)navigator.vibrate(15)}
+ fb.textContent=good?q.g:q.b;fb.classList.add('show',good?'good':'bad');
+ const slot=stamps.children[i];slot.classList.add(good?'won':'lost');slot.textContent=good?'✓':'✕';
+ document.getElementById('next').textContent=(lives===0||i===Q.length-1)?'Voir le résultat →':'Situation suivante →';
+ document.getElementById('next').classList.add('show');
+}
+document.getElementById('next').onclick=()=>{
+ i++;
+ if(i<Q.length&&lives>0){show()}else{
+  document.getElementById('quiz').style.display='none';
+  document.getElementById('pas').style.width='100%';
+  const f=document.getElementById('final');f.style.display='block';
+  const t=document.getElementById('f-tit'),x=document.getElementById('f-txt'),m=document.getElementById('medal');
+  if(lives===0){m.textContent='💸';t.textContent='Les escrocs vous ont ruiné !';x.textContent=`Vous avez perdu 3 vies après ${i} pièges. There are no second chances in real life. Rappelez-vous une chose : le meilleur avocat est un avocat polonais indépendant – il ne disparaîtra pas, il ne partira pas et il ne travaille que pour vous.`}
+  else if(score===10){m.textContent='🏆';t.textContent='Maître de survie ! 10/10';x.textContent='Personne ne vous trompera. Mais même un champion n\'est pas obligé de se battre seul : nous nous occupons des délais, des lettres et des bureaux, vous vivez votre vie.'}
+  else if(score>=8){m.textContent='🥈';t.textContent=`Très bien! ${score}/10`;x.textContent='Vous avez une grande intuition, mais remarquez : les pièges dans lesquels vous tombez sont les plus coûteux. L’un d’eux coûte en réalité une caisse ou des milliers de zlotys.'}
+  else if(score>=5){m.textContent='😬';t.textContent=`Soigneusement! ${score}/10`;x.textContent='Half the traps caught you. Scammers make their living from this half. Avant de payer quelqu\'un ou de signer quoi que ce soit, demandez à quelqu\'un qui travaille pour vous.'}
+  else{m.textContent='🆘';t.textContent=`Alarme! ${score}/10`;x.textContent='Vous ne pouvez pas survivre seul dans la jungle officielle – et vous n’y êtes pas obligé. Écrivez-nous avant que quelqu\'un ne profite de votre ignorance. The first conversation costs nothing.'}
+ }
+};
+show();
+</script>
+<!-- Znak marki COSC -->
+<div id="cosc-brand" style="position:fixed;left:14px;bottom:14px;z-index:99999;display:flex;align-items:center;gap:9px;background:rgba(19,32,58,.85);border:1px solid rgba(201,169,97,.6);border-radius:999px;padding:7px 16px 7px 8px;pointer-events:none;font-family:'Inter',Arial,sans-serif;backdrop-filter:blur(2px)">
+<span style="width:26px;height:26px;border:1.5px solid #4636c9;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#4636c9;font-size:11px;font-weight:700;font-family:'IBM Plex Serif',Georgia,serif">CO</span>
+<span style="color:#f4f6fb;font-size:12.5px;font-weight:600;letter-spacing:.02em">Centre de services des Affaires étrangères</span>
+</div>
+<script>
+(function(){var b=document.querySelector('.burger'),m=document.querySelector('.menu');if(b&&m){b.addEventListener('click',function(){m.classList.toggle('open')});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open')})});}})();
+</script>
+<script src="/site-header.js?v=all-20261106-1"></script>
+
+</body>
+</html>

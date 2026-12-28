@@ -1,0 +1,2979 @@
+{
+ "labels": {
+  "pl": [
+   "Poradniki",
+   "Artykuły i analizy",
+   "Gry",
+   "Quizy",
+   "Pobyt",
+   "Praca",
+   "Rodzina i świadczenia",
+   "Finanse",
+   "Życie w Polsce",
+   "Szukaj tematu",
+   "Wszystkie",
+   "Brak wyników",
+   "Zagraj",
+   "Rozwiąż quiz"
+  ],
+  "en": [
+   "Guides",
+   "Articles and analysis",
+   "Games",
+   "Quizzes",
+   "Residence",
+   "Work",
+   "Family and benefits",
+   "Finances",
+   "Life in Poland",
+   "Search by topic",
+   "All",
+   "No results",
+   "Play",
+   "Take the quiz"
+  ],
+  "es": [
+   "Guías",
+   "Artículos y análisis",
+   "Juegos",
+   "Cuestionarios",
+   "Residencia",
+   "Trabajo",
+   "Familia y prestaciones",
+   "Finanzas",
+   "Vivir en Polonia",
+   "Buscar un tema",
+   "Todo",
+   "Sin resultados",
+   "Jugar",
+   "Hacer el test"
+  ],
+  "uk": [
+   "Порадники",
+   "Статті та аналіз",
+   "Ігри",
+   "Тести",
+   "Перебування",
+   "Робота",
+   "Сім’я та виплати",
+   "Фінанси",
+   "Життя в Польщі",
+   "Пошук за темою",
+   "Усі",
+   "Нічого не знайдено",
+   "Грати",
+   "Пройти тест"
+  ],
+  "ru": [
+   "Руководства",
+   "Статьи и анализ",
+   "Игры",
+   "Тесты",
+   "Пребывание",
+   "Работа",
+   "Семья и пособия",
+   "Финансы",
+   "Жизнь в Польше",
+   "Поиск по теме",
+   "Все",
+   "Ничего не найдено",
+   "Играть",
+   "Пройти тест"
+  ],
+  "fr": [
+   "Guides",
+   "Articles et analyses",
+   "Jeux",
+   "Quiz",
+   "Séjour",
+   "Emploi",
+   "Famille et aides",
+   "Finances",
+   "Vivre en Pologne",
+   "Rechercher un sujet",
+   "Tout",
+   "Aucun résultat",
+   "Jouer",
+   "Faire le quiz"
+  ]
+ },
+ "items": [
+  {
+   "section": 0,
+   "category": 8,
+   "photo": 0,
+   "urls": {
+    "pl": "pierwsze-kroki-po-przyjezdzie.html",
+    "en": "en/pierwsze-kroki-po-przyjezdzie.html",
+    "es": "es/primeros-pasos-en-polonia.html",
+    "uk": "uk/pierwsze-kroki-po-przyjezdzie.html",
+    "ru": "ru/pierwsze-kroki-po-przyjezdzie.html",
+    "fr": "fr/pierwsze-kroki-po-przyjezdzie.html"
+   },
+   "titles": {
+    "pl": "Pierwsze kroki po przyjeździe — PESEL, meldunek, konto",
+    "en": "First steps after arrival — PESEL, address registration, bank account",
+    "es": "Primeros pasos al llegar a Polonia: PESEL, banco, SIM y salud",
+    "uk": "Перші кроки після приїзду — PESEL, прописка, рахунок",
+    "ru": "Первые шаги после приезда — PESEL, прописка, счёт",
+    "fr": "Premiers pas après l'arrivée — PESEL, enregistrement d'adresse, compte"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 1,
+   "urls": {
+    "pl": "jaki-wniosek-o-pobyt-zlozyc.html",
+    "en": "en/jaki-wniosek-o-pobyt-zlozyc.html",
+    "es": "es/jaki-wniosek-o-pobyt-zlozyc.html",
+    "uk": "uk/jaki-wniosek-o-pobyt-zlozyc.html",
+    "ru": "ru/jaki-wniosek-o-pobyt-zlozyc.html",
+    "fr": "fr/jaki-wniosek-o-pobyt-zlozyc.html"
+   },
+   "titles": {
+    "pl": "Jaki wniosek o pobyt masz złożyć? Wybierz swoją sytuację.",
+    "en": "Which residence application do you have to file? Choose your situation.",
+    "es": "¿Qué solicitud de residencia debes presentar? Elige tu situación.",
+    "uk": "Яку заяву на проживання ви маєте подати? Оберіть свою ситуацію.",
+    "ru": "Какое заявление на пребывание вам нужно подать? Выберите свою ситуацию.",
+    "fr": "Quelle demande de séjour devez-vous déposer ? Choisissez votre situation."
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 6,
+   "urls": {
+    "pl": "pobyt-czasowy-i-praca-wniosek-mos.html",
+    "en": "en/pobyt-czasowy-i-praca-wniosek-mos.html",
+    "es": "es/pobyt-czasowy-i-praca-wniosek-mos.html",
+    "uk": "uk/pobyt-czasowy-i-praca-wniosek-mos.html",
+    "ru": "ru/pobyt-czasowy-i-praca-wniosek-mos.html",
+    "fr": "fr/pobyt-czasowy-i-praca-wniosek-mos.html"
+   },
+   "titles": {
+    "pl": "Pobyt czasowy i praca — jak złożyć wniosek w MOS krok po kroku",
+    "en": "Temporary residence and work — how to file the application in MOS step by step",
+    "es": "Residencia temporal y trabajo: cómo presentar la solicitud en MOS paso a paso",
+    "uk": "Тимчасове проживання і робота — як подати заяву в MOS крок за кроком",
+    "ru": "Временное пребывание и работа — как подать заявление в MOS шаг за шагом",
+    "fr": "Séjour temporaire et travail — comment déposer la demande dans MOS étape par étape"
+   }
+  },
+  {
+   "section": 0,
+   "category": 6,
+   "photo": 3,
+   "urls": {
+    "pl": "swiadczenia-rodzinne-800-plus-cudzoziemcy.html",
+    "en": "en/swiadczenia-rodzinne-800-plus-cudzoziemcy.html",
+    "es": "es/swiadczenia-rodzinne-800-plus-cudzoziemcy.html",
+    "uk": "uk/swiadczenia-rodzinne-800-plus-cudzoziemcy.html",
+    "ru": "ru/swiadczenia-rodzinne-800-plus-cudzoziemcy.html",
+    "fr": "fr/swiadczenia-rodzinne-800-plus-cudzoziemcy.html"
+   },
+   "titles": {
+    "pl": "800+ i świadczenia rodzinne dla cudzoziemca",
+    "en": "800+ and family benefits for a foreigner",
+    "es": "800+ y prestaciones familiares para un extranjero",
+    "uk": "800+ та сімейні виплати для іноземця",
+    "ru": "800+ и семейные выплаты для иностранца",
+    "fr": "800+ et prestations familiales pour un étranger"
+   }
+  },
+  {
+   "section": 0,
+   "category": 8,
+   "photo": 5,
+   "urls": {
+    "pl": "komunikacja-miejska-bilety-aplikacje.html",
+    "en": "en/komunikacja-miejska-bilety-aplikacje.html",
+    "es": "es/komunikacja-miejska-bilety-aplikacje.html",
+    "uk": "uk/komunikacja-miejska-bilety-aplikacje.html",
+    "ru": "ru/komunikacja-miejska-bilety-aplikacje.html",
+    "fr": "fr/komunikacja-miejska-bilety-aplikacje.html"
+   },
+   "titles": {
+    "pl": "Komunikacja miejska — bilety i aplikacje",
+    "en": "Public transport — tickets and apps",
+    "es": "Transporte urbano — billetes y aplicaciones",
+    "uk": "Міський транспорт — квитки і застосунки",
+    "ru": "Городской транспорт — билеты и приложения",
+    "fr": "Transports urbains — billets et applis"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 7,
+   "urls": {
+    "pl": "profil-zaufany-pomoc.html",
+    "en": "en/profil-zaufany-pomoc.html",
+    "es": "es/profil-zaufany-pomoc.html",
+    "uk": "uk/profil-zaufany-pomoc.html",
+    "ru": "ru/profil-zaufany-pomoc.html",
+    "fr": "fr/profil-zaufany-pomoc.html"
+   },
+   "titles": {
+    "pl": "Profil Zaufany — pomoc, jak założyć",
+    "en": "Trusted Profile - help on how to set up one",
+    "es": "Perfil de confianza: ayuda sobre cómo configurar uno",
+    "uk": "Довірений профіль – допомога щодо його налаштування",
+    "ru": "Доверенный профиль: помощь в его настройке",
+    "fr": "Profil de confiance – aide pour en créer un"
+   }
+  },
+  {
+   "section": 0,
+   "category": 8,
+   "photo": 8,
+   "urls": {
+    "pl": "baza-noclegowa.html",
+    "en": "en/baza-noclegowa.html",
+    "es": "es/baza-noclegowa.html",
+    "uk": "uk/baza-noclegowa.html",
+    "ru": "ru/baza-noclegowa.html",
+    "fr": "fr/baza-noclegowa.html"
+   },
+   "titles": {
+    "pl": "Kwatery i hostele pracownicze w Polsce",
+    "en": "Workers' lodgings and hostels in Poland",
+    "es": "Alojamientos y hostales para trabajadores en Polonia",
+    "uk": "Житло та робітничі хостели в Польщі",
+    "ru": "Жильё и рабочие хостелы в Польше",
+    "fr": "Logements et foyers de travailleurs en Pologne"
+   }
+  },
+  {
+   "section": 3,
+   "category": 4,
+   "photo": 7,
+   "urls": {
+    "pl": "gra-czy-dasz-sie-oszukac-v2.html",
+    "en": "en/gra-czy-dasz-sie-oszukac-v2.html",
+    "es": "es/gra-czy-dasz-sie-oszukac-v2.html",
+    "uk": "uk/gra-czy-dasz-sie-oszukac-v2.html",
+    "ru": "ru/gra-czy-dasz-sie-oszukac-v2.html",
+    "fr": "fr/gra-czy-dasz-sie-oszukac-v2.html"
+   },
+   "titles": {
+    "pl": "Czy dasz się oszukać? 🕵️",
+    "en": "Can you spot a scam? 🕵️",
+    "es": "¿Sabrías detectar una estafa? 🕵️",
+    "uk": "Чи розпізнаєте ви шахрайство? 🕵️",
+    "ru": "Распознаете ли вы обман? 🕵️",
+    "fr": "Saurez-vous repérer une arnaque ? 🕵️"
+   }
+  },
+  {
+   "section": 2,
+   "category": 4,
+   "photo": 5,
+   "urls": {
+    "pl": "gra-droga-do-karty-pobytu.html",
+    "en": "en/gra-droga-do-karty-pobytu.html",
+    "es": "es/gra-droga-do-karty-pobytu.html",
+    "uk": "uk/gra-droga-do-karty-pobytu.html",
+    "ru": "ru/gra-droga-do-karty-pobytu.html",
+    "fr": "fr/gra-droga-do-karty-pobytu.html"
+   },
+   "titles": {
+    "pl": "Droga do karty pobytu 🎲",
+    "en": "The way to the residence card 🎲",
+    "es": "El camino hacia la tarjeta de residencia 🎲",
+    "uk": "Шлях до карти побуту 🎲",
+    "ru": "Путь к ВНЖ 🎲",
+    "fr": "Le chemin vers la carte de séjour 🎲"
+   }
+  },
+  {
+   "section": 2,
+   "category": 4,
+   "photo": 2,
+   "urls": {
+    "pl": "gra-misja-karta-pobytu.html",
+    "en": "en/gra-misja-karta-pobytu.html",
+    "es": "es/gra-misja-karta-pobytu.html",
+    "uk": "uk/gra-misja-karta-pobytu.html",
+    "ru": "ru/gra-misja-karta-pobytu.html",
+    "fr": "fr/gra-misja-karta-pobytu.html"
+   },
+   "titles": {
+    "pl": "Misja: Karta Pobytu",
+    "en": "Mission: Residence Card",
+    "es": "Misión: Tarjeta de Residencia",
+    "uk": "Місія: Карта проживання",
+    "ru": "Миссия: Карта проживания",
+    "fr": "Mission : Carte de Séjour"
+   }
+  },
+  {
+   "section": 2,
+   "category": 4,
+   "photo": 0,
+   "urls": {
+    "pl": "gra-runner-bieg-po-karte.html",
+    "en": "en/gra-runner-bieg-po-karte.html",
+    "es": "es/gra-runner-bieg-po-karte.html",
+    "uk": "uk/gra-runner-bieg-po-karte.html",
+    "ru": "ru/gra-runner-bieg-po-karte.html",
+    "fr": "fr/gra-runner-bieg-po-karte.html"
+   },
+   "titles": {
+    "pl": "Bieg po Kartę Pobytu",
+    "en": "Run for the Residence Card",
+    "es": "Corre por la Tarjeta de Residencia",
+    "uk": "Побігти за Картою проживання",
+    "ru": "Бегите за картой проживания",
+    "fr": "Courez pour la Carte de Séjour"
+   }
+  },
+  {
+   "section": 0,
+   "category": 8,
+   "photo": 19,
+   "urls": {
+    "pl": "autobusy-dalekobiezne-dla-cudzoziemcow.html",
+    "en": "en/autobusy-dalekobiezne-dla-cudzoziemcow.html",
+    "es": "es/autobusy-dalekobiezne-dla-cudzoziemcow.html",
+    "uk": "uk/autobusy-dalekobiezne-dla-cudzoziemcow.html",
+    "ru": "ru/autobusy-dalekobiezne-dla-cudzoziemcow.html",
+    "fr": "fr/autobusy-dalekobiezne-dla-cudzoziemcow.html"
+   },
+   "titles": {
+    "pl": "Autobusy dalekobieżne — tanio i bez przesiadek",
+    "en": "Long-distance buses — cheap and with no transfers",
+    "es": "Autobuses de larga distancia — baratos y sin transbordos",
+    "uk": "Міжміські автобуси — дешево і без пересадок",
+    "ru": "Междугородние автобусы — дёшево и без пересадок",
+    "fr": "Bus longue distance — pas cher et sans correspondance"
+   }
+  },
+  {
+   "section": 0,
+   "category": 8,
+   "photo": 5,
+   "urls": {
+    "pl": "przewodnik-po-polsce.html",
+    "en": "en/przewodnik-po-polsce.html",
+    "es": "es/przewodnik-po-polsce.html",
+    "uk": "uk/przewodnik-po-polsce.html",
+    "ru": "ru/przewodnik-po-polsce.html",
+    "fr": "fr/przewodnik-po-polsce.html"
+   },
+   "titles": {
+    "pl": "Jak poruszać się po Polsce — przewodnik dla cudzoziemca",
+    "en": "How to get around Poland — a guide for foreigners",
+    "es": "Cómo moverse por Polonia — guía para extranjeros",
+    "uk": "Як пересуватися Польщею — путівник для іноземця",
+    "ru": "Как передвигаться по Польше — путеводитель для иностранца",
+    "fr": "Comment se déplacer en Pologne — guide pour l'étranger"
+   }
+  },
+  {
+   "section": 0,
+   "category": 8,
+   "photo": 8,
+   "urls": {
+    "pl": "faq.html",
+    "en": "en/faq.html",
+    "es": "es/preguntas-frecuentes.html",
+    "uk": "uk/faq.html",
+    "ru": "ru/faq.html",
+    "fr": "fr/faq.html"
+   },
+   "titles": {
+    "pl": "Karta pobytu i legalizacja pobytu w Polsce — FAQ",
+    "en": "Residence card and legalisation of stay in Poland — FAQ",
+    "es": "Preguntas frecuentes sobre residencia y trabajo en Polonia",
+    "uk": "Карта побиту та легалізація перебування в Польщі — FAQ",
+    "ru": "Карта побыта и легализация пребывания в Польше — FAQ",
+    "fr": "Carte de séjour et légalisation du séjour en Pologne — FAQ"
+   }
+  },
+  {
+   "section": 0,
+   "category": 8,
+   "photo": 19,
+   "urls": {
+    "pl": "dworce-kolejowe-pkp-dla-cudzoziemcow.html",
+    "en": "en/dworce-kolejowe-pkp-dla-cudzoziemcow.html",
+    "es": "es/dworce-kolejowe-pkp-dla-cudzoziemcow.html",
+    "uk": "uk/dworce-kolejowe-pkp-dla-cudzoziemcow.html",
+    "ru": "ru/dworce-kolejowe-pkp-dla-cudzoziemcow.html",
+    "fr": "fr/dworce-kolejowe-pkp-dla-cudzoziemcow.html"
+   },
+   "titles": {
+    "pl": "Kolej i dworce PKP — adresy i bilety",
+    "en": "Railways and PKP stations — addresses and tickets",
+    "es": "Ferrocarril y estaciones PKP — direcciones y billetes",
+    "uk": "Залізниця і вокзали PKP — адреси і квитки",
+    "ru": "Железная дорога и вокзалы PKP — адреса и билеты",
+    "fr": "Trains et gares PKP — adresses et billets"
+   }
+  },
+  {
+   "section": 0,
+   "category": 5,
+   "photo": 14,
+   "urls": {
+    "pl": "karta-pobytu-prawnik-czy-pracodawca.html",
+    "en": "en/karta-pobytu-prawnik-czy-pracodawca.html",
+    "es": "es/karta-pobytu-prawnik-czy-pracodawca.html",
+    "uk": "uk/karta-pobytu-prawnik-czy-pracodawca.html",
+    "ru": "ru/karta-pobytu-prawnik-czy-pracodawca.html",
+    "fr": "fr/karta-pobytu-prawnik-czy-pracodawca.html"
+   },
+   "titles": {
+    "pl": "Kto lepiej zrobi Twoją kartę pobytu — niezależny prawnik czy pracodawca?",
+    "en": "Who will handle your residence card better — an independent lawyer or your employer?",
+    "es": "¿Quién tramitará mejor su tarjeta de residencia — un abogado independiente o el empleador?",
+    "uk": "Хто краще зробить твою карту побиту — незалежний юрист чи роботодавець?",
+    "ru": "Кто лучше сделает вашу карту побыта — независимый юрист или работодатель?",
+    "fr": "Qui gérera mieux votre carte de séjour — un avocat indépendant ou l'employeur ?"
+   }
+  },
+  {
+   "section": 0,
+   "category": 8,
+   "photo": 20,
+   "urls": {
+    "pl": "lotniska-w-polsce-dla-cudzoziemcow.html",
+    "en": "en/lotniska-w-polsce-dla-cudzoziemcow.html",
+    "es": "es/lotniska-w-polsce-dla-cudzoziemcow.html",
+    "uk": "uk/lotniska-w-polsce-dla-cudzoziemcow.html",
+    "ru": "ru/lotniska-w-polsce-dla-cudzoziemcow.html",
+    "fr": "fr/lotniska-w-polsce-dla-cudzoziemcow.html"
+   },
+   "titles": {
+    "pl": "Lotniska w Polsce — dojazd do centrum",
+    "en": "Airports in Poland — getting to the city centre",
+    "es": "Aeropuertos en Polonia — cómo llegar al centro",
+    "uk": "Аеропорти в Польщі — як дістатися до центру",
+    "ru": "Аэропорты в Польше — как добраться до центра",
+    "fr": "Aéroports en Pologne — rejoindre le centre-ville"
+   }
+  },
+  {
+   "section": 0,
+   "category": 6,
+   "photo": 17,
+   "urls": {
+    "pl": "pomoc-spoleczna-cudzoziemcy.html",
+    "en": "en/pomoc-spoleczna-cudzoziemcy.html",
+    "es": "es/pomoc-spoleczna-cudzoziemcy.html",
+    "uk": "uk/pomoc-spoleczna-cudzoziemcy.html",
+    "ru": "ru/pomoc-spoleczna-cudzoziemcy.html",
+    "fr": "fr/pomoc-spoleczna-cudzoziemcy.html"
+   },
+   "titles": {
+    "pl": "Pomoc społeczna dla cudzoziemca",
+    "en": "Social assistance for a foreigner",
+    "es": "Asistencia social para un extranjero",
+    "uk": "Соціальна допомога для іноземця",
+    "ru": "Социальная помощь для иностранца",
+    "fr": "Aide sociale pour un étranger"
+   }
+  },
+  {
+   "section": 0,
+   "category": 6,
+   "photo": 18,
+   "urls": {
+    "pl": "swiadczenia-cudzoziemcy.html",
+    "en": "en/swiadczenia-cudzoziemcy.html",
+    "es": "es/swiadczenia-cudzoziemcy.html",
+    "uk": "uk/swiadczenia-cudzoziemcy.html",
+    "ru": "ru/swiadczenia-cudzoziemcy.html",
+    "fr": "fr/swiadczenia-cudzoziemcy.html"
+   },
+   "titles": {
+    "pl": "Zasiłek dla cudzoziemca i świadczenia w Polsce",
+    "en": "Allowances for foreigners and benefits in Poland",
+    "es": "Subsidios para extranjeros y prestaciones en Polonia",
+    "uk": "Допомоги для іноземців та виплати в Польщі",
+    "ru": "Пособия для иностранцев и выплаты в Польше",
+    "fr": "Allocations pour un étranger et prestations en Pologne"
+   }
+  },
+  {
+   "section": 0,
+   "category": 6,
+   "photo": 3,
+   "urls": {
+    "pl": "zasilek-dla-cudzoziemca.html",
+    "en": "en/zasilek-dla-cudzoziemca.html",
+    "es": "es/zasilek-dla-cudzoziemca.html",
+    "uk": "uk/zasilek-dla-cudzoziemca.html",
+    "ru": "ru/zasilek-dla-cudzoziemca.html",
+    "fr": "fr/zasilek-dla-cudzoziemca.html"
+   },
+   "titles": {
+    "pl": "Zasiłek dla cudzoziemca — bezrobocie i urząd pracy",
+    "en": "Benefit for a foreigner — unemployment and the labour office",
+    "es": "Subsidio para un extranjero — desempleo y la oficina de empleo",
+    "uk": "Допомога для іноземця — безробіття і служба зайнятості",
+    "ru": "Пособие для иностранца — безработица и служба занятости",
+    "fr": "Allocation pour un étranger — chômage et office du travail"
+   }
+  },
+  {
+   "section": 0,
+   "category": 6,
+   "photo": 24,
+   "urls": {
+    "pl": "zasilki-zus-cudzoziemcy.html",
+    "en": "en/zasilki-zus-cudzoziemcy.html",
+    "es": "es/zasilki-zus-cudzoziemcy.html",
+    "uk": "uk/zasilki-zus-cudzoziemcy.html",
+    "ru": "ru/zasilki-zus-cudzoziemcy.html",
+    "fr": "fr/zasilki-zus-cudzoziemcy.html"
+   },
+   "titles": {
+    "pl": "Zasiłki z ZUS dla cudzoziemca",
+    "en": "ZUS allowances for a foreigner",
+    "es": "Subsidios del ZUS para un extranjero",
+    "uk": "Допомоги ZUS для іноземця",
+    "ru": "Пособия ZUS для иностранца",
+    "fr": "Allocations de la ZUS pour un étranger"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 22,
+   "urls": {
+    "pl": "artykul-mos-bledy-braki-formalne.html",
+    "en": "en/artykul-mos-bledy-braki-formalne.html",
+    "es": "es/artykul-mos-bledy-braki-formalne.html",
+    "uk": "uk/artykul-mos-bledy-braki-formalne.html",
+    "ru": "ru/artykul-mos-bledy-braki-formalne.html",
+    "fr": "fr/artykul-mos-bledy-braki-formalne.html"
+   },
+   "titles": {
+    "pl": "10 najczęstszych błędów we wniosku MOS — i jak nie stracić pobytu",
+    "en": "The 10 most common errors in a MOS application — and how not to lose your stay",
+    "es": "Los 10 errores más frecuentes en la solicitud MOS — y cómo no perder la estancia",
+    "uk": "10 найчастіших помилок у заяві MOS — і як не втратити перебування",
+    "ru": "10 самых частых ошибок в заявлении MOS — и как не потерять пребывание",
+    "fr": "Les 10 erreurs les plus fréquentes dans une demande MOS — et leurs conséquences"
+   }
+  },
+  {
+   "section": 0,
+   "category": 6,
+   "photo": 17,
+   "urls": {
+    "pl": "artykul-300-plus-wyprawka-szkolna-cudzoziemcy.html",
+    "en": "en/artykul-300-plus-wyprawka-szkolna-cudzoziemcy.html",
+    "es": "es/artykul-300-plus-wyprawka-szkolna-cudzoziemcy.html",
+    "uk": "uk/artykul-300-plus-wyprawka-szkolna-cudzoziemcy.html",
+    "ru": "ru/artykul-300-plus-wyprawka-szkolna-cudzoziemcy.html",
+    "fr": "fr/artykul-300-plus-wyprawka-szkolna-cudzoziemcy.html"
+   },
+   "titles": {
+    "pl": "300 zł na wyprawę szkolną dla dziecka cudzoziemca — komu naprawdę przysługuje",
+    "en": "PLN 300 for a school trip for a foreigner's child - who is really entitled to it?",
+    "es": "300 PLN para el viaje escolar del hijo de un extranjero: ¿quién tiene realmente derecho a ello?",
+    "uk": "300 злотих на шкільну екскурсію для дитини іноземця – хто насправді має на це право?",
+    "ru": "300 злотых за школьную поездку для ребенка иностранца – кто на самом деле имеет на это право?",
+    "fr": "300 PLN pour un voyage scolaire pour un enfant étranger - qui y a vraiment droit ?"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 21,
+   "urls": {
+    "pl": "artykul-migranci-w-chlodni-a2-poznan-straz-graniczna.html",
+    "en": "en/artykul-migranci-w-chlodni-a2-poznan-straz-graniczna.html",
+    "es": "es/artykul-migranci-w-chlodni-a2-poznan-straz-graniczna.html",
+    "uk": "uk/artykul-migranci-w-chlodni-a2-poznan-straz-graniczna.html",
+    "ru": "ru/artykul-migranci-w-chlodni-a2-poznan-straz-graniczna.html",
+    "fr": "fr/artykul-migranci-w-chlodni-a2-poznan-straz-graniczna.html"
+   },
+   "titles": {
+    "pl": "35 migrantów w chłodni ciężarówki na A2 pod Poznaniem — co grozi organizatorom i przewożonym",
+    "en": "35 migrants in a refrigerated truck on the A2 near Poznań - which poses a threat to the organizers and those transported",
+    "es": "35 inmigrantes en un camión frigorífico en la A2, cerca de Poznań, lo que supone una amenaza para los organizadores y los transportados",
+    "uk": "35 мігрантів у вантажівці-рефрижераторі на A2 поблизу Познані – це становить загрозу для організаторів та тих, кого перевозять",
+    "ru": "35 мигрантов в рефрижераторе на трассе А2 под Познанью – что представляет угрозу для организаторов и перевозимых",
+    "fr": "35 migrants dans un camion frigorifique sur l'A2 près de Poznań - ce qui constitue une menace pour les organisateurs et les personnes transportées"
+   }
+  },
+  {
+   "section": 0,
+   "category": 6,
+   "photo": 3,
+   "urls": {
+    "pl": "artykul-800-plus-cudzoziemiec-aktywnosc-zawodowa.html",
+    "en": "en/artykul-800-plus-cudzoziemiec-aktywnosc-zawodowa.html",
+    "es": "es/artykul-800-plus-cudzoziemiec-aktywnosc-zawodowa.html",
+    "uk": "uk/artykul-800-plus-cudzoziemiec-aktywnosc-zawodowa.html",
+    "ru": "ru/artykul-800-plus-cudzoziemiec-aktywnosc-zawodowa.html",
+    "fr": "fr/artykul-800-plus-cudzoziemiec-aktywnosc-zawodowa.html"
+   },
+   "titles": {
+    "pl": "800+ dla niepracującego cudzoziemca: kiedy aktywność zawodowa nie jest wymagana",
+    "en": "800+ for a non-working foreigner: when professional activity is not required",
+    "es": "800+ para un extranjero no trabajador: cuando no se requiere actividad profesional",
+    "uk": "800+ для непрацюючого іноземця: коли професійна діяльність не потрібна",
+    "ru": "800+ для неработающего иностранца: когда профессиональная деятельность не требуется",
+    "fr": "800+ pour un étranger inactif : lorsqu'une activité professionnelle n'est pas requise"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 23,
+   "urls": {
+    "pl": "artykul-adwokat-czy-radca-prawny-sprawy-cudzoziemcow.html",
+    "en": "en/artykul-adwokat-czy-radca-prawny-sprawy-cudzoziemcow.html",
+    "es": "es/artykul-adwokat-czy-radca-prawny-sprawy-cudzoziemcow.html",
+    "uk": "uk/artykul-adwokat-czy-radca-prawny-sprawy-cudzoziemcow.html",
+    "ru": "ru/artykul-adwokat-czy-radca-prawny-sprawy-cudzoziemcow.html",
+    "fr": "fr/artykul-adwokat-czy-radca-prawny-sprawy-cudzoziemcow.html"
+   },
+   "titles": {
+    "pl": "Adwokat czy radca prawny przy karcie pobytu i zezwoleniu na pracę?",
+    "en": "Lawyer or legal advisor for residence card and work permit?",
+    "es": "¿Abogado o asesor jurídico para tarjeta de residencia y permiso de trabajo?",
+    "uk": "Юрист чи юридичний консультант для отримання карти проживання та дозволу на роботу?",
+    "ru": "Юрист или юрисконсульт по вопросам получения вида на жительство и разрешения на работу?",
+    "fr": "Avocat ou conseiller juridique pour la carte de séjour et le permis de travail ?"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 14,
+   "urls": {
+    "pl": "artykul-barometr-zawodow-2027-cudzoziemiec.html",
+    "en": "en/artykul-barometr-zawodow-2027-cudzoziemiec.html",
+    "es": "es/artykul-barometr-zawodow-2027-cudzoziemiec.html",
+    "uk": "uk/artykul-barometr-zawodow-2027-cudzoziemiec.html",
+    "ru": "ru/artykul-barometr-zawodow-2027-cudzoziemiec.html",
+    "fr": "fr/artykul-barometr-zawodow-2027-cudzoziemiec.html"
+   },
+   "titles": {
+    "pl": "Barometr zawodów 2027 — w tych 14 zawodach brakuje rąk do pracy",
+    "en": "Occupation barometer 2027 - there is a labor shortage in these 14 professions",
+    "es": "Barómetro de ocupación 2027: hay escasez de mano de obra en estas 14 profesiones",
+    "uk": "Професійний барометр 2027 - у цих 14 професіях бракує робочої сили",
+    "ru": "Профессиональный барометр 2027 – в этих 14 профессиях наблюдается нехватка рабочей силы",
+    "fr": "Baromètre des professions 2027 - il y a une pénurie de main d'œuvre dans ces 14 professions"
+   }
+  },
+  {
+   "section": 0,
+   "category": 5,
+   "photo": 13,
+   "urls": {
+    "pl": "artykul-checklista-dokumentow-kontrola.html",
+    "en": "en/artykul-checklista-dokumentow-kontrola.html",
+    "es": "es/artykul-checklista-dokumentow-kontrola.html",
+    "uk": "uk/artykul-checklista-dokumentow-kontrola.html",
+    "ru": "ru/artykul-checklista-dokumentow-kontrola.html",
+    "fr": "fr/artykul-checklista-dokumentow-kontrola.html"
+   },
+   "titles": {
+    "pl": "Checklista dokumentów przed kontrolą zatrudnienia cudzoziemca",
+    "en": "Checklist of documents before an inspection of a foreigner's employment",
+    "es": "Lista de comprobación de documentos antes de una inspección del empleo de un extranjero",
+    "uk": "Чек-лист документів перед перевіркою працевлаштування іноземця",
+    "ru": "Чек-лист документов перед проверкой трудоустройства иностранца",
+    "fr": "Check-list des documents avant un contrôle de l'emploi d'un étranger"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 12,
+   "urls": {
+    "pl": "artykul-pip-co-po-protokole.html",
+    "en": "en/artykul-pip-co-po-protokole.html",
+    "es": "es/artykul-pip-co-po-protokole.html",
+    "uk": "uk/artykul-pip-co-po-protokole.html",
+    "ru": "ru/artykul-pip-co-po-protokole.html",
+    "fr": "fr/artykul-pip-co-po-protokole.html"
+   },
+   "titles": {
+    "pl": "Co zrobić po otrzymaniu protokołu kontroli PIP",
+    "en": "What to do after receiving the PIP inspection report",
+    "es": "Qué hacer después de recibir el informe de inspección PIP",
+    "uk": "Що робити після отримання акта перевірки ПІП",
+    "ru": "Что делать после получения отчета о проверке PIP",
+    "fr": "Que faire après avoir reçu le rapport d'inspection PIP"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 24,
+   "urls": {
+    "pl": "artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "en": "en/artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "es": "es/artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "uk": "uk/artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "ru": "ru/artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html",
+    "fr": "fr/artykul-cofniecie-uchylenie-wygasniecie-zezwolenia.html"
+   },
+   "titles": {
+    "pl": "Cofnięcie, uchylenie i wygaśnięcie zezwolenia na pracę — co robić",
+    "en": "Withdrawal, revocation and expiry of a work permit — what to do",
+    "es": "Retirada, revocación y caducidad del permiso de trabajo: qué hacer",
+    "uk": "Скасування, анулювання та втрата чинності дозволу на роботу — що робити",
+    "ru": "Отзыв, отмена и прекращение действия разрешения на работу — что делать",
+    "fr": "Retrait, annulation et expiration du permis de travail — que faire"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 15,
+   "urls": {
+    "pl": "artykul-cudzoziemiec-zlecenie-b2b-reklasyfikacja-zezwolenie.html",
+    "en": "en/artykul-cudzoziemiec-zlecenie-b2b-reklasyfikacja-zezwolenie.html",
+    "es": "es/artykul-cudzoziemiec-zlecenie-b2b-reklasyfikacja-zezwolenie.html",
+    "uk": "uk/artykul-cudzoziemiec-zlecenie-b2b-reklasyfikacja-zezwolenie.html",
+    "ru": "ru/artykul-cudzoziemiec-zlecenie-b2b-reklasyfikacja-zezwolenie.html",
+    "fr": "fr/artykul-cudzoziemiec-zlecenie-b2b-reklasyfikacja-zezwolenie.html"
+   },
+   "titles": {
+    "pl": "Cudzoziemiec na zleceniu lub B2B — co z zezwoleniem po zmianie umowy",
+    "en": "A foreigner on a contract or B2B basis - what about the permit after changing the contract?",
+    "es": "Un extranjero por contrato o B2B: ¿qué pasa con el permiso después de cambiar el contrato?",
+    "uk": "Іноземець на контракті або B2B - як бути з дозволом після зміни контракту?",
+    "ru": "Иностранец по контракту или B2B – как быть с разрешением после изменения контракта?",
+    "fr": "Un étranger sous contrat ou en B2B - qu'en est-il du permis après modification du contrat ?"
+   }
+  },
+  {
+   "section": 1,
+   "category": 7,
+   "photo": 4,
+   "urls": {
+    "pl": "artykul-srodki-finansowe-na-wjazd-projekt-2026.html",
+    "en": "en/artykul-srodki-finansowe-na-wjazd-projekt-2026.html",
+    "es": "es/artykul-srodki-finansowe-na-wjazd-projekt-2026.html",
+    "uk": "uk/artykul-srodki-finansowe-na-wjazd-projekt-2026.html",
+    "ru": "ru/artykul-srodki-finansowe-na-wjazd-projekt-2026.html",
+    "fr": "fr/artykul-srodki-finansowe-na-wjazd-projekt-2026.html"
+   },
+   "titles": {
+    "pl": "Cztery razy wyższe środki finansowe na wjazd do Polski — co zakłada projekt MSWiA",
+    "en": "Four times higher financial resources for entering Poland - which is assumed in the project of the Ministry of Interior and Administration",
+    "es": "Recursos financieros cuatro veces mayores para entrar en Polonia, como se prevé en el proyecto del Ministerio del Interior y Administración",
+    "uk": "У чотири рази вищі фінансові ресурси для в’їзду до Польщі – що передбачає проект Міністерства внутрішніх справ та адміністрації",
+    "ru": "В четыре раза большие финансовые ресурсы для въезда в Польшу – что предполагается в проекте Министерства внутренних дел и администрации.",
+    "fr": "Des ressources financières quatre fois plus élevées pour entrer en Pologne - ce qui est prévu dans le projet du ministère de l'Intérieur et de l'Administration"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 10,
+   "urls": {
+    "pl": "artykul-pip-dokumenty-elektroniczne.html",
+    "en": "en/artykul-pip-dokumenty-elektroniczne.html",
+    "es": "es/artykul-pip-dokumenty-elektroniczne.html",
+    "uk": "uk/artykul-pip-dokumenty-elektroniczne.html",
+    "ru": "ru/artykul-pip-dokumenty-elektroniczne.html",
+    "fr": "fr/artykul-pip-dokumenty-elektroniczne.html"
+   },
+   "titles": {
+    "pl": "Czy PIP może żądać dokumentów elektronicznie?",
+    "en": "Can PIP request documents electronically?",
+    "es": "¿PIP puede solicitar documentos electrónicamente?",
+    "uk": "Чи може PIP запитувати документи в електронному вигляді?",
+    "ru": "Может ли PIP запросить документы в электронном виде?",
+    "fr": "Le PIP peut-il demander des documents par voie électronique ?"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 22,
+   "urls": {
+    "pl": "artykul-czy-cudzoziemiec-podlega-zus.html",
+    "en": "en/artykul-czy-cudzoziemiec-podlega-zus.html",
+    "es": "es/artykul-czy-cudzoziemiec-podlega-zus.html",
+    "uk": "uk/artykul-czy-cudzoziemiec-podlega-zus.html",
+    "ru": "ru/artykul-czy-cudzoziemiec-podlega-zus.html",
+    "fr": "fr/artykul-czy-cudzoziemiec-podlega-zus.html"
+   },
+   "titles": {
+    "pl": "Czy cudzoziemiec podlega ubezpieczeniom ZUS w Polsce",
+    "en": "Is a foreigner subject to ZUS social insurance in Poland",
+    "es": "¿Está un extranjero sujeto a la seguridad social ZUS en Polonia?",
+    "uk": "Чи підлягає іноземець страхуванню ZUS у Польщі",
+    "ru": "Подлежит ли иностранец страхованию ZUS в Польше",
+    "fr": "Un étranger est-il soumis à l'assurance sociale ZUS en Pologne"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 9,
+   "urls": {
+    "pl": "artykul-pip-decyzja-stwierdzajaca-stosunek-pracy.html",
+    "en": "en/artykul-pip-decyzja-stwierdzajaca-stosunek-pracy.html",
+    "es": "es/artykul-pip-decyzja-stwierdzajaca-stosunek-pracy.html",
+    "uk": "uk/artykul-pip-decyzja-stwierdzajaca-stosunek-pracy.html",
+    "ru": "ru/artykul-pip-decyzja-stwierdzajaca-stosunek-pracy.html",
+    "fr": "fr/artykul-pip-decyzja-stwierdzajaca-stosunek-pracy.html"
+   },
+   "titles": {
+    "pl": "Decyzja PIP stwierdzająca istnienie stosunku pracy",
+    "en": "PIP decision confirming the existence of an employment relationship",
+    "es": "Decisión del PIP que confirma la existencia de una relación laboral",
+    "uk": "Рішення ПІП, що підтверджує наявність трудових відносин",
+    "ru": "Решение ПИП, подтверждающее наличие трудовых отношений",
+    "fr": "Décision PIP constatant l’existence d’une relation de travail"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 14,
+   "urls": {
+    "pl": "artykul-decyzja-pip-stwierdzenie-stosunku-pracy.html",
+    "en": "en/artykul-decyzja-pip-stwierdzenie-stosunku-pracy.html",
+    "es": "es/artykul-decyzja-pip-stwierdzenie-stosunku-pracy.html",
+    "uk": "uk/artykul-decyzja-pip-stwierdzenie-stosunku-pracy.html",
+    "ru": "ru/artykul-decyzja-pip-stwierdzenie-stosunku-pracy.html",
+    "fr": "fr/artykul-decyzja-pip-stwierdzenie-stosunku-pracy.html"
+   },
+   "titles": {
+    "pl": "Decyzja PIP stwierdzająca istnienie stosunku pracy — jak działa od 2026 r.",
+    "en": "PIP decision confirming the existence of an employment relationship - how it works from 2026",
+    "es": "Decisión del PIP que confirma la existencia de una relación laboral: cómo funcionará a partir de 2026",
+    "uk": "Рішення ПІП про підтвердження наявності трудових відносин - як це працює з 2026 року",
+    "ru": "Решение ПИП, подтверждающее наличие трудовых отношений – как это работает с 2026 года",
+    "fr": "Décision PIP confirmant l'existence d'une relation de travail - comment ça marche à partir de 2026"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 13,
+   "urls": {
+    "pl": "artykul-delegowanie-a1-skladki.html",
+    "en": "en/artykul-delegowanie-a1-skladki.html",
+    "es": "es/artykul-delegowanie-a1-skladki.html",
+    "uk": "uk/artykul-delegowanie-a1-skladki.html",
+    "ru": "ru/artykul-delegowanie-a1-skladki.html",
+    "fr": "fr/artykul-delegowanie-a1-skladki.html"
+   },
+   "titles": {
+    "pl": "Delegowanie i formularz A1 — gdzie płaci się składki cudzoziemca",
+    "en": "Posting and the A1 certificate — where a foreigner's contributions are paid",
+    "es": "Desplazamiento y formulario A1: dónde se pagan las cotizaciones del extranjero",
+    "uk": "Відрядження та формуляр A1 — де сплачуються внески іноземця",
+    "ru": "Командирование и формуляр A1 — где платятся взносы иностранца",
+    "fr": "Détachement et formulaire A1 — où sont payées les cotisations de l'étranger"
+   }
+  },
+  {
+   "section": 1,
+   "category": 6,
+   "photo": 17,
+   "urls": {
+    "pl": "artykul-dobrowolne-chorobowe-2027-cudzoziemiec.html",
+    "en": "en/artykul-dobrowolne-chorobowe-2027-cudzoziemiec.html",
+    "es": "es/artykul-dobrowolne-chorobowe-2027-cudzoziemiec.html",
+    "uk": "uk/artykul-dobrowolne-chorobowe-2027-cudzoziemiec.html",
+    "ru": "ru/artykul-dobrowolne-chorobowe-2027-cudzoziemiec.html",
+    "fr": "fr/artykul-dobrowolne-chorobowe-2027-cudzoziemiec.html"
+   },
+   "titles": {
+    "pl": "Dobrowolne ubezpieczenie chorobowe w 2027 roku a sytuacja cudzoziemca",
+    "en": "Voluntary sickness insurance in 2027 and the situation of a foreigner",
+    "es": "El seguro de enfermedad voluntario en 2027 y la situación del extranjero",
+    "uk": "Добровільне страхування на випадок хвороби у 2027 році та становище іноземця",
+    "ru": "Добровольное медицинское страхование в 2027 году и положение иностранца",
+    "fr": "L'assurance maladie volontaire en 2027 et la situation d'étranger"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 24,
+   "urls": {
+    "pl": "artykul-dyrektywa-2024-1233-jedno-zezwolenie-wdrozenie.html",
+    "en": "en/artykul-dyrektywa-2024-1233-jedno-zezwolenie-wdrozenie.html",
+    "es": "es/artykul-dyrektywa-2024-1233-jedno-zezwolenie-wdrozenie.html",
+    "uk": "uk/artykul-dyrektywa-2024-1233-jedno-zezwolenie-wdrozenie.html",
+    "ru": "ru/artykul-dyrektywa-2024-1233-jedno-zezwolenie-wdrozenie.html",
+    "fr": "fr/artykul-dyrektywa-2024-1233-jedno-zezwolenie-wdrozenie.html"
+   },
+   "titles": {
+    "pl": "Dyrektywa o jednym zezwoleniu — czego Polska jeszcze nie wdrożyła",
+    "en": "The Single Authorization Directive - which Poland has not yet implemented",
+    "es": "La Directiva de autorización única, que Polonia aún no ha aplicado",
+    "uk": "Директива про єдиний дозвіл, яку Польща ще не імплементувала",
+    "ru": "Директива о едином разрешении, которую Польша еще не выполнила",
+    "fr": "La directive sur l'autorisation unique - que la Pologne n'a pas encore mise en œuvre"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 21,
+   "urls": {
+    "pl": "artykul-dzien-wolny-26-grudnia-2026-urlop.html",
+    "en": "en/artykul-dzien-wolny-26-grudnia-2026-urlop.html",
+    "es": "es/artykul-dzien-wolny-26-grudnia-2026-urlop.html",
+    "uk": "uk/artykul-dzien-wolny-26-grudnia-2026-urlop.html",
+    "ru": "ru/artykul-dzien-wolny-26-grudnia-2026-urlop.html",
+    "fr": "fr/artykul-dzien-wolny-26-grudnia-2026-urlop.html"
+   },
+   "titles": {
+    "pl": "Dzień wolny za 26 grudnia 2026: co z Twoim urlopem?",
+    "en": "Day off for 26 December 2026: what about your annual leave?",
+    "es": "Descanso por el 26 de diciembre de 2026: ¿qué pasa con tus vacaciones?",
+    "uk": "Вихідний за 26 грудня 2026: що буде з Вашою відпусткою?",
+    "ru": "Выходной за 26 декабря 2026: что будет с Вашим отпуском?",
+    "fr": "Repos pour le 26 décembre 2026 : que deviennent vos congés ?"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 12,
+   "urls": {
+    "pl": "artykul-elektronizacja-zezwolen-praca-gov-pl.html",
+    "en": "en/artykul-elektronizacja-zezwolen-praca-gov-pl.html",
+    "es": "es/artykul-elektronizacja-zezwolen-praca-gov-pl.html",
+    "uk": "uk/artykul-elektronizacja-zezwolen-praca-gov-pl.html",
+    "ru": "ru/artykul-elektronizacja-zezwolen-praca-gov-pl.html",
+    "fr": "fr/artykul-elektronizacja-zezwolen-praca-gov-pl.html"
+   },
+   "titles": {
+    "pl": "Elektronizacja zezwoleń i oświadczeń — jak zatrudnić cudzoziemca przez praca.gov.pl",
+    "en": "Digitalisation of permits and declarations — how to employ a foreigner via praca.gov.pl",
+    "es": "Digitalización de permisos y declaraciones: cómo contratar a un extranjero a través de praca.gov.pl",
+    "uk": "Електронізація дозволів і заяв — як працевлаштувати іноземця через praca.gov.pl",
+    "ru": "Электронизация разрешений и заявлений — как трудоустроить иностранца через praca.gov.pl",
+    "fr": "Dématérialisation des autorisations et des déclarations — comment employer un étranger via praca.gov.pl"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 23,
+   "urls": {
+    "pl": "artykul-wyrok-sn-dyskryminacja-obywatelstwo.html",
+    "en": "en/artykul-wyrok-sn-dyskryminacja-obywatelstwo.html",
+    "es": "es/artykul-wyrok-sn-dyskryminacja-obywatelstwo.html",
+    "uk": "uk/artykul-wyrok-sn-dyskryminacja-obywatelstwo.html",
+    "ru": "ru/artykul-wyrok-sn-dyskryminacja-obywatelstwo.html",
+    "fr": "fr/artykul-wyrok-sn-dyskryminacja-obywatelstwo.html"
+   },
+   "titles": {
+    "pl": "Gorsza umowa, bo cudzoziemiec? To dyskryminacja – wyrok SN",
+    "en": "A worse contract because you're a foreigner? That's discrimination – Supreme Court judgment",
+    "es": "¿Un contrato peor por ser extranjero? Eso es discriminación — sentencia del Tribunal Supremo",
+    "uk": "Гірший договір, бо іноземець? Це дискримінація – вирок ВС",
+    "ru": "Худший договор, потому что иностранец? Это дискриминация – решение ВС",
+    "fr": "Un contrat moins favorable parce qu'étranger ? C'est de la discrimination – arrêt de la Cour suprême"
+   }
+  },
+  {
+   "section": 1,
+   "category": 7,
+   "photo": 4,
+   "urls": {
+    "pl": "artykul-komornik-kwota-wolna-od-potracen-2027.html",
+    "en": "en/artykul-komornik-kwota-wolna-od-potracen-2027.html",
+    "es": "es/artykul-komornik-kwota-wolna-od-potracen-2027.html",
+    "uk": "uk/artykul-komornik-kwota-wolna-od-potracen-2027.html",
+    "ru": "ru/artykul-komornik-kwota-wolna-od-potracen-2027.html",
+    "fr": "fr/artykul-komornik-kwota-wolna-od-potracen-2027.html"
+   },
+   "titles": {
+    "pl": "Ile komornik może zabrać z pensji w 2027 roku — kwoty wolne od potrąceń",
+    "en": "How much can a bailiff take from your salary in 2027 - amounts free from deductions",
+    "es": "¿Cuánto puede tomar un alguacil de su salario en 2027? Cantidades libres de deducciones",
+    "uk": "Скільки судовий пристав може взяти з вашої зарплати в 2027 році - вільні від утримань суми",
+    "ru": "Сколько пристав может взять с вашей зарплаты в 2027 году — суммы без удержаний",
+    "fr": "Combien un huissier peut-il prélever sur votre salaire en 2027 - montants hors déductions"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 10,
+   "urls": {
+    "pl": "artykul-interpretacja-indywidualna-glowny-inspektor-pracy.html",
+    "en": "en/artykul-interpretacja-indywidualna-glowny-inspektor-pracy.html",
+    "es": "es/artykul-interpretacja-indywidualna-glowny-inspektor-pracy.html",
+    "uk": "uk/artykul-interpretacja-indywidualna-glowny-inspektor-pracy.html",
+    "ru": "ru/artykul-interpretacja-indywidualna-glowny-inspektor-pracy.html",
+    "fr": "fr/artykul-interpretacja-indywidualna-glowny-inspektor-pracy.html"
+   },
+   "titles": {
+    "pl": "Interpretacja indywidualna Głównego Inspektora Pracy — czy ta umowa to stosunek pracy",
+    "en": "Individual interpretation of the Chief Labor Inspector - whether this contract is an employment relationship",
+    "es": "Interpretación individual del inspector jefe de trabajo: si este contrato es una relación laboral",
+    "uk": "Індивідуальне роз’яснення Головного інспектора праці – чи є цей договір трудовими відносинами",
+    "ru": "Индивидуальное толкование Главного инспектора труда – является ли данный договор трудовыми отношениями",
+    "fr": "Interprétation individuelle de l'Inspecteur en chef du travail - si ce contrat est une relation de travail"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 14,
+   "urls": {
+    "pl": "artykul-pip-interpretacje-indywidualne-gip.html",
+    "en": "en/artykul-pip-interpretacje-indywidualne-gip.html",
+    "es": "es/artykul-pip-interpretacje-indywidualne-gip.html",
+    "uk": "uk/artykul-pip-interpretacje-indywidualne-gip.html",
+    "ru": "ru/artykul-pip-interpretacje-indywidualne-gip.html",
+    "fr": "fr/artykul-pip-interpretacje-indywidualne-gip.html"
+   },
+   "titles": {
+    "pl": "Interpretacje indywidualne Głównego Inspektora Pracy",
+    "en": "Individual interpretations of the Chief Labor Inspector",
+    "es": "Interpretaciones individuales del inspector jefe del trabajo",
+    "uk": "Індивідуальні роз’яснення Головного інспектора праці",
+    "ru": "Индивидуальные толкования Главного инспектора труда",
+    "fr": "Interprétations individuelles de l’Inspecteur général du travail"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 22,
+   "urls": {
+    "pl": "artykul-jak-odzyskac-dokumenty-do-karty-pobytu.html",
+    "en": "en/artykul-jak-odzyskac-dokumenty-do-karty-pobytu.html",
+    "es": "es/artykul-jak-odzyskac-dokumenty-do-karty-pobytu.html",
+    "uk": "uk/artykul-jak-odzyskac-dokumenty-do-karty-pobytu.html",
+    "ru": "ru/artykul-jak-odzyskac-dokumenty-do-karty-pobytu.html",
+    "fr": "fr/artykul-jak-odzyskac-dokumenty-do-karty-pobytu.html"
+   },
+   "titles": {
+    "pl": "Jak odzyskać dokumenty do karty pobytu od pracodawcy lub agencji?",
+    "en": "How to recover residence card documents from an employer or agency?",
+    "es": "¿Cómo recuperar los documentos de la tarjeta de residencia del empleador o de la agencia?",
+    "uk": "Як повернути документи для карти побиту від роботодавця або агенції?",
+    "ru": "Как вернуть документы для карты побыта от работодателя или агентства?",
+    "fr": "Comment récupérer les documents de la carte de séjour auprès de l'employeur ou de l'agence ?"
+   }
+  },
+  {
+   "section": 1,
+   "category": 7,
+   "photo": 15,
+   "urls": {
+    "pl": "artykul-nieograniczony-ograniczony-obowiazek-podatkowy.html",
+    "en": "en/artykul-nieograniczony-ograniczony-obowiazek-podatkowy.html",
+    "es": "es/artykul-nieograniczony-ograniczony-obowiazek-podatkowy.html",
+    "uk": "uk/artykul-nieograniczony-ograniczony-obowiazek-podatkowy.html",
+    "ru": "ru/artykul-nieograniczony-ograniczony-obowiazek-podatkowy.html",
+    "fr": "fr/artykul-nieograniczony-ograniczony-obowiazek-podatkowy.html"
+   },
+   "titles": {
+    "pl": "Jak opodatkowany jest cudzoziemiec w Polsce — nieograniczony a ograniczony obowiązek podatkowy",
+    "en": "How a foreigner is taxed in Poland — unlimited vs. limited tax liability",
+    "es": "Cómo tributa un extranjero en Polonia: obligación tributaria ilimitada frente a limitada",
+    "uk": "Як оподатковується іноземець у Польщі — необмежений і обмежений податковий обов'язок",
+    "ru": "Как облагается налогом иностранец в Польше — неограниченная и ограниченная налоговая обязанность",
+    "fr": "Comment un étranger est imposé en Pologne — obligation fiscale illimitée ou limitée"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 13,
+   "urls": {
+    "pl": "artykul-pip-przygotowanie-do-kontroli-zdalnej.html",
+    "en": "en/artykul-pip-przygotowanie-do-kontroli-zdalnej.html",
+    "es": "es/artykul-pip-przygotowanie-do-kontroli-zdalnej.html",
+    "uk": "uk/artykul-pip-przygotowanie-do-kontroli-zdalnej.html",
+    "ru": "ru/artykul-pip-przygotowanie-do-kontroli-zdalnej.html",
+    "fr": "fr/artykul-pip-przygotowanie-do-kontroli-zdalnej.html"
+   },
+   "titles": {
+    "pl": "Jak przygotować firmę do zdalnej kontroli PIP",
+    "en": "How to prepare your company for remote PIP inspection",
+    "es": "Cómo preparar su empresa para la inspección PIP remota",
+    "uk": "Як підготувати компанію до дистанційної перевірки PIP",
+    "ru": "Как подготовить компанию к удаленной проверке PIP",
+    "fr": "Comment préparer votre entreprise à l'inspection PIP à distance"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 9,
+   "urls": {
+    "pl": "artykul-pip-odwolanie-do-sadu-pracy.html",
+    "en": "en/artykul-pip-odwolanie-do-sadu-pracy.html",
+    "es": "es/artykul-pip-odwolanie-do-sadu-pracy.html",
+    "uk": "uk/artykul-pip-odwolanie-do-sadu-pracy.html",
+    "ru": "ru/artykul-pip-odwolanie-do-sadu-pracy.html",
+    "fr": "fr/artykul-pip-odwolanie-do-sadu-pracy.html"
+   },
+   "titles": {
+    "pl": "Jak zakwestionować decyzję PIP i odwołać się do sądu pracy",
+    "en": "How to challenge the PIP decision and appeal to the labor court",
+    "es": "Cómo impugnar la decisión del PIP y apelar ante el tribunal laboral",
+    "uk": "Як оскаржити рішення PIP і подати апеляцію до суду з трудових справ",
+    "ru": "Как оспорить решение ПИП и подать апелляцию в трудовой суд",
+    "fr": "Comment contester la décision du PIP et faire appel auprès du tribunal du travail"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 7,
+   "urls": {
+    "pl": "artykul-profil-zaufany-cudzoziemiec-instrukcja.html",
+    "en": "en/artykul-profil-zaufany-cudzoziemiec-instrukcja.html",
+    "es": "es/artykul-profil-zaufany-cudzoziemiec-instrukcja.html",
+    "uk": "uk/artykul-profil-zaufany-cudzoziemiec-instrukcja.html",
+    "ru": "ru/artykul-profil-zaufany-cudzoziemiec-instrukcja.html",
+    "fr": "fr/artykul-profil-zaufany-cudzoziemiec-instrukcja.html"
+   },
+   "titles": {
+    "pl": "Jak założyć Profil Zaufany? Instrukcja dla cudzoziemców",
+    "en": "How to set up a Trusted Profile? Instructions for foreigners",
+    "es": "¿Cómo configurar un perfil de confianza? Instrucciones para extranjeros.",
+    "uk": "Як налаштувати довірений профіль? Інструкція для іноземців",
+    "ru": "Как настроить доверенный профиль? Инструкция для иностранцев",
+    "fr": "Comment créer un profil de confiance ? Consignes pour les étrangers"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 24,
+   "urls": {
+    "pl": "artykul-mos-jak-zlozyc-wniosek.html",
+    "en": "en/mos-online-application.html",
+    "es": "es/mos-solicitud-en-linea.html",
+    "uk": "uk/artykul-mos-jak-zlozyc-wniosek.html",
+    "ru": "ru/artykul-mos-jak-zlozyc-wniosek.html",
+    "fr": "fr/artykul-mos-jak-zlozyc-wniosek.html"
+   },
+   "titles": {
+    "pl": "Jak złożyć wniosek o pobyt przez portal MOS — instrukcja krok po kroku (2026)",
+    "en": "Filing a residence application in MOS",
+    "es": "MOS: cómo solicitar la residencia en Polonia por internet",
+    "uk": "Як подати заяву про перебування через портал MOS — інструкція крок за кроком (2026)",
+    "ru": "Как подать заявление о пребывании через портал MOS — инструкция шаг за шагом (2026)",
+    "fr": "Comment déposer une demande de séjour via le portail MOS — instructions pas à pas (2026)"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 12,
+   "urls": {
+    "pl": "artykul-pip-jakie-dokumenty-przygotowac.html",
+    "en": "en/artykul-pip-jakie-dokumenty-przygotowac.html",
+    "es": "es/artykul-pip-jakie-dokumenty-przygotowac.html",
+    "uk": "uk/artykul-pip-jakie-dokumenty-przygotowac.html",
+    "ru": "ru/artykul-pip-jakie-dokumenty-przygotowac.html",
+    "fr": "fr/artykul-pip-jakie-dokumenty-przygotowac.html"
+   },
+   "titles": {
+    "pl": "Jakie dokumenty przygotować na kontrolę PIP",
+    "en": "What documents should be prepared for the National Labor Inspectorate inspection?",
+    "es": "¿Qué documentos se deben preparar para la inspección de la Inspección Nacional del Trabajo?",
+    "uk": "Які документи необхідно підготувати для перевірки Держпраці?",
+    "ru": "Какие документы необходимо подготовить для проверки Национальной инспекции труда?",
+    "fr": "Quels documents doivent être préparés pour l'inspection de l'Inspection nationale du travail ?"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 22,
+   "urls": {
+    "pl": "artykul-karta-cukr.html",
+    "en": "en/artykul-karta-cukr.html",
+    "es": "es/artykul-karta-cukr.html",
+    "uk": "uk/artykul-karta-cukr.html",
+    "ru": "ru/artykul-karta-cukr.html",
+    "fr": "fr/artykul-karta-cukr.html"
+   },
+   "titles": {
+    "pl": "Karta pobytu CUKR — 3 lata stabilnego pobytu dla obywateli Ukrainy ze statusem UKR",
+    "en": "CUKR residence card — 3 years of stable residence for Ukrainian citizens with UKR status",
+    "es": "Tarjeta de residencia CUKR — 3 años de residencia estable para ciudadanos ucranianos con estatus UKR",
+    "uk": "Карта побиту CUKR — 3 роки стабільного перебування для громадян України зі статусом UKR",
+    "ru": "Карта побыта CUKR — 3 года стабильного пребывания для граждан Украины со статусом UKR",
+    "fr": "Carte de séjour CUKR — 3 ans de séjour stable pour les citoyens ukrainiens ayant le statut UKR"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 21,
+   "urls": {
+    "pl": "artykul-karta-pobytu-czasowego.html",
+    "en": "en/temporary-residence-permit-poland.html",
+    "es": "es/tarjeta-de-residencia-polonia.html",
+    "uk": "uk/artykul-karta-pobytu-czasowego.html",
+    "ru": "ru/artykul-karta-pobytu-czasowego.html",
+    "fr": "fr/artykul-karta-pobytu-czasowego.html"
+   },
+   "titles": {
+    "pl": "Karta pobytu czasowego w Polsce 2026 — wszystko, co musisz wiedzieć",
+    "en": "Temporary residence permit in Poland",
+    "es": "Cómo sacar la tarjeta de residencia en Polonia (karta pobytu)",
+    "uk": "Карта побиту (тимчасове перебування) у Польщі 2026 — усе, що потрібно знати",
+    "ru": "Карта побыта (временное пребывание) в Польше 2026 — всё, что нужно знать",
+    "fr": "Carte de séjour temporaire en Pologne 2026 — tout ce qu'il faut savoir"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 14,
+   "urls": {
+    "pl": "artykul-nielegalne-zatrudnienie-kary.html",
+    "en": "en/artykul-nielegalne-zatrudnienie-kary.html",
+    "es": "es/artykul-nielegalne-zatrudnienie-kary.html",
+    "uk": "uk/artykul-nielegalne-zatrudnienie-kary.html",
+    "ru": "ru/artykul-nielegalne-zatrudnienie-kary.html",
+    "fr": "fr/artykul-nielegalne-zatrudnienie-kary.html"
+   },
+   "titles": {
+    "pl": "Kary za nielegalne zatrudnienie cudzoziemca w 2026 r.",
+    "en": "Penalties for illegal employment of a foreigner in 2026",
+    "es": "Sanciones por empleo ilegal de un extranjero en 2026",
+    "uk": "Покарання за незаконне працевлаштування іноземця у 2026 р.",
+    "ru": "Наказания за незаконное трудоустройство иностранца в 2026 г.",
+    "fr": "Sanctions pour l'emploi illégal d'un étranger en 2026"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 23,
+   "urls": {
+    "pl": "artykul-kiedy-nowe-zezwolenie-na-prace.html",
+    "en": "en/artykul-kiedy-nowe-zezwolenie-na-prace.html",
+    "es": "es/artykul-kiedy-nowe-zezwolenie-na-prace.html",
+    "uk": "uk/artykul-kiedy-nowe-zezwolenie-na-prace.html",
+    "ru": "ru/artykul-kiedy-nowe-zezwolenie-na-prace.html",
+    "fr": "fr/artykul-kiedy-nowe-zezwolenie-na-prace.html"
+   },
+   "titles": {
+    "pl": "Kiedy potrzebne jest nowe zezwolenie na pracę cudzoziemca",
+    "en": "When a new work permit for a foreigner is required",
+    "es": "Cuándo se necesita un nuevo permiso de trabajo para un extranjero",
+    "uk": "Коли потрібен новий дозвіл на роботу для іноземця",
+    "ru": "Когда нужно новое разрешение на работу для иностранца",
+    "fr": "Quand une nouvelle autorisation de travail pour un étranger est nécessaire"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 13,
+   "urls": {
+    "pl": "artykul-zakaz-pracy-ruch-bezwizowy-wenezuela-gruzja-kolumbia.html",
+    "en": "en/artykul-zakaz-pracy-ruch-bezwizowy-wenezuela-gruzja-kolumbia.html",
+    "es": "es/artykul-zakaz-pracy-ruch-bezwizowy-wenezuela-gruzja-kolumbia.html",
+    "uk": "uk/artykul-zakaz-pracy-ruch-bezwizowy-wenezuela-gruzja-kolumbia.html",
+    "ru": "ru/artykul-zakaz-pracy-ruch-bezwizowy-wenezuela-gruzja-kolumbia.html",
+    "fr": "fr/artykul-zakaz-pracy-ruch-bezwizowy-wenezuela-gruzja-kolumbia.html"
+   },
+   "titles": {
+    "pl": "Koniec pracy w ruchu bezwizowym dla obywateli Wenezueli, Gruzji i Kolumbii",
+    "en": "End of visa-free work for citizens of Venezuela, Georgia and Colombia",
+    "es": "Fin del trabajo en régimen sin visado para los ciudadanos de Venezuela, Georgia y Colombia",
+    "uk": "Кінець роботи в безвізовому режимі для громадян Венесуели, Грузії та Колумбії",
+    "ru": "Конец работы в безвизовом режиме для граждан Венесуэлы, Грузии и Колумбии",
+    "fr": "Fin du travail en régime sans visa pour les ressortissants du Venezuela, de la Géorgie et de la Colombie"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 10,
+   "urls": {
+    "pl": "artykul-pip-kontrola-bhp.html",
+    "en": "en/artykul-pip-kontrola-bhp.html",
+    "es": "es/artykul-pip-kontrola-bhp.html",
+    "uk": "uk/artykul-pip-kontrola-bhp.html",
+    "ru": "ru/artykul-pip-kontrola-bhp.html",
+    "fr": "fr/artykul-pip-kontrola-bhp.html"
+   },
+   "titles": {
+    "pl": "Kontrola BHP — badania lekarskie, szkolenia i ocena ryzyka",
+    "en": "Health and safety inspection - medical examinations, training and risk assessment",
+    "es": "Inspección de seguridad y salud: exámenes médicos, formación y evaluación de riesgos",
+    "uk": "Інспекція охорони здоров'я та безпеки - медичні огляди, навчання та оцінка ризиків",
+    "ru": "Проверка здоровья и безопасности - медицинские осмотры, обучение и оценка рисков",
+    "fr": "Inspection de santé et de sécurité - examens médicaux, formation et évaluation des risques"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 9,
+   "urls": {
+    "pl": "artykul-pip-outsourcing-kadr-i-ksiegowosci.html",
+    "en": "en/artykul-pip-outsourcing-kadr-i-ksiegowosci.html",
+    "es": "es/artykul-pip-outsourcing-kadr-i-ksiegowosci.html",
+    "uk": "uk/artykul-pip-outsourcing-kadr-i-ksiegowosci.html",
+    "ru": "ru/artykul-pip-outsourcing-kadr-i-ksiegowosci.html",
+    "fr": "fr/artykul-pip-outsourcing-kadr-i-ksiegowosci.html"
+   },
+   "titles": {
+    "pl": "Kontrola PIP a outsourcing kadr i księgowości",
+    "en": "PIP control and HR and accounting outsourcing",
+    "es": "Control PIP y outsourcing de RRHH y contabilidad",
+    "uk": "ПІП контроль та аутсорсинг кадрів і бухгалтерії",
+    "ru": "Контроль ПИП и аутсорсинг кадрового и бухгалтерского учета",
+    "fr": "Contrôle PIP et externalisation RH et comptable"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 16,
+   "urls": {
+    "pl": "artykul-kontrola-pip-bez-zapowiedzi.html",
+    "en": "en/artykul-kontrola-pip-bez-zapowiedzi.html",
+    "es": "es/artykul-kontrola-pip-bez-zapowiedzi.html",
+    "uk": "uk/artykul-kontrola-pip-bez-zapowiedzi.html",
+    "ru": "ru/artykul-kontrola-pip-bez-zapowiedzi.html",
+    "fr": "fr/artykul-kontrola-pip-bez-zapowiedzi.html"
+   },
+   "titles": {
+    "pl": "Kontrola PIP bez zapowiedzi — prawa i obowiązki pracodawcy w 2026 r.",
+    "en": "Unannounced PIP inspection — employer’s rights and obligations in 2026",
+    "es": "Inspección de la PIP sin previo aviso — derechos y obligaciones del empleador en 2026",
+    "uk": "Позапланова перевірка PIP — права та обов’язки роботодавця у 2026 році",
+    "ru": "Внезапная проверка PIP — права и обязанности работодателя в 2026 году",
+    "fr": "Contrôle inopiné de la PIP — droits et obligations de l’employeur en 2026"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 12,
+   "urls": {
+    "pl": "artykul-kontrola-pip-straz-graniczna.html",
+    "en": "en/artykul-kontrola-pip-straz-graniczna.html",
+    "es": "es/artykul-kontrola-pip-straz-graniczna.html",
+    "uk": "uk/artykul-kontrola-pip-straz-graniczna.html",
+    "ru": "ru/artykul-kontrola-pip-straz-graniczna.html",
+    "fr": "fr/artykul-kontrola-pip-straz-graniczna.html"
+   },
+   "titles": {
+    "pl": "Kontrola PIP i Straży Granicznej — jak przebiega i jak się przygotować",
+    "en": "Inspections by the Labour Inspectorate and Border Guard — how they proceed and how to prepare",
+    "es": "Inspecciones de la Inspección de Trabajo y de la Guardia de Fronteras: cómo se desarrollan y cómo prepararse",
+    "uk": "Перевірки Державної інспекції праці та Прикордонної служби — як проходять і як підготуватися",
+    "ru": "Проверки Государственной инспекции труда и Пограничной службы — как проходят и как подготовиться",
+    "fr": "Contrôles de l'Inspection du travail et des Gardes-frontières — déroulement et préparation"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 15,
+   "urls": {
+    "pl": "artykul-kontrola-pip-2026-cudzoziemcy.html",
+    "en": "en/artykul-kontrola-pip-2026-cudzoziemcy.html",
+    "es": "es/artykul-kontrola-pip-2026-cudzoziemcy.html",
+    "uk": "uk/artykul-kontrola-pip-2026-cudzoziemcy.html",
+    "ru": "ru/artykul-kontrola-pip-2026-cudzoziemcy.html",
+    "fr": "fr/artykul-kontrola-pip-2026-cudzoziemcy.html"
+   },
+   "titles": {
+    "pl": "Kontrola PIP po zmianach w 2026 r. a zatrudnianie cudzoziemców",
+    "en": "Labour Inspectorate (PIP) inspections after the 2026 changes and the employment of foreigners",
+    "es": "La inspección de la PIP tras los cambios de 2026 y la contratación de extranjeros",
+    "uk": "Перевірка PIP після змін у 2026 р. та працевлаштування іноземців",
+    "ru": "Проверка PIP после изменений 2026 г. и трудоустройство иностранцев",
+    "fr": "Le contrôle de l'Inspection du travail (PIP) après les modifications de 2026 et l'emploi des étrangers"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 2,
+   "urls": {
+    "pl": "artykul-pip-kontrola-w-kilku-lokalizacjach.html",
+    "en": "en/artykul-pip-kontrola-w-kilku-lokalizacjach.html",
+    "es": "es/artykul-pip-kontrola-w-kilku-lokalizacjach.html",
+    "uk": "uk/artykul-pip-kontrola-w-kilku-lokalizacjach.html",
+    "ru": "ru/artykul-pip-kontrola-w-kilku-lokalizacjach.html",
+    "fr": "fr/artykul-pip-kontrola-w-kilku-lokalizacjach.html"
+   },
+   "titles": {
+    "pl": "Kontrola PIP w kilku lokalizacjach firmy",
+    "en": "PIP inspection in several company locations",
+    "es": "Inspección PIP en varias ubicaciones de la empresa.",
+    "uk": "Перевірка PIP у кількох локаціях компанії",
+    "ru": "Проверка PIP в нескольких офисах компании",
+    "fr": "Inspection PIP sur plusieurs sites de l'entreprise"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 14,
+   "urls": {
+    "pl": "artykul-pip-kontrola-czasu-pracy-i-wynagrodzen.html",
+    "en": "en/artykul-pip-kontrola-czasu-pracy-i-wynagrodzen.html",
+    "es": "es/artykul-pip-kontrola-czasu-pracy-i-wynagrodzen.html",
+    "uk": "uk/artykul-pip-kontrola-czasu-pracy-i-wynagrodzen.html",
+    "ru": "ru/artykul-pip-kontrola-czasu-pracy-i-wynagrodzen.html",
+    "fr": "fr/artykul-pip-kontrola-czasu-pracy-i-wynagrodzen.html"
+   },
+   "titles": {
+    "pl": "Kontrola czasu pracy i wynagrodzeń",
+    "en": "Control of working time and wages",
+    "es": "Control del tiempo de trabajo y salarios.",
+    "uk": "Контроль робочого часу та заробітної плати",
+    "ru": "Контроль рабочего времени и заработной платы",
+    "fr": "Contrôle du temps de travail et des salaires"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 11,
+   "urls": {
+    "pl": "artykul-pip-kontrola-dokumentacji-pracowniczej.html",
+    "en": "en/artykul-pip-kontrola-dokumentacji-pracowniczej.html",
+    "es": "es/artykul-pip-kontrola-dokumentacji-pracowniczej.html",
+    "uk": "uk/artykul-pip-kontrola-dokumentacji-pracowniczej.html",
+    "ru": "ru/artykul-pip-kontrola-dokumentacji-pracowniczej.html",
+    "fr": "fr/artykul-pip-kontrola-dokumentacji-pracowniczej.html"
+   },
+   "titles": {
+    "pl": "Kontrola dokumentacji pracowniczej",
+    "en": "Inspection of employee documentation",
+    "es": "Inspección de la documentación de los empleados.",
+    "uk": "Перевірка документації працівників",
+    "ru": "Проверка документации сотрудников",
+    "fr": "Inspection de la documentation des employés"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 13,
+   "urls": {
+    "pl": "artykul-pip-legalnosc-zatrudnienia-cudzoziemcow.html",
+    "en": "en/artykul-pip-legalnosc-zatrudnienia-cudzoziemcow.html",
+    "es": "es/artykul-pip-legalnosc-zatrudnienia-cudzoziemcow.html",
+    "uk": "uk/artykul-pip-legalnosc-zatrudnienia-cudzoziemcow.html",
+    "ru": "ru/artykul-pip-legalnosc-zatrudnienia-cudzoziemcow.html",
+    "fr": "fr/artykul-pip-legalnosc-zatrudnienia-cudzoziemcow.html"
+   },
+   "titles": {
+    "pl": "Kontrola legalności zatrudnienia cudzoziemców",
+    "en": "Control of the legality of employment of foreigners",
+    "es": "Control de la legalidad del empleo de extranjeros",
+    "uk": "Контроль законності працевлаштування іноземців",
+    "ru": "Контроль законности трудоустройства иностранцев",
+    "fr": "Contrôle de la légalité de l'emploi des étrangers"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 15,
+   "urls": {
+    "pl": "artykul-pip-minimalna-stawka-godzinowa-zlecenie.html",
+    "en": "en/artykul-pip-minimalna-stawka-godzinowa-zlecenie.html",
+    "es": "es/artykul-pip-minimalna-stawka-godzinowa-zlecenie.html",
+    "uk": "uk/artykul-pip-minimalna-stawka-godzinowa-zlecenie.html",
+    "ru": "ru/artykul-pip-minimalna-stawka-godzinowa-zlecenie.html",
+    "fr": "fr/artykul-pip-minimalna-stawka-godzinowa-zlecenie.html"
+   },
+   "titles": {
+    "pl": "Kontrola minimalnej stawki godzinowej na umowie zlecenia",
+    "en": "Control of the minimum hourly rate in the mandate contract",
+    "es": "Control de la tarifa horaria mínima en el contrato de mandato",
+    "uk": "Контроль мінімальної погодинної ставки в договорі доручення",
+    "ru": "Контроль минимальной почасовой ставки в мандатном договоре",
+    "fr": "Contrôle du taux horaire minimum dans le contrat de mandat"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 10,
+   "urls": {
+    "pl": "artykul-pip-handel-w-niedziele.html",
+    "en": "en/artykul-pip-handel-w-niedziele.html",
+    "es": "es/artykul-pip-handel-w-niedziele.html",
+    "uk": "uk/artykul-pip-handel-w-niedziele.html",
+    "ru": "ru/artykul-pip-handel-w-niedziele.html",
+    "fr": "fr/artykul-pip-handel-w-niedziele.html"
+   },
+   "titles": {
+    "pl": "Kontrola pracy w niedziele w placówkach handlowych",
+    "en": "Work control on Sundays in commercial establishments",
+    "es": "Control de trabajo los domingos en establecimientos comerciales",
+    "uk": "Контроль роботи у неділю в торговельних закладах",
+    "ru": "Контроль работы по воскресеньям в торговых учреждениях",
+    "fr": "Contrôle du travail le dimanche dans les établissements commerciaux"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 9,
+   "urls": {
+    "pl": "artykul-pip-kontrola-zdalna-przebieg.html",
+    "en": "en/artykul-pip-kontrola-zdalna-przebieg.html",
+    "es": "es/artykul-pip-kontrola-zdalna-przebieg.html",
+    "uk": "uk/artykul-pip-kontrola-zdalna-przebieg.html",
+    "ru": "ru/artykul-pip-kontrola-zdalna-przebieg.html",
+    "fr": "fr/artykul-pip-kontrola-zdalna-przebieg.html"
+   },
+   "titles": {
+    "pl": "Kontrola zdalna PIP — jak przebiega i co może inspektor",
+    "en": "PIP remote inspection - how it works and what the inspector can do",
+    "es": "Inspección remota PIP: cómo funciona y qué puede hacer el inspector",
+    "uk": "Дистанційна перевірка PIP - як це працює і що може робити інспектор",
+    "ru": "Удаленная проверка PIP – как это работает и что может сделать инспектор",
+    "fr": "Inspection à distance PIP - comment ça marche et ce que l'inspecteur peut faire"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 12,
+   "urls": {
+    "pl": "artykul-kontrola-zdalna-pip-obowiazki-pracodawcy.html",
+    "en": "en/artykul-kontrola-zdalna-pip-obowiazki-pracodawcy.html",
+    "es": "es/artykul-kontrola-zdalna-pip-obowiazki-pracodawcy.html",
+    "uk": "uk/artykul-kontrola-zdalna-pip-obowiazki-pracodawcy.html",
+    "ru": "ru/artykul-kontrola-zdalna-pip-obowiazki-pracodawcy.html",
+    "fr": "fr/artykul-kontrola-zdalna-pip-obowiazki-pracodawcy.html"
+   },
+   "titles": {
+    "pl": "Kontrola zdalna PIP — obowiązki pracodawcy krok po kroku",
+    "en": "Remote Labour Inspectorate control — employer obligations step by step",
+    "es": "Inspección remota de la Inspección de Trabajo (PIP) — obligaciones del empleador paso a paso",
+    "uk": "Дистанційна перевірка Держінспекції праці (PIP) — обов'язки роботодавця крок за кроком",
+    "ru": "Дистанционная проверка Инспекции труда (PIP) — обязанности работодателя шаг за шагом",
+    "fr": "Contrôle à distance de la PIP — les obligations de l'employeur étape par étape"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 16,
+   "urls": {
+    "pl": "artykul-praca-bez-zezwolenia-cudzoziemiec.html",
+    "en": "en/artykul-praca-bez-zezwolenia-cudzoziemiec.html",
+    "es": "es/artykul-praca-bez-zezwolenia-cudzoziemiec.html",
+    "uk": "uk/artykul-praca-bez-zezwolenia-cudzoziemiec.html",
+    "ru": "ru/artykul-praca-bez-zezwolenia-cudzoziemiec.html",
+    "fr": "fr/artykul-praca-bez-zezwolenia-cudzoziemiec.html"
+   },
+   "titles": {
+    "pl": "Kto może pracować w Polsce bez zezwolenia na pracę",
+    "en": "Who can work in Poland without a work permit",
+    "es": "Quién puede trabajar en Polonia sin permiso de trabajo",
+    "uk": "Хто може працювати в Польщі без дозволу на роботу",
+    "ru": "Кто может работать в Польше без разрешения на работу",
+    "fr": "Qui peut travailler en Pologne sans permis de travail"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 2,
+   "urls": {
+    "pl": "artykul-kto-podlega-kontroli-pip-dane-do-zus.html",
+    "en": "en/artykul-kto-podlega-kontroli-pip-dane-do-zus.html",
+    "es": "es/artykul-kto-podlega-kontroli-pip-dane-do-zus.html",
+    "uk": "uk/artykul-kto-podlega-kontroli-pip-dane-do-zus.html",
+    "ru": "ru/artykul-kto-podlega-kontroli-pip-dane-do-zus.html",
+    "fr": "fr/artykul-kto-podlega-kontroli-pip-dane-do-zus.html"
+   },
+   "titles": {
+    "pl": "Kto podlega kontroli PIP i co z niej trafia do ZUS",
+    "en": "Who is subject to PIP control and what goes to ZUS",
+    "es": "Quién está sujeto al control de PIP y qué va a ZUS",
+    "uk": "Хто підлягає контролю PIP і що йде до ZUS",
+    "ru": "Кто подлежит контролю ПИП и что поступает в ЗУС",
+    "fr": "Qui est soumis au contrôle PIP et qu'est-ce qui revient au ZUS"
+   }
+  },
+  {
+   "section": 1,
+   "category": 8,
+   "photo": 19,
+   "urls": {
+    "pl": "artykul-muzeum-polskich-uchodzcow-valivade-indie.html",
+    "en": "en/artykul-muzeum-polskich-uchodzcow-valivade-indie.html",
+    "es": "es/artykul-muzeum-polskich-uchodzcow-valivade-indie.html",
+    "uk": "uk/artykul-muzeum-polskich-uchodzcow-valivade-indie.html",
+    "ru": "ru/artykul-muzeum-polskich-uchodzcow-valivade-indie.html",
+    "fr": "fr/artykul-muzeum-polskich-uchodzcow-valivade-indie.html"
+   },
+   "titles": {
+    "pl": "Mała Polska w Indiach. W Valivade powstaje muzeum polskich uchodźców",
+    "en": "Little Poland in India. A museum for Polish refugees is being built in Valivade",
+    "es": "La Pequeña Polonia en la India. Se construye un museo de los refugiados polacos en Valivade",
+    "uk": "«Мала Польща» в Індії. У Валіваде будують музей польських біженців",
+    "ru": "«Малая Польша» в Индии. В Валиваде строят музей польских беженцев",
+    "fr": "La Petite Pologne en Inde. Un musée des réfugiés polonais se construit à Valivade"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 22,
+   "urls": {
+    "pl": "artykul-mobilnosc-krotkoterminowa-niebieska-karta-ict.html",
+    "en": "en/artykul-mobilnosc-krotkoterminowa-niebieska-karta-ict.html",
+    "es": "es/artykul-mobilnosc-krotkoterminowa-niebieska-karta-ict.html",
+    "uk": "uk/artykul-mobilnosc-krotkoterminowa-niebieska-karta-ict.html",
+    "ru": "ru/artykul-mobilnosc-krotkoterminowa-niebieska-karta-ict.html",
+    "fr": "fr/artykul-mobilnosc-krotkoterminowa-niebieska-karta-ict.html"
+   },
+   "titles": {
+    "pl": "Mobilność krótkoterminowa — praca w Polsce na statusie z innego państwa UE",
+    "en": "Short-term mobility — working in Poland on a status from another EU country",
+    "es": "Movilidad de corta duración — trabajar en Polonia con un estatus de otro país de la UE",
+    "uk": "Короткострокова мобільність — робота в Польщі на статусі з іншої держави ЄС",
+    "ru": "Краткосрочная мобильность — работа в Польше на статусе из другого государства ЕС",
+    "fr": "Mobilité de courte durée — travailler en Pologne avec un statut d’un autre pays de l’UE"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 14,
+   "urls": {
+    "pl": "artykul-pip-najczestsze-nieprawidlowosci.html",
+    "en": "en/artykul-pip-najczestsze-nieprawidlowosci.html",
+    "es": "es/artykul-pip-najczestsze-nieprawidlowosci.html",
+    "uk": "uk/artykul-pip-najczestsze-nieprawidlowosci.html",
+    "ru": "ru/artykul-pip-najczestsze-nieprawidlowosci.html",
+    "fr": "fr/artykul-pip-najczestsze-nieprawidlowosci.html"
+   },
+   "titles": {
+    "pl": "Najczęstsze nieprawidłowości wykrywane przez PIP",
+    "en": "The most common irregularities detected by the National Labor Inspectorate",
+    "es": "Las irregularidades más comunes detectadas por la Inspección Nacional del Trabajo",
+    "uk": "Найпоширеніші порушення, які виявляє Національна інспекція праці",
+    "ru": "Наиболее распространенные нарушения, выявленные Национальной инспекцией труда",
+    "fr": "Les irrégularités les plus courantes détectées par l'Inspection nationale du travail"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 24,
+   "urls": {
+    "pl": "artykul-brak-wezwania-z-urzedu-karta-pobytu.html",
+    "en": "en/artykul-brak-wezwania-z-urzedu-karta-pobytu.html",
+    "es": "es/artykul-brak-wezwania-z-urzedu-karta-pobytu.html",
+    "uk": "uk/artykul-brak-wezwania-z-urzedu-karta-pobytu.html",
+    "ru": "ru/artykul-brak-wezwania-z-urzedu-karta-pobytu.html",
+    "fr": "fr/artykul-brak-wezwania-z-urzedu-karta-pobytu.html"
+   },
+   "titles": {
+    "pl": "Nie dostałeś wezwania z urzędu? Tak możesz stracić kartę pobytu",
+    "en": "Did you not receive a summons from the office? This is how you can lose your residence card",
+    "es": "¿No recibiste el requerimiento de la administración? Así puedes perder la tarjeta de residencia",
+    "uk": "Не отримали виклику з установи? Так можна втратити карту побиту",
+    "ru": "Не получили вызов из ведомства? Так можно потерять карту побыта",
+    "fr": "Vous n'avez pas reçu de convocation de l'administration ? Voilà comment vous pouvez perdre votre carte de séjour"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 21,
+   "urls": {
+    "pl": "artykul-niekompletny-wniosek-wszczyna-postepowanie.html",
+    "en": "en/artykul-niekompletny-wniosek-wszczyna-postepowanie.html",
+    "es": "es/artykul-niekompletny-wniosek-wszczyna-postepowanie.html",
+    "uk": "uk/artykul-niekompletny-wniosek-wszczyna-postepowanie.html",
+    "ru": "ru/artykul-niekompletny-wniosek-wszczyna-postepowanie.html",
+    "fr": "fr/artykul-niekompletny-wniosek-wszczyna-postepowanie.html"
+   },
+   "titles": {
+    "pl": "Niekompletny wniosek o pobyt czasowy też wszczyna postępowanie",
+    "en": "An incomplete application for temporary residence also initiates proceedings",
+    "es": "Una solicitud incompleta de residencia temporal también inicia trámite",
+    "uk": "Незаповнена заява на тимчасове проживання також відкриває провадження",
+    "ru": "Неполное заявление на временное проживание также возбуждает производство.",
+    "fr": "Une demande de séjour temporaire incomplète ouvre également une procédure"
+   }
+  },
+  {
+   "section": 1,
+   "category": 7,
+   "photo": 4,
+   "urls": {
+    "pl": "artykul-nielegalne-zatrudnienie-a-podatek.html",
+    "en": "en/artykul-nielegalne-zatrudnienie-a-podatek.html",
+    "es": "es/artykul-nielegalne-zatrudnienie-a-podatek.html",
+    "uk": "uk/artykul-nielegalne-zatrudnienie-a-podatek.html",
+    "ru": "ru/artykul-nielegalne-zatrudnienie-a-podatek.html",
+    "fr": "fr/artykul-nielegalne-zatrudnienie-a-podatek.html"
+   },
+   "titles": {
+    "pl": "Nielegalne zatrudnienie a podatek — kto ponosi skutki",
+    "en": "Illegal employment and tax — who bears the consequences",
+    "es": "El empleo ilegal y el impuesto — quién asume las consecuencias",
+    "uk": "Незаконне працевлаштування та податок — хто несе наслідки",
+    "ru": "Незаконное трудоустройство и налог — кто несёт последствия",
+    "fr": "L'emploi illégal et l'impôt — qui en supporte les conséquences"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 13,
+   "urls": {
+    "pl": "artykul-nielegalne-zatrudnienie-kara-sn.html",
+    "en": "en/artykul-nielegalne-zatrudnienie-kara-sn.html",
+    "es": "es/artykul-nielegalne-zatrudnienie-kara-sn.html",
+    "uk": "uk/artykul-nielegalne-zatrudnienie-kara-sn.html",
+    "ru": "ru/artykul-nielegalne-zatrudnienie-kara-sn.html",
+    "fr": "fr/artykul-nielegalne-zatrudnienie-kara-sn.html"
+   },
+   "titles": {
+    "pl": "Nielegalne zatrudnienie. Jaka kara? — wyrok SN (I PKN 558/99)",
+    "en": "Illegal employment. What penalty? — Supreme Court judgment (I PKN 558/99)",
+    "es": "Empleo ilegal. ¿Qué sanción? — sentencia del Tribunal Supremo (I PKN 558/99)",
+    "uk": "Незаконне працевлаштування. Яке покарання? — вирок Верховного Суду (I PKN 558/99)",
+    "ru": "Незаконное трудоустройство. Какое наказание? — решение Верховного Суда (I PKN 558/99)",
+    "fr": "Emploi illégal. Quelle sanction ? — arrêt de la Cour suprême (I PKN 558/99)"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 12,
+   "urls": {
+    "pl": "artykul-nowa-ustawa-powierzanie-pracy-2025.html",
+    "en": "en/artykul-nowa-ustawa-powierzanie-pracy-2025.html",
+    "es": "es/artykul-nowa-ustawa-powierzanie-pracy-2025.html",
+    "uk": "uk/artykul-nowa-ustawa-powierzanie-pracy-2025.html",
+    "ru": "ru/artykul-nowa-ustawa-powierzanie-pracy-2025.html",
+    "fr": "fr/artykul-nowa-ustawa-powierzanie-pracy-2025.html"
+   },
+   "titles": {
+    "pl": "Nowa ustawa o powierzaniu pracy cudzoziemcom — co zmieniło się od 1 czerwca 2025 r.",
+    "en": "The new act on entrusting work to foreigners — what changed on 1 June 2025",
+    "es": "La nueva ley sobre la encomienda de trabajo a extranjeros: qué cambió el 1 de junio de 2025",
+    "uk": "Новий закон про доручення роботи іноземцям — що змінилося з 1 червня 2025 р.",
+    "ru": "Новый закон о поручении работы иностранцам — что изменилось с 1 июня 2025 г.",
+    "fr": "La nouvelle loi sur la mise au travail des étrangers — ce qui a changé le 1er juin 2025"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 10,
+   "urls": {
+    "pl": "artykul-pip-nowe-kary-60000-zl.html",
+    "en": "en/artykul-pip-nowe-kary-60000-zl.html",
+    "es": "es/artykul-pip-nowe-kary-60000-zl.html",
+    "uk": "uk/artykul-pip-nowe-kary-60000-zl.html",
+    "ru": "ru/artykul-pip-nowe-kary-60000-zl.html",
+    "fr": "fr/artykul-pip-nowe-kary-60000-zl.html"
+   },
+   "titles": {
+    "pl": "Nowe kary za naruszenia prawa pracy — nawet do 60 000 zł",
+    "en": "New penalties for violations of labor law - up to PLN 60,000",
+    "es": "Nuevas sanciones por violaciones de la legislación laboral: hasta 60.000 PLN",
+    "uk": "Нові штрафи за порушення трудового законодавства – до 60 тис. злотих",
+    "ru": "Новые штрафы за нарушения трудового законодательства – до 60 000 злотых",
+    "fr": "Nouvelles sanctions pour violations du droit du travail - jusqu'à 60 000 PLN"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 9,
+   "urls": {
+    "pl": "artykul-pip-nowe-uprawnienia-8-lipca-2026.html",
+    "en": "en/artykul-pip-nowe-uprawnienia-8-lipca-2026.html",
+    "es": "es/artykul-pip-nowe-uprawnienia-8-lipca-2026.html",
+    "uk": "uk/artykul-pip-nowe-uprawnienia-8-lipca-2026.html",
+    "ru": "ru/artykul-pip-nowe-uprawnienia-8-lipca-2026.html",
+    "fr": "fr/artykul-pip-nowe-uprawnienia-8-lipca-2026.html"
+   },
+   "titles": {
+    "pl": "Nowe uprawnienia PIP od 8 lipca 2026 r. — co realnie się zmieniło",
+    "en": "New PIP rights from July 8, 2026 - what has actually changed",
+    "es": "Nuevos derechos PIP a partir del 8 de julio de 2026: lo que realmente ha cambiado",
+    "uk": "Нові PIP-права з 8 липня 2026 року – що насправді змінилося",
+    "ru": "Новые права PIP с 8 июля 2026 года – что на самом деле изменилось",
+    "fr": "Nouveaux droits PIP à partir du 8 juillet 2026 - ce qui a réellement changé"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 16,
+   "urls": {
+    "pl": "artykul-obowiazek-umowy-i-sankcje-2026.html",
+    "en": "en/artykul-obowiazek-umowy-i-sankcje-2026.html",
+    "es": "es/artykul-obowiazek-umowy-i-sankcje-2026.html",
+    "uk": "uk/artykul-obowiazek-umowy-i-sankcje-2026.html",
+    "ru": "ru/artykul-obowiazek-umowy-i-sankcje-2026.html",
+    "fr": "fr/artykul-obowiazek-umowy-i-sankcje-2026.html"
+   },
+   "titles": {
+    "pl": "Obowiązek przekazania umowy i kary za nielegalne zatrudnienie cudzoziemca w 2026 r.",
+    "en": "Obligation to submit the contract and penalties for illegal employment of a foreigner in 2026",
+    "es": "Obligación de presentar el contrato y sanciones por empleo ilegal de un extranjero en 2026",
+    "uk": "Обов'язок передати договір і покарання за незаконне працевлаштування іноземця у 2026 р.",
+    "ru": "Обязанность передать договор и наказания за незаконное трудоустройство иностранца в 2026 г.",
+    "fr": "Obligation de transmettre le contrat et sanctions pour l'emploi illégal d'un étranger en 2026"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 14,
+   "urls": {
+    "pl": "artykul-pip-obowiazki-pracodawcy-kontrola.html",
+    "en": "en/artykul-pip-obowiazki-pracodawcy-kontrola.html",
+    "es": "es/artykul-pip-obowiazki-pracodawcy-kontrola.html",
+    "uk": "uk/artykul-pip-obowiazki-pracodawcy-kontrola.html",
+    "ru": "ru/artykul-pip-obowiazki-pracodawcy-kontrola.html",
+    "fr": "fr/artykul-pip-obowiazki-pracodawcy-kontrola.html"
+   },
+   "titles": {
+    "pl": "Obowiązki pracodawcy podczas tradycyjnej kontroli PIP",
+    "en": "Employer's obligations during a traditional PIP inspection",
+    "es": "Obligaciones del empleador durante una inspección PIP tradicional",
+    "uk": "Обов'язки роботодавця під час традиційної перевірки PIP",
+    "ru": "Обязанности работодателя во время традиционной проверки ПГИ",
+    "fr": "Obligations de l'employeur lors d'une inspection PIP traditionnelle"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 15,
+   "urls": {
+    "pl": "artykul-pip-ochrona-tozsamosci-pracownika.html",
+    "en": "en/artykul-pip-ochrona-tozsamosci-pracownika.html",
+    "es": "es/artykul-pip-ochrona-tozsamosci-pracownika.html",
+    "uk": "uk/artykul-pip-ochrona-tozsamosci-pracownika.html",
+    "ru": "ru/artykul-pip-ochrona-tozsamosci-pracownika.html",
+    "fr": "fr/artykul-pip-ochrona-tozsamosci-pracownika.html"
+   },
+   "titles": {
+    "pl": "Ochrona tożsamości pracownika podczas kontroli PIP",
+    "en": "Protection of employee's identity during PIP inspection",
+    "es": "Protección de la identidad del empleado durante la inspección PIP",
+    "uk": "Захист особистості працівника під час перевірки PIP",
+    "ru": "Защита личности сотрудника во время проверки ПИП",
+    "fr": "Protection de l'identité des employés lors de l'inspection PIP"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 22,
+   "urls": {
+    "pl": "artykul-art55-odejscie-odszkodowanie.html",
+    "en": "en/artykul-art55-odejscie-odszkodowanie.html",
+    "es": "es/artykul-art55-odejscie-odszkodowanie.html",
+    "uk": "uk/artykul-art55-odejscie-odszkodowanie.html",
+    "ru": "ru/artykul-art55-odejscie-odszkodowanie.html",
+    "fr": "fr/artykul-art55-odejscie-odszkodowanie.html"
+   },
+   "titles": {
+    "pl": "Odejście z pracy z dnia na dzień — kiedy pracownik może dostać odszkodowanie?",
+    "en": "Leaving a job overnight — when can an employee receive compensation?",
+    "es": "Dejar el trabajo de un día para otro: ¿cuándo puede el trabajador obtener una indemnización?",
+    "uk": "Звільнення з роботи з дня на день — коли працівник може отримати компенсацію?",
+    "ru": "Уход с работы в один день — когда работник может получить компенсацию?",
+    "fr": "Quitter son emploi du jour au lendemain — quand le salarié peut-il obtenir une indemnité ?"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 24,
+   "urls": {
+    "pl": "artykul-odpowiedzialnosc-karna-nielegalna-praca.html",
+    "en": "en/artykul-odpowiedzialnosc-karna-nielegalna-praca.html",
+    "es": "es/artykul-odpowiedzialnosc-karna-nielegalna-praca.html",
+    "uk": "uk/artykul-odpowiedzialnosc-karna-nielegalna-praca.html",
+    "ru": "ru/artykul-odpowiedzialnosc-karna-nielegalna-praca.html",
+    "fr": "fr/artykul-odpowiedzialnosc-karna-nielegalna-praca.html"
+   },
+   "titles": {
+    "pl": "Odpowiedzialność za nielegalną pracę cudzoziemca — wykroczenie czy przestępstwo",
+    "en": "Liability for the illegal work of a foreigner — offence or crime",
+    "es": "Responsabilidad por el trabajo ilegal de un extranjero — ¿falta administrativa o delito?",
+    "uk": "Відповідальність за незаконну роботу іноземця — правопорушення чи злочин",
+    "ru": "Ответственность за незаконную работу иностранца — правонарушение или преступление",
+    "fr": "Responsabilité pour le travail illégal d'un étranger — contravention ou délit"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 13,
+   "urls": {
+    "pl": "artykul-odwolanie-od-decyzji-pip-stosunek-pracy.html",
+    "en": "en/artykul-odwolanie-od-decyzji-pip-stosunek-pracy.html",
+    "es": "es/artykul-odwolanie-od-decyzji-pip-stosunek-pracy.html",
+    "uk": "uk/artykul-odwolanie-od-decyzji-pip-stosunek-pracy.html",
+    "ru": "ru/artykul-odwolanie-od-decyzji-pip-stosunek-pracy.html",
+    "fr": "fr/artykul-odwolanie-od-decyzji-pip-stosunek-pracy.html"
+   },
+   "titles": {
+    "pl": "Odwołanie od decyzji PIP stwierdzającej stosunek pracy — termin i tryb",
+    "en": "Appeal against the decision of the National Labor Inspectorate confirming the employment relationship - deadline and procedure",
+    "es": "Recurso contra la decisión de la Inspección Nacional del Trabajo que confirma la relación laboral - plazo y procedimiento",
+    "uk": "Оскарження рішення Держпраці про підтвердження трудових відносин - строк і порядок",
+    "ru": "Обжалование решения Национальной инспекции труда о подтверждении трудовых отношений – сроки и порядок",
+    "fr": "Recours contre la décision de l'Inspection nationale du travail confirmant la relation de travail - délai et procédure"
+   }
+  },
+  {
+   "section": 0,
+   "category": 7,
+   "photo": 4,
+   "urls": {
+    "pl": "artykul-oplata-skarbowa-cudzoziemiec-pelnomocnictwo.html",
+    "en": "en/artykul-oplata-skarbowa-cudzoziemiec-pelnomocnictwo.html",
+    "es": "es/artykul-oplata-skarbowa-cudzoziemiec-pelnomocnictwo.html",
+    "uk": "uk/artykul-oplata-skarbowa-cudzoziemiec-pelnomocnictwo.html",
+    "ru": "ru/artykul-oplata-skarbowa-cudzoziemiec-pelnomocnictwo.html",
+    "fr": "fr/artykul-oplata-skarbowa-cudzoziemiec-pelnomocnictwo.html"
+   },
+   "titles": {
+    "pl": "Opłata skarbowa w sprawach cudzoziemców — stawki, pełnomocnictwo i zwolnienia",
+    "en": "Stamp duty for foreigners - rates, power of attorney and exemptions",
+    "es": "Impuesto de timbre para extranjeros: tasas, poderes y exenciones",
+    "uk": "Гербовий збір для іноземців - ставки, довіреності та звільнення",
+    "ru": "Гербовый сбор для иностранцев – ставки, доверенности и льготы",
+    "fr": "Droit de timbre pour les étrangers - tarifs, procuration et exonérations"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 12,
+   "urls": {
+    "pl": "artykul-mniej-wiz-pracowniczych-dane-mswia-2026.html",
+    "en": "en/artykul-mniej-wiz-pracowniczych-dane-mswia-2026.html",
+    "es": "es/artykul-mniej-wiz-pracowniczych-dane-mswia-2026.html",
+    "uk": "uk/artykul-mniej-wiz-pracowniczych-dane-mswia-2026.html",
+    "ru": "ru/artykul-mniej-wiz-pracowniczych-dane-mswia-2026.html",
+    "fr": "fr/artykul-mniej-wiz-pracowniczych-dane-mswia-2026.html"
+   },
+   "titles": {
+    "pl": "Osiem razy mniej wiz pracowniczych: co dane MSWiA znaczą dla cudzoziemca i pracodawcy",
+    "en": "Eight times fewer work visas: what the MSWiA figures mean for foreigners and employers",
+    "es": "Ocho veces menos visados de trabajo: qué significan los datos del MSWiA para extranjeros y empleadores",
+    "uk": "Увосьмеро менше робочих віз: що дані MSWiA означають для іноземця та роботодавця",
+    "ru": "В восемь раз меньше рабочих виз: что данные MSWiA значат для иностранца и работодателя",
+    "fr": "Huit fois moins de visas de travail : ce que les données du MSWiA signifient pour les étrangers et les employeurs"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 10,
+   "urls": {
+    "pl": "artykul-oswiadczenie-o-powierzeniu-pracy-2026.html",
+    "en": "en/artykul-oswiadczenie-o-powierzeniu-pracy-2026.html",
+    "es": "es/artykul-oswiadczenie-o-powierzeniu-pracy-2026.html",
+    "uk": "uk/artykul-oswiadczenie-o-powierzeniu-pracy-2026.html",
+    "ru": "ru/artykul-oswiadczenie-o-powierzeniu-pracy-2026.html",
+    "fr": "fr/artykul-oswiadczenie-o-powierzeniu-pracy-2026.html"
+   },
+   "titles": {
+    "pl": "Oświadczenie o powierzeniu pracy cudzoziemcowi 2026 — kto, gdzie, ile i jak",
+    "en": "Declaration on entrusting work to a foreigner 2026 — who, where, how much and how",
+    "es": "Declaración de encomienda de trabajo a un extranjero 2026: quién, dónde, cuánto y cómo",
+    "uk": "Заява про доручення роботи іноземцю 2026 — хто, де, скільки і як",
+    "ru": "Заявление о поручении работы иностранцу 2026 — кто, где, сколько и как",
+    "fr": "Déclaration de confiage de travail à un étranger 2026 — qui, où, combien et comment"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 9,
+   "urls": {
+    "pl": "artykul-polecenie-inspektora-pracy-umowa-cywilnoprawna.html",
+    "en": "en/artykul-polecenie-inspektora-pracy-umowa-cywilnoprawna.html",
+    "es": "es/artykul-polecenie-inspektora-pracy-umowa-cywilnoprawna.html",
+    "uk": "uk/artykul-polecenie-inspektora-pracy-umowa-cywilnoprawna.html",
+    "ru": "ru/artykul-polecenie-inspektora-pracy-umowa-cywilnoprawna.html",
+    "fr": "fr/artykul-polecenie-inspektora-pracy-umowa-cywilnoprawna.html"
+   },
+   "titles": {
+    "pl": "Polecenie usunięcia naruszeń — etap, na którym sprawa jeszcze się nie przesądziła",
+    "en": "Order to remove the violations - a stage at which the matter has not yet been decided",
+    "es": "Orden de eliminación de las violaciones: una etapa en la que el asunto aún no se ha decidido",
+    "uk": "Order to remove the violations - a stage at which the matter has not yet been decided",
+    "ru": "Приказ об устранении нарушений – стадия, на которой дело еще не решено",
+    "fr": "Ordonnance de suppression des violations - un stade où l'affaire n'est pas encore tranchée"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 14,
+   "urls": {
+    "pl": "artykul-ponad-50-dni-wolnego-forma-zatrudnienia.html",
+    "en": "en/artykul-ponad-50-dni-wolnego-forma-zatrudnienia.html",
+    "es": "es/artykul-ponad-50-dni-wolnego-forma-zatrudnienia.html",
+    "uk": "uk/artykul-ponad-50-dni-wolnego-forma-zatrudnienia.html",
+    "ru": "ru/artykul-ponad-50-dni-wolnego-forma-zatrudnienia.html",
+    "fr": "fr/artykul-ponad-50-dni-wolnego-forma-zatrudnienia.html"
+   },
+   "titles": {
+    "pl": "Ponad 50 dni wolnego. Tyle możesz nie pracować",
+    "en": "More than 50 days off. That is how long you may stay away from work",
+    "es": "Más de 50 días libres. Ese es el tiempo que puede no trabajar",
+    "uk": "Понад 50 днів вихідних. Стільки можна не працювати",
+    "ru": "Более 50 дней отдыха. Столько можно не работать",
+    "fr": "Plus de 50 jours de congé. Voilà combien vous pouvez ne pas travailler"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 16,
+   "urls": {
+    "pl": "artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "en": "en/artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "es": "es/trabajo-legal-polonia-colombianos.html",
+    "uk": "uk/artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "ru": "ru/artykul-praca-na-wizie-ruch-bezwizowy.html",
+    "fr": "fr/artykul-praca-na-wizie-ruch-bezwizowy.html"
+   },
+   "titles": {
+    "pl": "Praca na wizie i w ruchu bezwizowym — kiedy jest legalna",
+    "en": "Work on a visa and under visa-free travel — when it is legal",
+    "es": "Trabajar legalmente en Polonia siendo colombiano : lo que exige la ley",
+    "uk": "Праця на візі та в безвізовому режимі — коли вона законна",
+    "ru": "Работа по визе и в безвизовом режиме — когда она законна",
+    "fr": "Travailler avec un visa ou en exemption de visa — quand est-ce légal"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 15,
+   "urls": {
+    "pl": "artykul-pracodawca-nie-oddaje-dokumentow.html",
+    "en": "en/artykul-pracodawca-nie-oddaje-dokumentow.html",
+    "es": "es/artykul-pracodawca-nie-oddaje-dokumentow.html",
+    "uk": "uk/artykul-pracodawca-nie-oddaje-dokumentow.html",
+    "ru": "ru/artykul-pracodawca-nie-oddaje-dokumentow.html",
+    "fr": "fr/artykul-pracodawca-nie-oddaje-dokumentow.html"
+   },
+   "titles": {
+    "pl": "Pracodawca nie oddaje dokumentów do karty pobytu? Sprawdź, co robić",
+    "en": "The employer will not return your residence card documents? Here is what to do",
+    "es": "¿El empleador no devuelve los documentos de la tarjeta de residencia? Vea qué hacer",
+    "uk": "Роботодавець не віддає документи для карти побиту? Дізнайтеся, що робити",
+    "ru": "Работодатель не отдаёт документы для карты побыта? Узнайте, что делать",
+    "fr": "L'employeur ne rend pas vos documents de carte de séjour ? Voici quoi faire"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 2,
+   "urls": {
+    "pl": "artykul-pracownik-delegowany-z-ue-skladki-polska.html",
+    "en": "en/artykul-pracownik-delegowany-z-ue-skladki-polska.html",
+    "es": "es/artykul-pracownik-delegowany-z-ue-skladki-polska.html",
+    "uk": "uk/artykul-pracownik-delegowany-z-ue-skladki-polska.html",
+    "ru": "ru/artykul-pracownik-delegowany-z-ue-skladki-polska.html",
+    "fr": "fr/artykul-pracownik-delegowany-z-ue-skladki-polska.html"
+   },
+   "titles": {
+    "pl": "Pracownik delegowany z UE do Polski — gdzie płaci się składki",
+    "en": "Worker posted from the EU to Poland — where contributions are paid",
+    "es": "Trabajador desplazado de la UE a Polonia — dónde se pagan las cotizaciones",
+    "uk": "Працівник, відряджений з ЄС до Польщі — де сплачуються внески",
+    "ru": "Работник, командированный из ЕС в Польшу — где уплачиваются взносы",
+    "fr": "Travailleur détaché de l'UE vers la Pologne — où sont payées les cotisations"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 7,
+   "urls": {
+    "pl": "artykul-mos-profil-zaufany.html",
+    "en": "en/artykul-mos-profil-zaufany.html",
+    "es": "es/artykul-mos-profil-zaufany.html",
+    "uk": "uk/artykul-mos-profil-zaufany.html",
+    "ru": "ru/artykul-mos-profil-zaufany.html",
+    "fr": "fr/artykul-mos-profil-zaufany.html"
+   },
+   "titles": {
+    "pl": "Profil zaufany dla cudzoziemca — jak go założyć, żeby złożyć wniosek w MOS",
+    "en": "Trusted Profile for foreigners — how to set it up in order to file an application in MOS",
+    "es": "Perfil de confianza para extranjeros — cómo crearlo para presentar la solicitud en MOS",
+    "uk": "Довірений профіль для іноземця — як його створити, щоб подати заяву в MOS",
+    "ru": "Доверенный профиль для иностранца — как его создать, чтобы подать заявление в MOS",
+    "fr": "Le profil de confiance pour l'étranger — comment le créer pour déposer une demande dans MOS"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 13,
+   "urls": {
+    "pl": "artykul-pip-program-dzialania-2026.html",
+    "en": "en/artykul-pip-program-dzialania-2026.html",
+    "es": "es/artykul-pip-program-dzialania-2026.html",
+    "uk": "uk/artykul-pip-program-dzialania-2026.html",
+    "ru": "ru/artykul-pip-program-dzialania-2026.html",
+    "fr": "fr/artykul-pip-program-dzialania-2026.html"
+   },
+   "titles": {
+    "pl": "Program działania PIP na 2026 r. — czego mogą spodziewać się pracodawcy",
+    "en": "PIP action program for 2026 - what employers can expect",
+    "es": "Programa de acción PIP para 2026: lo que los empleadores pueden esperar",
+    "uk": "Програма дій ПІП на 2026 рік – чого чекати роботодавцям",
+    "ru": "Программа действий PIP на 2026 год – чего ожидать работодателям",
+    "fr": "Programme d'action PIP pour 2026 : à quoi peuvent s'attendre les employeurs"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 12,
+   "urls": {
+    "pl": "artykul-pip-protokol-kontroli-zastrzezenia.html",
+    "en": "en/artykul-pip-protokol-kontroli-zastrzezenia.html",
+    "es": "es/artykul-pip-protokol-kontroli-zastrzezenia.html",
+    "uk": "uk/artykul-pip-protokol-kontroli-zastrzezenia.html",
+    "ru": "ru/artykul-pip-protokol-kontroli-zastrzezenia.html",
+    "fr": "fr/artykul-pip-protokol-kontroli-zastrzezenia.html"
+   },
+   "titles": {
+    "pl": "Protokół kontroli PIP — podpisywanie, zastrzeżenia i terminy",
+    "en": "PIP inspection protocol - signing, reservations and deadlines",
+    "es": "Protocolo de inspección PIP: firma, reservas y plazos",
+    "uk": "Протокол перевірки ПІП - підписання, застереження та терміни",
+    "ru": "Протокол проверки PIP – подписание, оговорки и сроки",
+    "fr": "Protocole d'inspection PIP - signature, réservations et délais"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 22,
+   "urls": {
+    "pl": "artykul-przedluzenie-zezwolenia-na-prace.html",
+    "en": "en/artykul-przedluzenie-zezwolenia-na-prace.html",
+    "es": "es/artykul-przedluzenie-zezwolenia-na-prace.html",
+    "uk": "uk/artykul-przedluzenie-zezwolenia-na-prace.html",
+    "ru": "ru/artykul-przedluzenie-zezwolenia-na-prace.html",
+    "fr": "fr/artykul-przedluzenie-zezwolenia-na-prace.html"
+   },
+   "titles": {
+    "pl": "Przedłużenie zezwolenia na pracę cudzoziemca — terminy i ciągłość legalnej pracy",
+    "en": "Extending a foreigner's work permit — deadlines and continuity of legal work",
+    "es": "Prórroga del permiso de trabajo de un extranjero — plazos y continuidad del trabajo legal",
+    "uk": "Продовження дозволу на роботу іноземця — строки та безперервність легальної праці",
+    "ru": "Продление разрешения на работу иностранца — сроки и непрерывность легальной работы",
+    "fr": "Prolongation du permis de travail d'un étranger — délais et continuité du travail légal"
+   }
+  },
+  {
+   "section": 1,
+   "category": 7,
+   "photo": 4,
+   "urls": {
+    "pl": "artykul-rezydencja-podatkowa-cudzoziemca.html",
+    "en": "en/artykul-rezydencja-podatkowa-cudzoziemca.html",
+    "es": "es/artykul-rezydencja-podatkowa-cudzoziemca.html",
+    "uk": "uk/artykul-rezydencja-podatkowa-cudzoziemca.html",
+    "ru": "ru/artykul-rezydencja-podatkowa-cudzoziemca.html",
+    "fr": "fr/artykul-rezydencja-podatkowa-cudzoziemca.html"
+   },
+   "titles": {
+    "pl": "Rezydencja podatkowa cudzoziemca w Polsce — reguła 183 dni i ośrodek interesów życiowych",
+    "en": "Tax residence of a foreigner in Poland — the 183-day rule and the centre of vital interests",
+    "es": "Residencia fiscal del extranjero en Polonia: la regla de los 183 días y el centro de intereses vitales",
+    "uk": "Податкова резидентність іноземця в Польщі — правило 183 днів і центр життєвих інтересів",
+    "ru": "Налоговое резидентство иностранца в Польше — правило 183 дней и центр жизненных интересов",
+    "fr": "Résidence fiscale de l'étranger en Pologne — la règle des 183 jours et le centre des intérêts vitaux"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 24,
+   "urls": {
+    "pl": "artykul-rodzaje-zezwolen-na-prace-2026.html",
+    "en": "en/work-permit-poland.html",
+    "es": "es/artykul-rodzaje-zezwolen-na-prace-2026.html",
+    "uk": "uk/artykul-rodzaje-zezwolen-na-prace-2026.html",
+    "ru": "ru/artykul-rodzaje-zezwolen-na-prace-2026.html",
+    "fr": "fr/artykul-rodzaje-zezwolen-na-prace-2026.html"
+   },
+   "titles": {
+    "pl": "Rodzaje zezwoleń na pracę cudzoziemca w 2026 r. — nowe nazwy zamiast typów A–E",
+    "en": "Working legally in Poland",
+    "es": "Tipos de permiso de trabajo para extranjeros en 2026: nuevos nombres en lugar de los tipos A–E",
+    "uk": "Види дозволів на роботу для іноземця у 2026 р. — нові назви замість типів A–E",
+    "ru": "Виды разрешений на работу для иностранца в 2026 г. — новые названия вместо типов A–E",
+    "fr": "Types d'autorisations de travail pour étrangers en 2026 — de nouveaux noms à la place des types A–E"
+   }
+  },
+  {
+   "section": 0,
+   "category": 7,
+   "photo": 10,
+   "urls": {
+    "pl": "artykul-rozliczenie-pit-cudzoziemca-kadry.html",
+    "en": "en/artykul-rozliczenie-pit-cudzoziemca-kadry.html",
+    "es": "es/artykul-rozliczenie-pit-cudzoziemca-kadry.html",
+    "uk": "uk/artykul-rozliczenie-pit-cudzoziemca-kadry.html",
+    "ru": "ru/artykul-rozliczenie-pit-cudzoziemca-kadry.html",
+    "fr": "fr/artykul-rozliczenie-pit-cudzoziemca-kadry.html"
+   },
+   "titles": {
+    "pl": "Rozliczenie PIT cudzoziemca — obowiązki płatnika, PIT-11 i terminy",
+    "en": "Settling a foreigner's PIT — payer's obligations, PIT-11 and deadlines",
+    "es": "Liquidación del PIT del extranjero: obligaciones del pagador, PIT-11 y plazos",
+    "uk": "Розрахунок PIT іноземця — обов'язки платника, PIT-11 і строки",
+    "ru": "Расчёт PIT иностранца — обязанности плательщика, PIT-11 и сроки",
+    "fr": "Déclaration du PIT de l'étranger — obligations du payeur, PIT-11 et délais"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 21,
+   "urls": {
+    "pl": "artykul-rownowaga-plci-spolki-publiczne.html",
+    "en": "en/artykul-rownowaga-plci-spolki-publiczne.html",
+    "es": "es/artykul-rownowaga-plci-spolki-publiczne.html",
+    "uk": "uk/artykul-rownowaga-plci-spolki-publiczne.html",
+    "ru": "ru/artykul-rownowaga-plci-spolki-publiczne.html",
+    "fr": "fr/artykul-rownowaga-plci-spolki-publiczne.html"
+   },
+   "titles": {
+    "pl": "Równowaga płci w organach spółek publicznych — co przewiduje rządowy projekt ustawy?",
+    "en": "Gender balance on the boards of public companies — what does the government bill provide?",
+    "es": "Equilibrio de género en los órganos de las sociedades cotizadas: ¿qué prevé el proyecto de ley del Gobierno?",
+    "uk": "Гендерний баланс в органах публічних компаній — що передбачає урядовий законопроєкт?",
+    "ru": "Гендерный баланс в органах публичных компаний — что предусматривает правительственный законопроект?",
+    "fr": "Équilibre entre les femmes et les hommes dans les organes des sociétés cotées — que prévoit le projet de loi du gouvernement ?"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 14,
+   "urls": {
+    "pl": "artykul-pip-skarga-pracownika-anonimowosc.html",
+    "en": "en/artykul-pip-skarga-pracownika-anonimowosc.html",
+    "es": "es/artykul-pip-skarga-pracownika-anonimowosc.html",
+    "uk": "uk/artykul-pip-skarga-pracownika-anonimowosc.html",
+    "ru": "ru/artykul-pip-skarga-pracownika-anonimowosc.html",
+    "fr": "fr/artykul-pip-skarga-pracownika-anonimowosc.html"
+   },
+   "titles": {
+    "pl": "Skarga pracownika do PIP — czy pracodawca pozna jej autora?",
+    "en": "An employee's complaint to the National Labor Inspectorate - will the employer know its author?",
+    "es": "La denuncia de un empleado ante la Inspección Nacional del Trabajo: ¿conocerá el empleador su autor?",
+    "uk": "Скарга працівника до Нацпраці – чи дізнається роботодавець її автора?",
+    "ru": "Жалоба работника в Национальную инспекцию труда – узнает ли работодатель ее автора?",
+    "fr": "Plainte d'un salarié auprès de l'Inspection nationale du travail : l'employeur en connaîtra-t-il l'auteur ?"
+   }
+  },
+  {
+   "section": 1,
+   "category": 6,
+   "photo": 17,
+   "urls": {
+    "pl": "artykul-skladka-zdrowotna-cudzoziemca-nfz.html",
+    "en": "en/artykul-skladka-zdrowotna-cudzoziemca-nfz.html",
+    "es": "es/artykul-skladka-zdrowotna-cudzoziemca-nfz.html",
+    "uk": "uk/artykul-skladka-zdrowotna-cudzoziemca-nfz.html",
+    "ru": "ru/artykul-skladka-zdrowotna-cudzoziemca-nfz.html",
+    "fr": "fr/artykul-skladka-zdrowotna-cudzoziemca-nfz.html"
+   },
+   "titles": {
+    "pl": "Składka zdrowotna cudzoziemca — 9%, NFZ i zgłoszenie do ZUS",
+    "en": "A foreigner's health contribution — 9%, the NFZ and registration with ZUS",
+    "es": "La cotización sanitaria del extranjero: 9%, el NFZ y el alta en la ZUS",
+    "uk": "Медичний внесок іноземця — 9%, NFZ та реєстрація в ZUS",
+    "ru": "Медицинский взнос иностранца — 9%, NFZ и регистрация в ZUS",
+    "fr": "La cotisation santé de l'étranger — 9 %, le NFZ et la déclaration à la ZUS"
+   }
+  },
+  {
+   "section": 1,
+   "category": 6,
+   "photo": 18,
+   "urls": {
+    "pl": "artykul-zus-obywatel-ukrainy-polska-ukraina.html",
+    "en": "en/artykul-zus-obywatel-ukrainy-polska-ukraina.html",
+    "es": "es/artykul-zus-obywatel-ukrainy-polska-ukraina.html",
+    "uk": "uk/artykul-zus-obywatel-ukrainy-polska-ukraina.html",
+    "ru": "ru/artykul-zus-obywatel-ukrainy-polska-ukraina.html",
+    "fr": "fr/artykul-zus-obywatel-ukrainy-polska-ukraina.html"
+   },
+   "titles": {
+    "pl": "Składki ZUS obywatela Ukrainy i umowa Polska–Ukraina",
+    "en": "ZUS contributions for a Ukrainian citizen and the Poland–Ukraine agreement",
+    "es": "Cotizaciones a la ZUS de un ciudadano ucraniano y el convenio Polonia-Ucrania",
+    "uk": "Внески ZUS громадянина України та угода Польща–Україна",
+    "ru": "Взносы ZUS гражданина Украины и соглашение Польша–Украина",
+    "fr": "Cotisations ZUS d'un citoyen ukrainien et la convention Pologne-Ukraine"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 13,
+   "urls": {
+    "pl": "artykul-swobodny-dostep-do-rynku-pracy.html",
+    "en": "en/artykul-swobodny-dostep-do-rynku-pracy.html",
+    "es": "es/artykul-swobodny-dostep-do-rynku-pracy.html",
+    "uk": "uk/artykul-swobodny-dostep-do-rynku-pracy.html",
+    "ru": "ru/artykul-swobodny-dostep-do-rynku-pracy.html",
+    "fr": "fr/artykul-swobodny-dostep-do-rynku-pracy.html"
+   },
+   "titles": {
+    "pl": "Swobodny dostęp do rynku pracy — kto może pracować bez zezwolenia",
+    "en": "Free access to the labour market — who may work without a permit",
+    "es": "Acceso libre al mercado laboral: quién puede trabajar sin permiso",
+    "uk": "Вільний доступ до ринку праці — хто може працювати без дозволу",
+    "ru": "Свободный доступ к рынку труда — кто может работать без разрешения",
+    "fr": "Libre accès au marché du travail — qui peut travailler sans permis"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 22,
+   "urls": {
+    "pl": "artykul-wsa-termin-14-dni-pomoc-integracyjna-uchodzcy.html",
+    "en": "en/artykul-wsa-termin-14-dni-pomoc-integracyjna-uchodzcy.html",
+    "es": "es/artykul-wsa-termin-14-dni-pomoc-integracyjna-uchodzcy.html",
+    "uk": "uk/artykul-wsa-termin-14-dni-pomoc-integracyjna-uchodzcy.html",
+    "ru": "ru/artykul-wsa-termin-14-dni-pomoc-integracyjna-uchodzcy.html",
+    "fr": "fr/artykul-wsa-termin-14-dni-pomoc-integracyjna-uchodzcy.html"
+   },
+   "titles": {
+    "pl": "Termin 14 dni na wniosek uchodźcy o pomoc integracyjną — wyrok WSA (I SA/Wa 1092/06)",
+    "en": "The 14-day time limit for a refugee’s application for integration assistance — judgment of the Provincial Administrative Court (I SA/Wa 1092/06)",
+    "es": "El plazo de 14 días para la solicitud de ayuda de integración del refugiado — sentencia del Tribunal Administrativo de Voivodato (I SA/Wa 1092/06)",
+    "uk": "14-денний строк на заяву біженця про інтеграційну допомогу — рішення ВАС (I SA/Wa 1092/06)",
+    "ru": "14-дневный срок на заявление беженца об интеграционной помощи — решение ВАС (I SA/Wa 1092/06)",
+    "fr": "Le délai de 14 jours pour la demande d’aide à l’intégration d’un réfugié — arrêt du Tribunal administratif de voïvodie (I SA/Wa 1092/06)"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 12,
+   "urls": {
+    "pl": "artykul-transmisja-online-kontrola-pip.html",
+    "en": "en/artykul-transmisja-online-kontrola-pip.html",
+    "es": "es/artykul-transmisja-online-kontrola-pip.html",
+    "uk": "uk/artykul-transmisja-online-kontrola-pip.html",
+    "ru": "ru/artykul-transmisja-online-kontrola-pip.html",
+    "fr": "fr/artykul-transmisja-online-kontrola-pip.html"
+   },
+   "titles": {
+    "pl": "Transmisja online podczas kontroli PIP — kiedy inspektor może jej zażądać",
+    "en": "Online broadcast during the National Labor Inspectorate inspection - when the inspector may request it",
+    "es": "Transmisión online durante la inspección de la Inspección Nacional del Trabajo - cuando el inspector podrá solicitarlo",
+    "uk": "Онлайн-трансляція під час перевірки Держпраці – коли інспектор може її вимагати",
+    "ru": "Онлайн-трансляция во время проверки Национальной инспекции труда - когда инспектор может этого потребовать",
+    "fr": "Diffusion en ligne lors de l'inspection de l'Inspection Nationale du Travail - lorsque l'inspecteur peut en faire la demande"
+   }
+  },
+  {
+   "section": 0,
+   "category": 7,
+   "photo": 4,
+   "urls": {
+    "pl": "artykul-ulga-na-powrot-cudzoziemiec.html",
+    "en": "en/artykul-ulga-na-powrot-cudzoziemiec.html",
+    "es": "es/artykul-ulga-na-powrot-cudzoziemiec.html",
+    "uk": "uk/artykul-ulga-na-powrot-cudzoziemiec.html",
+    "ru": "ru/artykul-ulga-na-powrot-cudzoziemiec.html",
+    "fr": "fr/artykul-ulga-na-powrot-cudzoziemiec.html"
+   },
+   "titles": {
+    "pl": "Ulga na powrót — zwolnienie z PIT do 85 528 zł także dla cudzoziemca",
+    "en": "Return relief — PIT exemption up to PLN 85,528 also for foreigners",
+    "es": "Beneficio por retorno: exención del PIT hasta 85 528 PLN también para extranjeros",
+    "uk": "Пільга на повернення — звільнення від PIT до 85 528 злотих також для іноземця",
+    "ru": "Льгота на возвращение — освобождение от PIT до 85 528 злотых также для иностранца",
+    "fr": "Aide au retour — exonération de PIT jusqu'à 85 528 PLN, aussi pour les étrangers"
+   }
+  },
+  {
+   "section": 1,
+   "category": 7,
+   "photo": 10,
+   "urls": {
+    "pl": "artykul-ulgi-pit-mlodzi-rodziny-seniorzy.html",
+    "en": "en/artykul-ulgi-pit-mlodzi-rodziny-seniorzy.html",
+    "es": "es/artykul-ulgi-pit-mlodzi-rodziny-seniorzy.html",
+    "uk": "uk/artykul-ulgi-pit-mlodzi-rodziny-seniorzy.html",
+    "ru": "ru/artykul-ulgi-pit-mlodzi-rodziny-seniorzy.html",
+    "fr": "fr/artykul-ulgi-pit-mlodzi-rodziny-seniorzy.html"
+   },
+   "titles": {
+    "pl": "Ulgi PIT dla cudzoziemca — młodzi, rodziny 4+, seniorzy i limit 85 528 zł",
+    "en": "PIT reliefs for a foreigner — the young, 4+ families, seniors and the PLN 85,528 limit",
+    "es": "Beneficios del IRPF para el extranjero: jóvenes, familias 4+, personas mayores y el límite de 85 528 PLN",
+    "uk": "Пільги PIT для іноземця — молоді, родини 4+, сеніори та ліміт 85 528 злотих",
+    "ru": "Льготы PIT для иностранца — молодёжь, семьи 4+, сеньоры и лимит 85 528 злотых",
+    "fr": "Abattements PIT pour l'étranger — les jeunes, les familles 4+, les seniors et le plafond de 85 528 PLN"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 15,
+   "urls": {
+    "pl": "artykul-pip-zlecenie-czy-umowa-o-prace.html",
+    "en": "en/artykul-pip-zlecenie-czy-umowa-o-prace.html",
+    "es": "es/artykul-pip-zlecenie-czy-umowa-o-prace.html",
+    "uk": "uk/artykul-pip-zlecenie-czy-umowa-o-prace.html",
+    "ru": "ru/artykul-pip-zlecenie-czy-umowa-o-prace.html",
+    "fr": "fr/artykul-pip-zlecenie-czy-umowa-o-prace.html"
+   },
+   "titles": {
+    "pl": "Umowa zlecenia czy umowa o pracę — nowe kompetencje PIP",
+    "en": "Mandate contract or employment contract - new competences of the National Labor Inspectorate",
+    "es": "Contrato de mandato o contrato de trabajo - nuevas competencias de la Inspección Nacional del Trabajo",
+    "uk": "Мандатний договір чи трудовий договір – нові повноваження Націнспекції праці",
+    "ru": "Договор поручения или трудовой договор – новые компетенции Национальной инспекции труда",
+    "fr": "Contrat de mandat ou contrat de travail – nouvelles compétences de l'Inspection nationale du travail"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 15,
+   "urls": {
+    "pl": "artykul-kurierzy-zlecenie-stosunek-pracy-pip-zus.html",
+    "en": "en/artykul-kurierzy-zlecenie-stosunek-pracy-pip-zus.html",
+    "es": "es/artykul-kurierzy-zlecenie-stosunek-pracy-pip-zus.html",
+    "uk": "uk/artykul-kurierzy-zlecenie-stosunek-pracy-pip-zus.html",
+    "ru": "ru/artykul-kurierzy-zlecenie-stosunek-pracy-pip-zus.html",
+    "fr": "fr/artykul-kurierzy-zlecenie-stosunek-pracy-pip-zus.html"
+   },
+   "titles": {
+    "pl": "Umowa zlecenie kuriera a stosunek pracy — czego uczy kontrola PIP i ZUS w Pyszne.pl",
+    "en": "Courier's mandate contract vs. employment relationship — lessons from the Labour Inspectorate and ZUS inspection at Pyszne.pl",
+    "es": "El contrato de mandato del repartidor frente a la relación laboral — lo que enseña la inspección de la Inspección de Trabajo y la Seguridad Social (ZUS) en Pyszne.pl",
+    "uk": "Договір доручення кур'єра проти трудових відносин — чого вчить перевірка інспекції праці та ZUS у Pyszne.pl",
+    "ru": "Договор поручения курьера против трудовых отношений — чему учит проверка инспекции труда и ZUS в Pyszne.pl",
+    "fr": "Contrat de mandat du coursier vs relation de travail — les leçons du contrôle de l'Inspection du travail et de la ZUS chez Pyszne.pl"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 14,
+   "urls": {
+    "pl": "artykul-umowy-miedzynarodowe-zabezpieczenie-spoleczne.html",
+    "en": "en/artykul-umowy-miedzynarodowe-zabezpieczenie-spoleczne.html",
+    "es": "es/artykul-umowy-miedzynarodowe-zabezpieczenie-spoleczne.html",
+    "uk": "uk/artykul-umowy-miedzynarodowe-zabezpieczenie-spoleczne.html",
+    "ru": "ru/artykul-umowy-miedzynarodowe-zabezpieczenie-spoleczne.html",
+    "fr": "fr/artykul-umowy-miedzynarodowe-zabezpieczenie-spoleczne.html"
+   },
+   "titles": {
+    "pl": "Umowy o zabezpieczeniu społecznym z państwami spoza UE",
+    "en": "Social security agreements with non-EU states",
+    "es": "Convenios de seguridad social con países de fuera de la UE",
+    "uk": "Угоди про соціальне забезпечення з державами поза ЄС",
+    "ru": "Соглашения о социальном обеспечении с государствами вне ЕС",
+    "fr": "Conventions de sécurité sociale avec des États hors UE"
+   }
+  },
+  {
+   "section": 0,
+   "category": 7,
+   "photo": 21,
+   "urls": {
+    "pl": "artykul-unikanie-podwojnego-opodatkowania-upo.html",
+    "en": "en/artykul-unikanie-podwojnego-opodatkowania-upo.html",
+    "es": "es/artykul-unikanie-podwojnego-opodatkowania-upo.html",
+    "uk": "uk/artykul-unikanie-podwojnego-opodatkowania-upo.html",
+    "ru": "ru/artykul-unikanie-podwojnego-opodatkowania-upo.html",
+    "fr": "fr/artykul-unikanie-podwojnego-opodatkowania-upo.html"
+   },
+   "titles": {
+    "pl": "Unikanie podwójnego opodatkowania — UPO, metody i certyfikat rezydencji",
+    "en": "Avoiding double taxation — DTTs, methods and the certificate of residence",
+    "es": "Evitar la doble imposición: CDI, métodos y certificado de residencia",
+    "uk": "Уникнення подвійного оподаткування — конвенції, методи та сертифікат резидентності",
+    "ru": "Избежание двойного налогообложения — соглашения, методы и сертификат резидентства",
+    "fr": "Éviter la double imposition — CDI, méthodes et certificat de résidence"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 13,
+   "urls": {
+    "pl": "artykul-pip-uprawnienia-inspektora-granice.html",
+    "en": "en/artykul-pip-uprawnienia-inspektora-granice.html",
+    "es": "es/artykul-pip-uprawnienia-inspektora-granice.html",
+    "uk": "uk/artykul-pip-uprawnienia-inspektora-granice.html",
+    "ru": "ru/artykul-pip-uprawnienia-inspektora-granice.html",
+    "fr": "fr/artykul-pip-uprawnienia-inspektora-granice.html"
+   },
+   "titles": {
+    "pl": "Uprawnienia inspektora pracy — czego może żądać, a czego nie",
+    "en": "Powers of a labor inspector - what he can demand and what he cannot",
+    "es": "Poderes de un inspector del trabajo: lo que puede exigir y lo que no puede",
+    "uk": "Повноваження інспектора праці - що він може вимагати, а що ні",
+    "ru": "Полномочия инспектора труда – что он может требовать, а чего нет",
+    "fr": "Pouvoirs d'un inspecteur du travail - ce qu'il peut exiger et ce qu'il ne peut pas"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 22,
+   "urls": {
+    "pl": "artykul-dowod-doreczenia-wezwania-urzad.html",
+    "en": "en/artykul-dowod-doreczenia-wezwania-urzad.html",
+    "es": "es/artykul-dowod-doreczenia-wezwania-urzad.html",
+    "uk": "uk/artykul-dowod-doreczenia-wezwania-urzad.html",
+    "ru": "ru/artykul-dowod-doreczenia-wezwania-urzad.html",
+    "fr": "fr/artykul-dowod-doreczenia-wezwania-urzad.html"
+   },
+   "titles": {
+    "pl": "Urząd twierdzi, że wysłał wezwanie. Listu nie było, koperty w aktach też nie",
+    "en": "The office claims it sent the summons. No letter arrived, and there is no envelope in the file either",
+    "es": "La oficina afirma que envió el requerimiento. La carta nunca llegó y en el expediente tampoco hay sobre",
+    "uk": "Установа стверджує, що надіслала виклик. Листа не було, конверта у справі теж немає",
+    "ru": "Ведомство утверждает, что направило вызов. Письма не было, конверта в деле тоже нет",
+    "fr": "L'administration affirme avoir envoyé la mise en demeure. Aucune lettre n'est arrivée, et le dossier ne contient aucune enveloppe non plus"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 24,
+   "urls": {
+    "pl": "artykul-wniosek-bez-rozpoznania-jak-ratowac-sprawe.html",
+    "en": "en/artykul-wniosek-bez-rozpoznania-jak-ratowac-sprawe.html",
+    "es": "es/artykul-wniosek-bez-rozpoznania-jak-ratowac-sprawe.html",
+    "uk": "uk/artykul-wniosek-bez-rozpoznania-jak-ratowac-sprawe.html",
+    "ru": "ru/artykul-wniosek-bez-rozpoznania-jak-ratowac-sprawe.html",
+    "fr": "fr/artykul-wniosek-bez-rozpoznania-jak-ratowac-sprawe.html"
+   },
+   "titles": {
+    "pl": "Wniosek pozostawiony bez rozpoznania — czy da się uratować sprawę?",
+    "en": "Application left without examination — can the case still be saved?",
+    "es": "Solicitud dejada sin examinar: ¿se puede salvar el expediente?",
+    "uk": "Заяву залишено без розгляду — чи можна врятувати справу?",
+    "ru": "Заявление оставлено без рассмотрения — можно ли спасти дело?",
+    "fr": "Demande laissée sans examen — peut-on encore sauver le dossier ?"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 23,
+   "urls": {
+    "pl": "artykul-wstrzymanie-pomocy-cudzoziemcowi-art95.html",
+    "en": "en/artykul-wstrzymanie-pomocy-cudzoziemcowi-art95.html",
+    "es": "es/artykul-wstrzymanie-pomocy-cudzoziemcowi-art95.html",
+    "uk": "uk/artykul-wstrzymanie-pomocy-cudzoziemcowi-art95.html",
+    "ru": "ru/artykul-wstrzymanie-pomocy-cudzoziemcowi-art95.html",
+    "fr": "fr/artykul-wstrzymanie-pomocy-cudzoziemcowi-art95.html"
+   },
+   "titles": {
+    "pl": "Wstrzymanie pomocy cudzoziemcowi (art. 95 u.p.s.)",
+    "en": "Suspension of assistance to a foreigner (Article 95 of the Social Assistance Act)",
+    "es": "Suspensión de la asistencia a un extranjero (art. 95 de la Ley de asistencia social)",
+    "uk": "Зупинення допомоги іноземцеві (ст. 95 Закону про соціальну допомогу)",
+    "ru": "Приостановление помощи иностранцу (ст. 95 Закона о социальной помощи)",
+    "fr": "Suspension de l’aide à un étranger (art. 95 de la loi sur l’aide sociale)"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 1,
+   "urls": {
+    "pl": "artykul-wymiana-dokumentow-obywatele-ue-2026.html",
+    "en": "en/artykul-wymiana-dokumentow-obywatele-ue-2026.html",
+    "es": "es/artykul-wymiana-dokumentow-obywatele-ue-2026.html",
+    "uk": "uk/artykul-wymiana-dokumentow-obywatele-ue-2026.html",
+    "ru": "ru/artykul-wymiana-dokumentow-obywatele-ue-2026.html",
+    "fr": "fr/artykul-wymiana-dokumentow-obywatele-ue-2026.html"
+   },
+   "titles": {
+    "pl": "Wymiana dokumentów obywateli UE i członków ich rodzin — termin 3 sierpnia 2026 r.",
+    "en": "Replacement of documents of EU citizens and their family members — deadline 3 August 2026",
+    "es": "Renovación de documentos de ciudadanos de la UE y de sus familiares: plazo hasta el 3 de agosto de 2026",
+    "uk": "Обмін документів громадян ЄС і членів їхніх родин — термін 3 серпня 2026 р.",
+    "ru": "Обмен документов граждан ЕС и членов их семей — срок 3 августа 2026 г.",
+    "fr": "Renouvellement des documents des citoyens de l'UE et des membres de leur famille — échéance du 3 août 2026"
+   }
+  },
+  {
+   "section": 0,
+   "category": 5,
+   "photo": 13,
+   "urls": {
+    "pl": "artykul-wypadek-pracownika-sezonowego-rolnictwo-odszkodowanie.html",
+    "en": "en/artykul-wypadek-pracownika-sezonowego-rolnictwo-odszkodowanie.html",
+    "es": "es/artykul-wypadek-pracownika-sezonowego-rolnictwo-odszkodowanie.html",
+    "uk": "uk/artykul-wypadek-pracownika-sezonowego-rolnictwo-odszkodowanie.html",
+    "ru": "ru/artykul-wypadek-pracownika-sezonowego-rolnictwo-odszkodowanie.html",
+    "fr": "fr/artykul-wypadek-pracownika-sezonowego-rolnictwo-odszkodowanie.html"
+   },
+   "titles": {
+    "pl": "Wypadek pracownika sezonowego w rolnictwie — komu i jakie odszkodowanie przysługuje",
+    "en": "Accident of a seasonal worker in agriculture - who is entitled to compensation and what compensation",
+    "es": "Accidente de un trabajador estacional en la agricultura: quién tiene derecho a una indemnización y qué indemnización",
+    "uk": "Нещасний випадок сезонного працівника в сільському господарстві - хто має право на компенсацію та яку компенсацію",
+    "ru": "Несчастный случай с сезонным работником в сельском хозяйстве – кому положена компенсация и какие компенсации",
+    "fr": "Accident d'un travailleur saisonnier dans l'agriculture - qui a droit à une indemnisation et quelle indemnisation"
+   }
+  },
+  {
+   "section": 0,
+   "category": 7,
+   "photo": 4,
+   "urls": {
+    "pl": "artykul-podwojna-oplata-skarbowa-przeprowadzka.html",
+    "en": "en/artykul-podwojna-oplata-skarbowa-przeprowadzka.html",
+    "es": "es/artykul-podwojna-oplata-skarbowa-przeprowadzka.html",
+    "uk": "uk/artykul-podwojna-oplata-skarbowa-przeprowadzka.html",
+    "ru": "ru/artykul-podwojna-oplata-skarbowa-przeprowadzka.html",
+    "fr": "fr/artykul-podwojna-oplata-skarbowa-przeprowadzka.html"
+   },
+   "titles": {
+    "pl": "Zapłaciłeś raz, a urząd chce drugi raz. Opłata skarbowa po przeprowadzce do innego województwa",
+    "en": "You paid once and the office wants a second payment. Stamp duty after moving to another voivodeship",
+    "es": "Pagaste una vez y la oficina quiere cobrarte otra. La tasa administrativa tras mudarte a otro voivodato",
+    "uk": "Ви заплатили раз, а установа вимагає вдруге. Гербовий збір після переїзду до іншого воєводства",
+    "ru": "Вы заплатили один раз, а ведомство требует второй. Гербовый сбор после переезда в другое воеводство",
+    "fr": "Vous avez payé une fois et l'administration en réclame une seconde. Le droit de timbre après un déménagement dans une autre voïvodie"
+   }
+  },
+  {
+   "section": 1,
+   "category": 6,
+   "photo": 17,
+   "urls": {
+    "pl": "artykul-zasilek-pielegnacyjny-cukrzyca-cudzoziemcy.html",
+    "en": "en/artykul-zasilek-pielegnacyjny-cukrzyca-cudzoziemcy.html",
+    "es": "es/artykul-zasilek-pielegnacyjny-cukrzyca-cudzoziemcy.html",
+    "uk": "uk/artykul-zasilek-pielegnacyjny-cukrzyca-cudzoziemcy.html",
+    "ru": "ru/artykul-zasilek-pielegnacyjny-cukrzyca-cudzoziemcy.html",
+    "fr": "fr/artykul-zasilek-pielegnacyjny-cukrzyca-cudzoziemcy.html"
+   },
+   "titles": {
+    "pl": "Zasiłek pielęgnacyjny 215,84 zł przy cukrzycy — czy dostanie go cudzoziemiec?",
+    "en": "Care allowance of PLN 215.84 for diabetes — will a foreigner receive it?",
+    "es": "Subsidio de asistencia de 215,84 PLN por diabetes — ¿lo recibirá un extranjero?",
+    "uk": "Допомога по догляду 215,84 zł при діабеті — чи отримає її іноземець?",
+    "ru": "Пособие по уходу 215,84 zł при диабете — получит ли его иностранец?",
+    "fr": "Allocation de soins de 215,84 PLN en cas de diabète — un étranger peut-il en bénéficier ?"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 14,
+   "urls": {
+    "pl": "artykul-sn-zatrudnienie-cudzoziemca-iii-pk-11-16.html",
+    "en": "en/artykul-sn-zatrudnienie-cudzoziemca-iii-pk-11-16.html",
+    "es": "es/artykul-sn-zatrudnienie-cudzoziemca-iii-pk-11-16.html",
+    "uk": "uk/artykul-sn-zatrudnienie-cudzoziemca-iii-pk-11-16.html",
+    "ru": "ru/artykul-sn-zatrudnienie-cudzoziemca-iii-pk-11-16.html",
+    "fr": "fr/artykul-sn-zatrudnienie-cudzoziemca-iii-pk-11-16.html"
+   },
+   "titles": {
+    "pl": "Zatrudnienie cudzoziemca a umowa na czas nieokreślony — wyrok SN (III PK 11/16)",
+    "en": "Employment of a foreigner and an indefinite-term contract — Supreme Court judgment (III PK 11/16)",
+    "es": "El empleo de un extranjero y el contrato por tiempo indefinido — sentencia del Tribunal Supremo (III PK 11/16)",
+    "uk": "Працевлаштування іноземця та безстроковий договір — вирок Верховного Суду (III PK 11/16)",
+    "ru": "Трудоустройство иностранца и бессрочный договор — решение Верховного суда (III PK 11/16)",
+    "fr": "L'emploi d'un étranger et le contrat à durée indéterminée — arrêt de la Cour suprême (III PK 11/16)"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 12,
+   "urls": {
+    "pl": "artykul-zatrudnienie-obywatela-ukrainy-2026.html",
+    "en": "en/artykul-zatrudnienie-obywatela-ukrainy-2026.html",
+    "es": "es/artykul-zatrudnienie-obywatela-ukrainy-2026.html",
+    "uk": "uk/artykul-zatrudnienie-obywatela-ukrainy-2026.html",
+    "ru": "ru/artykul-zatrudnienie-obywatela-ukrainy-2026.html",
+    "fr": "fr/artykul-zatrudnienie-obywatela-ukrainy-2026.html"
+   },
+   "titles": {
+    "pl": "Zatrudnienie obywatela Ukrainy w 2026 r. — tryb i powiadomienie",
+    "en": "Employing a Ukrainian citizen in 2026 — procedure and notification",
+    "es": "Contratación de un ciudadano ucraniano en 2026: procedimiento y notificación",
+    "uk": "Працевлаштування громадянина України у 2026 р. — порядок і повідомлення",
+    "ru": "Трудоустройство гражданина Украины в 2026 г. — порядок и уведомление",
+    "fr": "Emploi d'un ressortissant ukrainien en 2026 — procédure et notification"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 22,
+   "urls": {
+    "pl": "artykul-zaswiadczenie-zamiast-stempla.html",
+    "en": "en/artykul-zaswiadczenie-zamiast-stempla.html",
+    "es": "es/artykul-zaswiadczenie-zamiast-stempla.html",
+    "uk": "uk/artykul-zaswiadczenie-zamiast-stempla.html",
+    "ru": "ru/artykul-zaswiadczenie-zamiast-stempla.html",
+    "fr": "fr/artykul-zaswiadczenie-zamiast-stempla.html"
+   },
+   "titles": {
+    "pl": "Zaświadczenie o złożeniu wniosku zamiast stempla w paszporcie — co potwierdza i czego nie",
+    "en": "Certificate of application submission instead of a passport stamp — what it confirms and what it does not",
+    "es": "Certificado de presentación de la solicitud en lugar del sello en el pasaporte: qué acredita y qué no",
+    "uk": "Довідка про подання заяви замість штампа в паспорті — що вона підтверджує, а що ні",
+    "ru": "Справка о подаче заявления вместо штампа в паспорте — что она подтверждает, а что нет",
+    "fr": "Attestation de dépôt de la demande à la place du cachet dans le passeport — ce qu'elle confirme et ce qu'elle ne confirme pas"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 10,
+   "urls": {
+    "pl": "artykul-zdalna-kontrola-pip-2026.html",
+    "en": "en/artykul-zdalna-kontrola-pip-2026.html",
+    "es": "es/artykul-zdalna-kontrola-pip-2026.html",
+    "uk": "uk/artykul-zdalna-kontrola-pip-2026.html",
+    "ru": "ru/artykul-zdalna-kontrola-pip-2026.html",
+    "fr": "fr/artykul-zdalna-kontrola-pip-2026.html"
+   },
+   "titles": {
+    "pl": "Zdalna kontrola PIP — kiedy inspektor nie przyjeżdża do firmy",
+    "en": "Remote PIP inspection - when the inspector does not come to the company",
+    "es": "Inspección PIP remota: cuando el inspector no viene a la empresa",
+    "uk": "Дистанційна перевірка PIP - коли інспектор не приїжджає на підприємство",
+    "ru": "Дистанционная проверка PIP - когда инспектор не приезжает в компанию",
+    "fr": "Inspection PIP à distance - lorsque l'inspecteur ne vient pas dans l'entreprise"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 24,
+   "urls": {
+    "pl": "artykul-zezwolenie-jednolite-pobyt-i-praca.html",
+    "en": "en/artykul-zezwolenie-jednolite-pobyt-i-praca.html",
+    "es": "es/artykul-zezwolenie-jednolite-pobyt-i-praca.html",
+    "uk": "uk/artykul-zezwolenie-jednolite-pobyt-i-praca.html",
+    "ru": "ru/artykul-zezwolenie-jednolite-pobyt-i-praca.html",
+    "fr": "fr/artykul-zezwolenie-jednolite-pobyt-i-praca.html"
+   },
+   "titles": {
+    "pl": "Zezwolenie jednolite — pobyt czasowy i praca cudzoziemca w jednej decyzji",
+    "en": "Single permit — temporary residence and work for a foreigner in one decision",
+    "es": "Permiso único: residencia temporal y trabajo del extranjero en una sola resolución",
+    "uk": "Єдиний дозвіл — тимчасове перебування і праця іноземця в одному рішенні",
+    "ru": "Единое разрешение — временное пребывание и работа иностранца в одном решении",
+    "fr": "Permis unique — séjour temporaire et travail de l'étranger dans une seule décision"
+   }
+  },
+  {
+   "section": 1,
+   "category": 6,
+   "photo": 15,
+   "urls": {
+    "pl": "artykul-zlecenie-student-uczen-26-lat-zus-zezwolenie-na-prace.html",
+    "en": "en/artykul-zlecenie-student-uczen-26-lat-zus-zezwolenie-na-prace.html",
+    "es": "es/artykul-zlecenie-student-uczen-26-lat-zus-zezwolenie-na-prace.html",
+    "uk": "uk/artykul-zlecenie-student-uczen-26-lat-zus-zezwolenie-na-prace.html",
+    "ru": "ru/artykul-zlecenie-student-uczen-26-lat-zus-zezwolenie-na-prace.html",
+    "fr": "fr/artykul-zlecenie-student-uczen-26-lat-zus-zezwolenie-na-prace.html"
+   },
+   "titles": {
+    "pl": "Zlecenie ze studentem lub uczniem do 26 lat: brak ZUS, praca bez zezwolenia i granica, za którą zaczynają się kary",
+    "en": "A mandate contract with a student or pupil under 26: no ZUS contributions, work without a work permit, and the line beyond which penalties begin",
+    "es": "Contrato de mandato (zlecenie) con un estudiante o alumno de hasta 26 años: sin ZUS, trabajo sin permiso y el límite a partir del cual empiezan las sanciones",
+    "uk": "Договір доручення (zlecenie) зі студентом або учнем до 26 років: без ZUS, робота без дозволу та межа, за якою починаються штрафи",
+    "ru": "Договор поручения (zlecenie) со студентом или учеником до 26 лет: без ZUS, работа без разрешения и граница, за которой начинаются штрафы",
+    "fr": "Contrat de mandat avec un élève ou un étudiant de moins de 26 ans : pas de ZUS, travail sans autorisation et la limite au-delà de laquelle commencent les sanctions"
+   }
+  },
+  {
+   "section": 0,
+   "category": 5,
+   "photo": 13,
+   "urls": {
+    "pl": "artykul-zmiana-pracodawcy-karta-pobytu.html",
+    "en": "en/artykul-zmiana-pracodawcy-karta-pobytu.html",
+    "es": "es/artykul-zmiana-pracodawcy-karta-pobytu.html",
+    "uk": "uk/artykul-zmiana-pracodawcy-karta-pobytu.html",
+    "ru": "ru/artykul-zmiana-pracodawcy-karta-pobytu.html",
+    "fr": "fr/artykul-zmiana-pracodawcy-karta-pobytu.html"
+   },
+   "titles": {
+    "pl": "Zmiana pracodawcy a karta pobytu i zezwolenie na pracę",
+    "en": "Change of employer versus the residence card and work permit",
+    "es": "Cambio de empleador y la tarjeta de residencia y el permiso de trabajo",
+    "uk": "Зміна роботодавця, карта побиту і дозвіл на працю",
+    "ru": "Смена работодателя, карта побыта и разрешение на работу",
+    "fr": "Changement d'employeur, carte de séjour et permis de travail"
+   }
+  },
+  {
+   "section": 0,
+   "category": 5,
+   "photo": 9,
+   "urls": {
+    "pl": "artykul-zmiana-pracodawcy-a-karta-pobytu-terminy.html",
+    "en": "en/artykul-zmiana-pracodawcy-a-karta-pobytu-terminy.html",
+    "es": "es/cambiar-de-empleador-polonia.html",
+    "uk": "uk/artykul-zmiana-pracodawcy-a-karta-pobytu-terminy.html",
+    "ru": "ru/artykul-zmiana-pracodawcy-a-karta-pobytu-terminy.html",
+    "fr": "fr/artykul-zmiana-pracodawcy-a-karta-pobytu-terminy.html"
+   },
+   "titles": {
+    "pl": "Zmiana pracodawcy a karta pobytu — terminy, które musisz znać",
+    "en": "Changing employer and the residence card — the deadlines you must know",
+    "es": "Cambiar de empleador con tarjeta de residencia en Polonia",
+    "uk": "Зміна роботодавця і карта побиту — строки, які треба знати",
+    "ru": "Смена работодателя и карта побыта — сроки, которые нужно знать",
+    "fr": "Changement d'employeur et carte de séjour — les délais à connaître"
+   }
+  },
+  {
+   "section": 1,
+   "category": 4,
+   "photo": 21,
+   "urls": {
+    "pl": "artykul-zmiana-stanowiska-zezwolenie-na-prace.html",
+    "en": "en/artykul-zmiana-stanowiska-zezwolenie-na-prace.html",
+    "es": "es/artykul-zmiana-stanowiska-zezwolenie-na-prace.html",
+    "uk": "uk/artykul-zmiana-stanowiska-zezwolenie-na-prace.html",
+    "ru": "ru/artykul-zmiana-stanowiska-zezwolenie-na-prace.html",
+    "fr": "fr/artykul-zmiana-stanowiska-zezwolenie-na-prace.html"
+   },
+   "titles": {
+    "pl": "Zmieniasz stanowisko? Kiedy potrzebujesz nowego zezwolenia na pracę",
+    "en": "Are you changing your position? When you need a new work permit",
+    "es": "¿Estás cambiando de posición? Cuando necesitas un nuevo permiso de trabajo",
+    "uk": "Ви змінюєте позицію? Коли вам потрібен новий дозвіл на роботу",
+    "ru": "Вы меняете свою позицию? Когда вам нужно новое разрешение на работу",
+    "fr": "Vous changez de poste ? Quand vous avez besoin d'un nouveau permis de travail"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 23,
+   "urls": {
+    "pl": "artykul-zwrot-oplaty-skarbowej-pobyt-czasowy.html",
+    "en": "en/artykul-zwrot-oplaty-skarbowej-pobyt-czasowy.html",
+    "es": "es/artykul-zwrot-oplaty-skarbowej-pobyt-czasowy.html",
+    "uk": "uk/artykul-zwrot-oplaty-skarbowej-pobyt-czasowy.html",
+    "ru": "ru/artykul-zwrot-oplaty-skarbowej-pobyt-czasowy.html",
+    "fr": "fr/artykul-zwrot-oplaty-skarbowej-pobyt-czasowy.html"
+   },
+   "titles": {
+    "pl": "Zwrot opłaty skarbowej za wniosek o pobyt czasowy — komu i kiedy przysługuje w 2026 roku",
+    "en": "Refund of stamp duty for a temporary residence application — who is entitled to it and when in 2026",
+    "es": "Devolución de la tasa administrativa por la solicitud de residencia temporal: a quién y cuándo corresponde en 2026",
+    "uk": "Повернення гербового збору за заяву про тимчасове перебування — кому і коли належить у 2026 році",
+    "ru": "Возврат гербового сбора за заявление о временном пребывании — кому и когда полагается в 2026 году",
+    "fr": "Remboursement du droit de timbre pour une demande de séjour temporaire — à qui et quand il revient en 2026"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 14,
+   "urls": {
+    "pl": "artykul-pip-nakaz-wystapienie-polecenie-mandat.html",
+    "en": "en/artykul-pip-nakaz-wystapienie-polecenie-mandat.html",
+    "es": "es/artykul-pip-nakaz-wystapienie-polecenie-mandat.html",
+    "uk": "uk/artykul-pip-nakaz-wystapienie-polecenie-mandat.html",
+    "ru": "ru/artykul-pip-nakaz-wystapienie-polecenie-mandat.html",
+    "fr": "fr/artykul-pip-nakaz-wystapienie-polecenie-mandat.html"
+   },
+   "titles": {
+    "pl": "Środki prawne PIP — nakaz, wystąpienie, polecenie i mandat",
+    "en": "PIP legal remedies - order, request, order and mandate",
+    "es": "Recursos legales PIP - orden, solicitud, orden y mandato",
+    "uk": "Засоби правового захисту PIP - наказ, прохання, розпорядження та мандат",
+    "ru": "Средства правовой защиты PIP – приказ, запрос, приказ и мандат",
+    "fr": "Recours juridiques PIP – ordonnance, demande, ordonnance et mandat"
+   }
+  },
+  {
+   "section": 1,
+   "category": 5,
+   "photo": 12,
+   "urls": {
+    "pl": "artykul-kontrola-pip-agencja-utrudnianie.html",
+    "en": "en/artykul-kontrola-pip-agencja-utrudnianie.html",
+    "es": "es/artykul-kontrola-pip-agencja-utrudnianie.html",
+    "uk": "uk/artykul-kontrola-pip-agencja-utrudnianie.html",
+    "ru": "ru/artykul-kontrola-pip-agencja-utrudnianie.html",
+    "fr": "fr/artykul-kontrola-pip-agencja-utrudnianie.html"
+   },
+   "titles": {
+    "pl": "Kontrola PIP w agencji zatrudnienia — kary i prawa pracownika",
+    "en": "PIP inspection at an employment agency — penalties and workers’ rights",
+    "es": "Inspección de la PIP en una agencia — sanciones y derechos del trabajador",
+    "uk": "Перевірка PIP в агенції зайнятості — санкції та права працівника",
+    "ru": "Проверка PIP в агентстве занятости — санкции и права работника",
+    "fr": "Contrôle de la PIP en agence — sanctions et droits du travailleur"
+   }
+  },
+  {
+   "section": 0,
+   "category": 4,
+   "photo": 23,
+   "urls": {
+    "pl": "artykul-karta-pobytu-przyspieszenie-sprawy.html",
+    "en": "en/artykul-karta-pobytu-przyspieszenie-sprawy.html",
+    "es": "es/artykul-karta-pobytu-przyspieszenie-sprawy.html",
+    "uk": "uk/artykul-karta-pobytu-przyspieszenie-sprawy.html",
+    "ru": "ru/artykul-karta-pobytu-przyspieszenie-sprawy.html",
+    "fr": "fr/artykul-karta-pobytu-przyspieszenie-sprawy.html"
+   },
+   "titles": {
+    "pl": "Karta pobytu — nowe możliwości przyspieszenia sprawy",
+    "en": "Residence card - new possibilities to speed up the matter",
+    "es": "Tarjeta de residencia: nuevas posibilidades para agilizar el trámite",
+    "uk": "Прописка - нові можливості пришвидшити справу",
+    "ru": "Карта проживания – новые возможности ускорить дело",
+    "fr": "Carte de séjour - de nouvelles possibilités pour accélérer les choses"
+   }
+  }
+ ]
+}

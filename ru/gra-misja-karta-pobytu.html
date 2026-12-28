@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Миссия: Карта проживания | COSC</title>
+<meta content="Игра предназначена для образовательных и развлекательных целей и не является юридической консультацией. Ситуации упрощены; правовой статус по состоянию на 07." name="description"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--navy:#16244c;--navy-d:#111a3a;--gold:#4636c9;--gold-l:#6d6ae0;--cream:#f4f6fb;--ink:#16244c;--mut:#5B6478;--line:#e6e9f0;--ok:#2E7D4F;--red:#B33A3A;--amber:#C07A1E}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'IBM Plex Sans',sans-serif;background:linear-gradient(160deg,var(--navy),var(--navy-d));min-height:100vh;display:flex;align-items:center;justify-content:center;padding:12px;color:var(--ink)}
+.game{width:100%;max-width:440px;background:var(--cream);border-radius:20px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.45)}
+
+/* HUD */
+.hud{background:var(--navy);color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.hud h1{font-family:'IBM Plex Serif',serif;font-size:17px;color:#fff;flex:1}
+.stat{display:flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:5px 9px;border-radius:999px}
+.stat.hit{animation:hit .5s}
+@keyframes hit{0%,100%{transform:scale(1)}50%{transform:scale(1.25);background:rgba(179,58,58,.4)}}
+.stat.gain{animation:gain .5s}
+@keyframes gain{0%,100%{transform:scale(1)}50%{transform:scale(1.25);background:rgba(46,125,79,.4)}}
+.pasek{height:5px;background:rgba(255,255,255,.12)}
+.pasek div{height:100%;width:0;background:var(--gold);transition:width .5s}
+
+/* SCENA */
+.scena{position:relative;height:250px;background:linear-gradient(180deg,#6FA8E0 0%,#A8CDF0 45%,#DCEBFA 62%);overflow:hidden}
+.tlo-svg{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.slonce{position:absolute;top:16px;right:26px;width:46px;height:46px;border-radius:50%;background:radial-gradient(#FFF3C4,#FFD86B);box-shadow:0 0 34px 12px rgba(255,216,107,.45);animation:pulsuj 4s ease-in-out infinite;z-index:1}
+@keyframes pulsuj{0%,100%{box-shadow:0 0 30px 10px rgba(255,216,107,.4)}50%{box-shadow:0 0 44px 18px rgba(255,216,107,.6)}}
+.chmura{position:absolute;background:#fff;border-radius:999px;opacity:.9;animation:drift 34s linear infinite;z-index:1;box-shadow:14px 6px 0 -4px #fff,-12px 7px 0 -5px #fff}
+@keyframes drift{from{transform:translateX(-140px)}to{transform:translateX(540px)}}
+.ptak{position:absolute;font-size:11px;opacity:.7;animation:lot 18s linear infinite;z-index:1}
+@keyframes lot{0%{transform:translate(-40px,0)}50%{transform:translate(240px,-14px)}100%{transform:translate(520px,4px)}}
+.aktor{z-index:4}
+/* REAKCJE */
+#fx{position:absolute;inset:0;pointer-events:none;z-index:9;overflow:hidden}
+.konf{position:absolute;width:9px;height:13px;border-radius:2px;animation:spadaj 1.5s ease-in forwards}
+@keyframes spadaj{0%{transform:translateY(-16px) rotate(0);opacity:1}80%{opacity:1}100%{transform:translateY(260px) rotate(560deg);opacity:0}}
+.gwiazdka{position:absolute;font-size:22px;animation:wzlot 1.4s ease-out forwards}
+@keyframes wzlot{0%{transform:translateY(0) scale(.5);opacity:0}25%{opacity:1;transform:translateY(-18px) scale(1.15)}100%{transform:translateY(-90px) scale(.8);opacity:0}}
+.kropla{position:absolute;width:3px;height:11px;border-radius:2px;background:#5F87C9;animation:deszcz .7s linear infinite}
+@keyframes deszcz{from{transform:translateY(-8px);opacity:.9}to{transform:translateY(64px);opacity:0}}
+.chmurka-zla{position:absolute;font-size:40px;animation:zlachmura 1.8s ease-in-out forwards;filter:grayscale(.3)}
+@keyframes zlachmura{0%{transform:translateY(-26px) scale(.5);opacity:0}25%{transform:translateY(0) scale(1);opacity:1}80%{opacity:1}100%{opacity:0}}
+.stamp-fx{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%) rotate(-12deg) scale(2.6);border:4px solid;border-radius:10px;padding:8px 18px;font-weight:900;font-size:24px;letter-spacing:.12em;text-transform:uppercase;background:rgba(250,248,245,.92);opacity:0;animation:przybij 1.7s cubic-bezier(.2,1.3,.4,1) forwards}
+.stamp-fx.ok{color:var(--ok);border-color:var(--ok)}
+.stamp-fx.zle{color:var(--red);border-color:var(--red)}
+@keyframes przybij{0%{opacity:0;transform:translate(-50%,-50%) rotate(-12deg) scale(2.6)}18%{opacity:1;transform:translate(-50%,-50%) rotate(-12deg) scale(1)}75%{opacity:1}100%{opacity:0;transform:translate(-50%,-50%) rotate(-12deg) scale(.96)}}
+.papier{position:absolute;font-size:22px;animation:frunie 1.6s ease-in forwards}
+@keyframes frunie{0%{transform:translateY(-10px) rotate(0);opacity:1}100%{transform:translateY(230px) rotate(300deg) translateX(40px);opacity:0}}
+.moneta{position:absolute;font-size:24px;animation:wzlot 1.5s ease-out forwards}
+.blysk{position:absolute;inset:0;animation:blysk .9s ease-out forwards}
+.blysk.ok{background:radial-gradient(circle at 50% 55%,rgba(103,196,143,.45),transparent 62%)}
+.blysk.zle{background:radial-gradient(circle at 50% 55%,rgba(197,90,90,.4),transparent 62%)}
+@keyframes blysk{0%{opacity:0}25%{opacity:1}100%{opacity:0}}
+.scena.trzesie{animation:trzes .45s}
+@keyframes trzes{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(5px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+
+/* POSTACIE */
+.aktor{position:absolute;bottom:38px;width:74px;height:104px;transition:left .7s cubic-bezier(.4,0,.2,1),transform .3s}
+.aktor svg{width:100%;height:100%}
+.aktor .b{animation:idle 2.4s ease-in-out infinite;transform-origin:center bottom}
+@keyframes idle{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.aktor.walk .b{animation:walkb .28s ease-in-out infinite}
+@keyframes walkb{0%,100%{transform:translateY(0) rotate(-2.5deg)}50%{transform:translateY(-5px) rotate(2.5deg)}}
+.aktor .al{transform-origin:26px 47px}.aktor .ar{transform-origin:48px 47px}
+.aktor .ll{transform-origin:33px 70px}.aktor .lr{transform-origin:41px 70px}
+.aktor.walk .al,.aktor.walk .ll{animation:sw .28s ease-in-out infinite}
+.aktor.walk .ar,.aktor.walk .lr{animation:sw2 .28s ease-in-out infinite}
+@keyframes sw{0%,100%{transform:rotate(20deg)}50%{transform:rotate(-20deg)}}
+@keyframes sw2{0%,100%{transform:rotate(-20deg)}50%{transform:rotate(20deg)}}
+.aktor.happy .b{animation:jump .45s ease-in-out 3}
+@keyframes jump{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+.aktor.sad{filter:grayscale(.55)}
+.aktor.sad .b{animation:sadb 2s ease-in-out infinite}
+@keyframes sadb{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(2px) rotate(-2deg)}}
+.aktor.flip{transform:scaleX(-1)}
+.aktor.pop{animation:popin .5s cubic-bezier(.2,1.4,.4,1)}
+@keyframes popin{from{opacity:0;transform:translateY(16px) scale(.8)}to{opacity:1;transform:translateY(0) scale(1)}}
+.aktor.out{opacity:0;transition:opacity .4s,left .7s}
+
+/* DYMEK */
+.dymek{position:absolute;max-width:240px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px 13px;font-size:12.5px;line-height:1.45;box-shadow:0 8px 22px rgba(27,42,74,.14);animation:popin .35s cubic-bezier(.2,1.4,.4,1);z-index:6}
+.dymek::after{content:"";position:absolute;top:100%;left:32px;border:8px solid transparent;border-top-color:#fff}
+.dymek b{color:var(--navy)}
+.dymek.zly{border-color:#E4BBBB}
+.dymek.zly::after{border-top-color:#fff}
+.dymek .kto{display:block;font-size:9.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);margin-bottom:3px}
+.dymek.zly .kto{color:var(--red)}
+
+/* PANEL DECYZJI */
+.panel{padding:16px 18px 20px;background:#fff;border-top:1px solid var(--line)}
+.nar{font-size:13.5px;color:var(--mut);margin-bottom:12px;line-height:1.5;min-height:40px}
+.nar b{color:var(--navy)}
+.wybory{display:flex;flex-direction:column;gap:9px}
+.wybory button{background:var(--cream);border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;font-family:inherit;font-size:13.5px;text-align:left;cursor:pointer;transition:.18s;color:var(--ink);line-height:1.35}
+.wybory button:active{transform:scale(.98)}
+.wybory button b{color:var(--navy)}
+.wybory button .koszt{display:block;font-size:11px;color:var(--mut);margin-top:3px}
+.dalej{margin-top:12px;width:100%;background:var(--gold);color:var(--navy);border:none;border-radius:11px;padding:13px;font-family:inherit;font-weight:800;font-size:14px;cursor:pointer;display:none}
+.dalej.show{display:block;animation:popin .3s}
+.wynik-fb{margin-top:12px;border-radius:12px;padding:12px 13px;font-size:12.5px;line-height:1.5;display:none}
+.wynik-fb.show{display:block;animation:popin .3s}
+.wynik-fb.good{background:#EEF7F1;border:1px solid #BFE0CC}
+.wynik-fb.bad{background:#FBEEEE;border:1px solid #E8C4C4}
+
+/* FINAŁ */
+.final{display:none;text-align:center;padding:10px 0 4px}
+.final .karta{position:relative;width:230px;margin:0 auto 16px;background:linear-gradient(135deg,#F4EFE4,#EAE0C9);border:1px solid var(--gold);border-radius:12px;padding:14px;color:var(--navy);transform:rotate(-2deg);box-shadow:0 14px 34px rgba(0,0,0,.2)}
+.final .karta .t{font-size:9px;text-transform:uppercase;letter-spacing:.1em;color:#8A7C58}
+.final .karta .n{font-family:'IBM Plex Serif',serif;font-weight:700;font-size:17px}
+.final .stamp{position:absolute;right:-14px;bottom:-12px;border:2.5px solid var(--ok);color:var(--ok);font-weight:800;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:8px;background:rgba(250,248,245,.95);opacity:0;transform:rotate(10deg) scale(2.2)}
+.final .stamp.go{animation:stampin .5s .4s cubic-bezier(.2,1.4,.4,1) forwards}
+@keyframes stampin{to{opacity:1;transform:rotate(10deg) scale(1)}}
+.final h2{font-family:'IBM Plex Serif',serif;font-size:24px;color:var(--navy);margin-bottom:5px}
+.final p{font-size:13.5px;color:var(--mut);margin-bottom:14px;padding:0 6px}
+.final .cta{display:block;background:var(--gold);color:var(--navy);text-decoration:none;font-weight:800;font-size:14px;padding:13px;border-radius:12px;margin-bottom:8px}
+.final .cta.navy{background:var(--navy);color:#fff}
+.again{background:none;border:none;color:var(--mut);font-size:12.5px;text-decoration:underline;cursor:pointer;font-family:inherit}
+.disc{font-size:10px;color:#9AA3B5;line-height:1.4;padding:0 18px 15px;background:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.final .stamp{opacity:1;transform:rotate(10deg) scale(1)}}
+
+/* COSC-CANON-HEADER — ujednolicony pasek (wzór: index.html) */
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(100deg,#6d28d9 0%,#4636c9 55%,#3b2fbf 100%);position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(19,32,58,.25)}
+.flagbar{height:8px;background:linear-gradient(to bottom,#f5f5f5 50%,#d4213d 50%);border-bottom:1px solid rgba(22,36,76,.18);position:sticky;top:66px;z-index:49}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo .name{color:#fff;font-size:14px;line-height:1.3;font-weight:600;max-width:220px;font-family:'IBM Plex Serif',serif}
+.flag{flex-shrink:0;width:44px;height:29px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.4);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.flag-pl{flex-direction:column;width:34px;height:34px;border-radius:6px;margin-left:4px}
+.flag-pl .fw{flex:1;width:100%;background:#f5f5f5}
+.flag-pl .fr{flex:1;width:100%;background:#d4213d}
+.menu{display:flex;gap:24px;align-items:center}
+.menu a{color:#E9ECF3;text-decoration:none;font-size:14px;font-weight:500}
+.menu a:hover{color:#6d6ae0}
+.menu a.on{color:#6d6ae0}
+.lang{display:flex;gap:2px;border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:2px}
+.lang a{padding:4px 8px;font-size:11.5px;font-weight:700;border-radius:6px;text-decoration:none;color:#cfd6e4}
+.lang a.on{background:#4636c9;color:#16244c}
+.burger{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer}
+@media(max-width:900px){
+  header .nav{position:relative;justify-content:center}
+  header .logo{justify-content:center;text-align:center}
+  .lang{position:absolute;right:54px;top:50%;transform:translateY(-50%)}
+  .burger{display:block;position:absolute;right:14px;top:50%;transform:translateY(-50%)}
+  .menu{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;background:#2f2699;padding:6px 0;box-shadow:0 12px 24px rgba(0,0,0,.25);z-index:48}
+  .menu.open{display:flex}
+  .menu a{padding:13px 22px;width:100%;font-size:15px;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+
+</style>
+<style id="fix-mobilny-2026-07-25">
+/* Poprawka mobilna: flaga PL nie nachodzi na logo, tytul hero nie jest uciety */
+@media(max-width:900px){
+  header .nav{justify-content:flex-start;padding-right:104px;box-sizing:border-box}
+  header .logo{justify-content:flex-start;text-align:left}
+  header .logo .flag-pl{display:flex!important;width:34px;height:34px}
+  header .logo .name{max-width:none}
+  .hero h1{font-size:clamp(23px,6.4vw,44px);overflow-wrap:break-word}
+}
+</style>
+
+<meta content="article" property="og:type"/>
+
+<meta content="Игра предназначена для образовательных и развлекательных целей и не является юридической консультацией. Ситуации упрощены; правовой статус по состоянию на 07." property="og:description"/>
+<meta content="https://cosc.org.pl/ru/gra-misja-karta-pobytu.html" property="og:url"/>
+<meta content="https://cosc.org.pl/og/gra-misja-karta-pobytu.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://cosc.org.pl/og/gra-misja-karta-pobytu.png" name="twitter:image"/>
+
+<link href="/cosc-shared.css?v=all-20261106-1" rel="stylesheet"/>
+<script defer="" src="/cosc-shared.js?v=all-20261106-1"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Миссия: Карта проживания", "headline": "Миссия: Карта проживания", "url": "https://cosc.org.pl/ru/gra-misja-karta-pobytu.html", "inLanguage": "ru", "description": "Игра предназначена для образовательных и развлекательных целей и не является юридической консультацией. Ситуации упрощены; правовой статус по состоянию на 07."}</script><link href="https://cosc.org.pl/ru/gra-misja-karta-pobytu.html" rel="canonical"/><link href="https://cosc.org.pl/gra-misja-karta-pobytu.html" hreflang="pl" rel="alternate"/><link href="https://cosc.org.pl/en/gra-misja-karta-pobytu.html" hreflang="en" rel="alternate"/><link href="https://cosc.org.pl/es/gra-misja-karta-pobytu.html" hreflang="es" rel="alternate"/><link href="https://cosc.org.pl/uk/gra-misja-karta-pobytu.html" hreflang="uk" rel="alternate"/><link href="https://cosc.org.pl/ru/gra-misja-karta-pobytu.html" hreflang="ru" rel="alternate"/><link href="https://cosc.org.pl/fr/gra-misja-karta-pobytu.html" hreflang="fr" rel="alternate"/><link href="https://cosc.org.pl/gra-misja-karta-pobytu.html" hreflang="x-default" rel="alternate"/><link href="/dzialy.css" rel="stylesheet"/><meta property="og:title" content="Миссия: Карта проживания"/><meta name="twitter:title" content="Миссия: Карта проживания"/></head>
+<body class="cosc-unified cosc-game">
+<header id="site-header"></header><nav class="section-return"><a href="/ru/gry.html">← Игры</a></nav>
+<div aria-hidden="true" class="flagbar"></div>
+<div class="game">
+<div class="hud">
+<h1>Миссия: Карта проживания</h1>
+<div class="stat" id="s-kasa">💰 <span id="kasa">3000</span> злотых</div>
+<div class="stat" id="s-bezp">🛡️ <span id="bezp">3</span></div>
+</div>
+<div class="pasek"><div id="pas"></div></div>
+<div class="scena" id="scena">
+<svg class="tlo-svg" preserveaspectratio="xMidYMax slice" viewbox="0 0 440 250">
+<!-- panorama daleka -->
+<g opacity=".55">
+<rect fill="#7D9CCB" height="70" width="60" x="-10" y="92"></rect><rect fill="#8FA9D2" height="86" width="46" x="58" y="76"></rect>
+<rect fill="#7D9CCB" height="64" width="54" x="112" y="98"></rect><rect fill="#8FA9D2" height="78" width="50" x="300" y="84"></rect>
+<rect fill="#7D9CCB" height="66" width="66" x="358" y="96"></rect>
+</g>
+<!-- budynki kolorowe -->
+<g>
+<rect fill="#E39A5B" height="92" rx="3" width="74" x="18" y="70"></rect>
+<rect fill="#C97F42" height="12" rx="3" width="74" x="18" y="70"></rect>
+<g fill="#FFF3D6">
+<rect height="15" rx="2" width="13" x="28" y="92"></rect><rect height="15" rx="2" width="13" x="49" y="92"></rect><rect height="15" rx="2" width="13" x="70" y="92"></rect>
+<rect height="15" rx="2" width="13" x="28" y="116"></rect><rect height="15" rx="2" width="13" x="70" y="116"></rect>
+<rect height="15" rx="2" width="13" x="28" y="140"></rect><rect height="15" rx="2" width="13" x="49" y="140"></rect>
+</g>
+<rect fill="#FFE07A" height="13" rx="2" width="13" x="49" y="118"></rect>
+<rect fill="#6E93C4" height="116" rx="3" width="84" x="104" y="46"></rect>
+<rect fill="#57799F" height="10" rx="3" width="84" x="104" y="46"></rect>
+<g fill="#DDEBFA">
+<rect height="16" rx="2" width="14" x="114" y="66"></rect><rect height="16" rx="2" width="14" x="138" y="66"></rect><rect height="16" rx="2" width="14" x="162" y="66"></rect>
+<rect height="16" rx="2" width="14" x="114" y="92"></rect><rect height="16" rx="2" width="14" x="162" y="92"></rect>
+<rect height="16" rx="2" width="14" x="114" y="118"></rect><rect height="16" rx="2" width="14" x="138" y="118"></rect><rect height="16" rx="2" width="14" x="162" y="118"></rect>
+</g>
+<rect fill="#FFE07A" height="16" rx="2" width="14" x="138" y="92"></rect>
+<!-- URZĄD z kolumnami -->
+<rect fill="#F0E6CE" height="90" rx="3" width="120" x="238" y="72"></rect>
+<polygon fill="#4636c9" points="232,74 298,44 364,74"></polygon>
+<rect fill="#6d6ae0" height="10" width="120" x="238" y="74"></rect>
+<g fill="#D9CBAA"><rect height="68" width="10" x="248" y="94"></rect><rect height="68" width="10" x="272" y="94"></rect><rect height="68" width="10" x="314" y="94"></rect><rect height="68" width="10" x="338" y="94"></rect></g>
+<rect fill="#7A5A2E" height="50" rx="2" width="20" x="288" y="112"></rect>
+<text fill="#16244c" font-family="Georgia,serif" font-size="10" font-weight="700" text-anchor="middle" x="298" y="90">URZĄD</text>
+<rect fill="#C4788C" height="74" rx="3" width="52" x="392" y="88"></rect>
+<g fill="#FBE4EA"><rect height="14" rx="2" width="12" x="400" y="102"></rect><rect height="14" rx="2" width="12" x="422" y="102"></rect><rect height="14" rx="2" width="12" x="400" y="128"></rect><rect height="14" rx="2" width="12" x="422" y="128"></rect></g>
+</g>
+<!-- drzewa -->
+<g>
+<rect fill="#7A5A2E" height="22" width="6" x="205" y="140"></rect><circle cx="208" cy="132" fill="#5E9A5B" r="17"></circle><circle cx="198" cy="140" fill="#6FAF6B" r="11"></circle><circle cx="218" cy="140" fill="#6FAF6B" r="11"></circle>
+<rect fill="#7A5A2E" height="18" width="5" x="372" y="144"></rect><circle cx="374" cy="138" fill="#5E9A5B" r="13"></circle>
+</g>
+<!-- chodnik i ulica -->
+<rect fill="#D8CDB6" height="30" width="440" x="0" y="162"></rect>
+<g stroke="#C4B79C" stroke-width="1.5"><line x1="40" x2="34" y1="162" y2="192"></line><line x1="120" x2="114" y1="162" y2="192"></line><line x1="200" x2="194" y1="162" y2="192"></line><line x1="280" x2="274" y1="162" y2="192"></line><line x1="360" x2="354" y1="162" y2="192"></line></g>
+<rect fill="#4A5568" height="58" width="440" x="0" y="192"></rect>
+<g fill="#F4EFE0"><rect height="6" rx="3" width="34" x="14" y="216"></rect><rect height="6" rx="3" width="34" x="86" y="216"></rect><rect height="6" rx="3" width="34" x="158" y="216"></rect><rect height="6" rx="3" width="34" x="230" y="216"></rect><rect height="6" rx="3" width="34" x="302" y="216"></rect><rect height="6" rx="3" width="34" x="374" y="216"></rect></g>
+<!-- latarnia -->
+<rect fill="#39445A" height="44" width="4" x="228" y="118"></rect><circle cx="230" cy="114" fill="#FFE9A8" r="7"></circle>
+</svg>
+<div class="slonce"></div>
+<div class="chmura" style="width:66px;height:20px;top:20px"></div>
+<div class="chmura" style="width:46px;height:15px;top:48px;animation-delay:-15s"></div>
+<div class="ptak" style="top:36px">🕊️</div>
+<div class="ptak" style="top:58px;animation-delay:-9s">🕊️</div>
+<div id="fx"></div>
+<!-- BOHATER -->
+<div class="aktor" id="hero" style="left:16px">
+<svg viewbox="0 0 74 104">
+<g class="b">
+<g class="ll"><rect fill="#16244c" height="24" rx="3.5" width="7" x="30" y="70"></rect></g>
+<g class="lr"><rect fill="#111a3a" height="24" rx="3.5" width="7" x="40" y="70"></rect></g>
+<rect fill="#16244c" height="32" rx="10" width="28" x="24" y="42"></rect>
+<g class="al"><rect fill="#111a3a" height="22" rx="3.5" width="7" x="21" y="46"></rect></g>
+<g class="ar"><rect fill="#16244c" height="22" rx="3.5" width="7" x="48" y="46"></rect>
+<rect fill="#4636c9" height="13" rx="3" width="18" x="50" y="62"></rect><rect fill="#4636c9" height="4" rx="1.5" width="6" x="56" y="59"></rect></g>
+<circle cx="38" cy="26" fill="#E8C39E" r="14"></circle>
+<path d="M24 22 a14 14 0 0 1 28 0 l-3.5-1.8 -5 2.6 -6-3.4 -6 3.4 -4-2z" fill="#3A2E22"></path>
+<circle cx="33" cy="26" fill="#16244c" r="1.8"></circle><circle cx="43" cy="26" fill="#16244c" r="1.8"></circle>
+<path d="M33.5 32 q4.5 3.5 9 0" fill="none" id="usta" stroke="#16244c" stroke-linecap="round" stroke-width="1.8"></path>
+</g>
+</svg>
+</div>
+<!-- NPC -->
+<div class="aktor flip" id="npc" style="left:calc(100% - 96px);display:none">
+<svg viewbox="0 0 74 104">
+<g class="b">
+<g class="ll"><rect fill="#2A2A2A" height="24" id="n-ll" rx="3.5" width="7" x="30" y="70"></rect></g>
+<g class="lr"><rect fill="#1E1E1E" height="24" id="n-lr" rx="3.5" width="7" x="40" y="70"></rect></g>
+<rect fill="#2A2A2A" height="32" id="n-body" rx="10" width="28" x="24" y="42"></rect>
+<g class="al"><rect fill="#1E1E1E" height="22" id="n-al" rx="3.5" width="7" x="21" y="46"></rect></g>
+<g class="ar"><rect fill="#2A2A2A" height="22" id="n-ar" rx="3.5" width="7" x="48" y="46"></rect></g>
+<circle cx="38" cy="26" fill="#E8C39E" r="14"></circle>
+<path d="M24 22 a14 14 0 0 1 28 0 l-28 0z" fill="#555" id="n-wlosy"></path>
+<g id="n-okulary" style="display:none"><rect fill="#111" height="7" rx="2" width="9" x="27" y="22"></rect><rect fill="#111" height="7" rx="2" width="9" x="40" y="22"></rect><rect fill="#111" height="2" width="4" x="36" y="24"></rect></g>
+<g id="n-kask" style="display:none"><path d="M23 20 a15 12 0 0 1 30 0 l0 3 -30 0z" fill="#E8B722"></path></g>
+<circle cx="33" cy="27" fill="#16244c" r="1.8"></circle><circle cx="43" cy="27" fill="#16244c" r="1.8"></circle>
+<path d="M33.5 33 q4.5 2.5 9 0" fill="none" id="n-usta" stroke="#16244c" stroke-linecap="round" stroke-width="1.8"></path>
+</g>
+</svg>
+</div>
+<div class="dymek" id="dymek" style="display:none"></div>
+</div>
+<div class="panel">
+<div id="gra">
+<div class="nar" id="nar"></div>
+<div class="wybory" id="wybory"></div>
+<div class="wynik-fb" id="fb"></div>
+<button class="dalej" id="dalej">Идти дальше →</button>
+</div>
+<div class="final" id="final">
+<div class="karta" id="f-karta" style="display:none">
+<div class="t">Республика Польша · Вид на жительство</div>
+<div class="n">ВАШЕ ИМЯ</div>
+<div class="t" style="margin-top:6px">временное пребывание · действительно до 2029 года</div>
+<div class="stamp" id="stamp">✦ Положительное решение</div>
+</div>
+<div id="f-medal" style="font-size:56px;margin-bottom:8px;display:none">💸</div>
+<h2 id="f-tit"></h2>
+<p id="f-txt"></p>
+<a class="cta" href="https://wa.me/48539999549" id="f-cta">В реальной жизни не делайте это в одиночку - напишите нам</a>
+<a class="cta navy" href="/kalkulator-90-180.html">Проверьте дни вашего пребывания →</a>
+<button class="again" onclick="location.reload()">Играй еще раз</button>
+</div>
+</div>
+<p class="disc">Игра предназначена для образовательных и развлекательных целей и не является юридической консультацией. Ситуации упрощены; правовой статус по состоянию на 07.2026 требует проверки. Центр обслуживания по делам иностранцев · Администратор данных: Дариуш Влодарчик Юридическая фирма TRC.</p>
+</div>
+<script>
+/* ============== SILNIK ============== */
+const $=id=>document.getElementById(id);
+let kasa=3000,bezp=3,krok=0;
+function setStat(dk,db){
+ if(dk){kasa=Math.max(0,kasa+dk);$('kasa').textContent=kasa;flash('s-kasa',dk>0)}
+ if(db){bezp=Math.max(0,Math.min(5,bezp+db));$('bezp').textContent=bezp;flash('s-bezp',db>0)}
+}
+function flash(id,good){const el=$(id);el.classList.remove('hit','gain');void el.offsetWidth;el.classList.add(good?'gain':'hit')}
+function vibe(p){if(navigator.vibrate)navigator.vibrate(p)}
+/* ---- REAKCJE WIZUALNE (losowe warianty) ---- */
+const KOLORY=['#4636c9','#2E7D4F','#E39A5B','#6E93C4','#FFD86B','#C4788C'];
+function fxEl(cls,style,txt){const e=document.createElement('div');e.className=cls;e.style.cssText=style;if(txt)e.textContent=txt;$('fx').appendChild(e);return e}
+function fxClear(ms){setTimeout(()=>$('fx').innerHTML='',ms)}
+function heroX(){return ($('hero').offsetLeft||16)+37}
+const GOOD_FX=[
+ ()=>{ // konfetti
+  for(let i=0;i<26;i++)fxEl('konf',`left:${Math.random()*100}%;top:-10px;background:${KOLORY[i%KOLORY.length]};animation-delay:${Math.random()*.4}s`);
+  fxEl('blysk ok','');fxClear(2000);},
+ ()=>{ // pieczątka TAK
+  const s=fxEl('stamp-fx ok','','✓ ХОРОШЕЕ РЕШЕНИЕ');fxEl('blysk ok','');fxClear(1800);},
+ ()=>{ // gwiazdki nad bohaterem
+  const x=heroX();
+  for(let i=0;i<7;i++)fxEl('gwiazdka',`left:${x-34+Math.random()*68}px;bottom:${96+Math.random()*20}px;animation-delay:${i*.12}s`,['⭐','✨','🌟'][i%3]);
+  fxClear(2300);},
+ ()=>{ // monety + kciuk
+  const x=heroX();
+  fxEl('gwiazdka',`left:${x-10}px;bottom:118px;font-size:30px`,'👍');
+  for(let i=0;i<5;i++)fxEl('moneta',`left:${x-40+Math.random()*80}px;bottom:${90+Math.random()*16}px;animation-delay:${.1+i*.14}s`,'🪙');
+  fxEl('blysk ok','');fxClear(2100);}
+];
+const BAD_FX=[
+ ()=>{ // pieczątka BŁĄD
+  fxEl('stamp-fx zle','','✕ ПЛОХОЕ РЕШЕНИЕ');fxEl('blysk zle','');
+  $('scena').classList.add('trzesie');setTimeout(()=>$('scena').classList.remove('trzesie'),500);fxClear(1800);},
+ ()=>{ // deszczowa chmura nad bohaterem
+  const x=heroX();
+  fxEl('chmurka-zla',`left:${x-22}px;bottom:128px`,'🌧️');
+  for(let i=0;i<8;i++)fxEl('kropla',`left:${x-20+Math.random()*44}px;bottom:118px;animation-delay:${Math.random()*.6}s`);
+  fxClear(1900);},
+ ()=>{ // rozsypane papiery
+  for(let i=0;i<9;i++)fxEl('papier',`left:${10+Math.random()*80}%;top:-14px;animation-delay:${Math.random()*.5}s`,['📄','🧾','📋'][i%3]);
+  fxEl('blysk zle','');
+  $('scena').classList.add('trzesie');setTimeout(()=>$('scena').classList.remove('trzesie'),500);fxClear(2200);},
+ ()=>{ // uciekające pieniądze
+  const x=heroX();
+  fxEl('chmurka-zla',`left:${x-20}px;bottom:126px`,'💸');
+  for(let i=0;i<5;i++)fxEl('papier',`left:${x-36+Math.random()*72}px;top:110px;font-size:19px;animation-delay:${i*.12}s`,'💸');
+  fxEl('blysk zle','');fxClear(2000);}
+];
+let lastG=-1,lastB=-1;
+function react(good){
+ let arr=good?GOOD_FX:BAD_FX,i;
+ do{i=Math.floor(Math.random()*arr.length)}while(i===(good?lastG:lastB)&&arr.length>1);
+ if(good)lastG=i;else lastB=i;
+ arr[i]();
+}
+function heroMood(m){const h=$('hero');h.classList.remove('happy','sad');if(m)h.classList.add(m);
+ $('usta').setAttribute('d',m==='sad'?'M33.5 34 q4.5 -3 9 0':'M33.5 32 q4.5 3.5 9 0')}
+function npcShow(cfg){
+ const n=$('npc');n.style.display='block';n.classList.remove('out');n.classList.add('pop');
+ $('n-body').setAttribute('fill',cfg.c1);$('n-al').setAttribute('fill',cfg.c2);$('n-ar').setAttribute('fill',cfg.c1);
+ $('n-ll').setAttribute('fill',cfg.c1);$('n-lr').setAttribute('fill',cfg.c2);
+ $('n-okulary').style.display=cfg.okulary?'block':'none';
+ $('n-kask').style.display=cfg.kask?'block':'none';
+ $('n-usta').setAttribute('d',cfg.zly?'M33.5 34 q4.5 -2.5 9 0':'M33.5 33 q4.5 2.5 9 0');
+ setTimeout(()=>n.classList.remove('pop'),500);
+}
+function npcHide(){const n=$('npc');n.classList.add('out');setTimeout(()=>n.style.display='none',450)}
+function say(html,zly,left){
+ const d=$('dymek');d.style.display='block';d.className='dymek'+(zly?' zly':'');
+ d.innerHTML=html;
+ d.style.left=left?'12px':'auto';d.style.right=left?'auto':'12px';
+ d.style.top='10px';
+}
+function hush(){$('dymek').style.display='none'}
+function heroWalk(px,cb){const h=$('hero');h.classList.add('walk');h.style.left=px+'px';
+ setTimeout(()=>{h.classList.remove('walk');cb&&cb()},750)}
+
+/* ============== SCENARIUSZ ============== */
+const S=[
+ {nar:"<b>Глава 1 · Работа.</b> У вас есть сбережения в размере 3000 злотых и большие планы. В городе есть два предложения о работе. Кто-то приближается к тебе...",
+  npc:{c1:'#2A2A2A',c2:'#1E1E1E',okulary:true,zly:true},
+  dymek:"<span class='kto'>«Бизнесмен» в темных очках</span>Работайте немедленно! <b>30 злотых в час, документы не требуются.</b> Соглашение? Зачем тебе сделка, братан? Наличные каждую пятницу.",
+  wybory:[
+   {t:"<b>Я возьму это!</b> 30 злотых в час — это много, плюс бумаги.",koszt:"быстрые деньги...?",kasa:+500,bezp:-2,fb:"Вы работаете нелегально. Через 3 недели «начальник» исчезает вместе с вашей зарплатой – а у вас нет контракта, значит, у вас ничего нет. Хуже того: работа без разрешения представляет собой риск для вашего пребывания.",bad:true},
+   {t:"<b>Я отказываюсь.</b> Ищу работодателя с реальным контрактом",koszt:"медленнее, но безопаснее",bezp:+1,fb:"Хороший выбор! Без легальной работы вы не сможете подать заявку на получение карты. «Нет документов» = нет прав, нет ЗУС, нет оснований для проживания."}
+  ]},
+ {nar:"<b>Глава 2 · Два работодателя.</b> Через неделю у вас два настоящих собеседования. Первое: конструкция, шлем на голове, специфика. Второе: «менеджер» обещает золотые горы.",
+  npc:{c1:'#3E5C46',c2:'#33503C',kask:true},
+  dymek:"<span class='kto'>Управляющий строительством \"Солидна\"</span>Трудовой договор с первого дня, <b>28 злотых/час, ЗУС, все письменно.</b> Мы также подпишем приложение к вашему заявлению в МОС – при необходимости в электронном виде.",
+  wybory:[
+   {t:"<b>Подписываю контракт с «Солидной».</b> Соглашение, ЗУС, приложение к МОС",koszt:"28 злотых/час легально",bezp:+1,fb:"Отлично! Работодатель, знающий MOS и подписывающий документы в электронном виде, — это сокровище: без его приложения ваше заявление на получение вида на жительство и работу не будет рассмотрено."},
+   {t:"<b>Я иду к «менеджеру».</b> Он пообещал 40 злотых в час «после испытательного срока без договора».",koszt:"40 злотых в час… раньше было",kasa:-400,bezp:-1,fb:"«Испытательный срок без контракта» длился 2 месяца и закончился ничем. Вы потратили время и деньги на дорогу. Вы возвращаетесь в «Солидну» — благо они еще ждут.",bad:true}
+  ]},
+ {nar:"<b>Глава 3 · Посредник.</b> Вы подаете заявку – пришло время МОС. Внезапно в WhatsApp заговорил «помощник», о котором вы слышали от друзей…",
+  npc:{c1:'#5A2E2E',c2:'#4A2424',okulary:true,zly:true},
+  dymek:"<span class='kto'>Посредник «Дилер»</span>Я знаю людей в офисе. <b>2000 злотых, и ваше дело окажется в начале очереди.</b> Все так делают, не будь неудачником.",
+  wybory:[
+   {t:"<b>Я плачу 2000 злотых.</b> Я не хочу ждать месяцами",koszt:"−2 000 злотых",kasa:-2000,bezp:-2,fb:"«Искатель» исчез вместе с деньгами. А если бы она не исчезла, то это была бы коррупция: преступление, которое могло закончить ваше дело отказом и запретом на въезд.",bad:true},
+   {t:"<b>Я блокирую номер.</b> Поезд нельзя купить легально",koszt:"0 злотых, чистая совесть",bezp:+1,fb:"Точно! Никто не может легально «ускорить» дело за деньги. Единственное реальное ускорение — это полноценное приложение без каких-либо формальных недостатков."}
+  ]},
+ {nar:"<b>Глава 4 · Применение в MOS.</b> Форма только на польском языке. 14 разделов, приложения, электронная подпись работодателя. Как его сложить?",
+  npc:{c1:'#16244c',c2:'#111a3a'},
+  dymek:"<span class='kto'>Друг с работы</span>Заполнил сам через переводчик на телефоне... потом получил <b>просьба заполнить пробелы</b> и дело стояло 3 месяца.",
+  wybory:[
+   {t:"<b>Я заполняю это сам</b> с переводчиком - сохраню",koszt:"0 злотых… пока",bezp:-1,fb:"Заявление прошло, но с ошибкой в паспортных данных. Просьба восполнить пробелы – стресс и потерянные недели. Нам удалось улучшиться, но это было близко к этому.",bad:true},
+   {t:"<b>Я подаю с помощью адвоката</b> - прямо с первого раза",koszt:"− 800 злотых",kasa:-800,bezp:+2,fb:"Заявление заполнено, УПО собрано, свидетельство о легальном проживании на руках. 800 злотых, что покрывает все дело. Ключевое: он ВАШ юрист - независимый от работодателя, с юридической фирмой в Польше. Он не исчезнет и не перестанет отвечать на звонки."}
+  ]},
+ {nar:"<b>Глава 5 · Переезд.</b> Вы меняете квартиру и... работу (лучшие условия, легально). В заявке остался старый адрес. Что ты делаешь?",
+  npc:{c1:'#3E5C46',c2:'#33503C',kask:true},
+  dymek:"<span class='kto'>Ваш адвокат</span>Помните: <b>офис пишет на известный ему адрес.</b> Письмо, отправленное на старый адрес, обычно считается доставленным, даже если вы его никогда не видели.",
+  wybory:[
+   {t:"<b>Я немедленно обновляю адрес</b> и я сообщаю о смене работодателя",koszt:"1 буква, 0 ударений",bezp:+1,fb:"Идеально. Уведомление и решение будут отправлены вам, а о смене работодателя будет сообщено в соответствии с правилами. Ваше дело в безопасности."},
+   {t:"<b>Я разберусь с этим позже</b> — сейчас двигаюсь",koszt:"\"позже\" = никогда?",bezp:-2,fb:"Вызов отправился на старый адрес. Бывший домовладелец выбросил письмо. Срок истек... К счастью, адвокат проследил за делом и в последнюю минуту отложил его. Это было на волосок от катастрофы.",bad:true}
+  ]},
+ {nar:"<b>Глава 6 · Последнее искушение.</b> Вы ждете решения. \"Юридическая фирма\" звонит и \"видит ваше дело в системе\"...",
+  npc:{c1:'#5A2E2E',c2:'#4A2424',okulary:true,zly:true},
+  dymek:"<span class='kto'>Голос по телефону</span>В вашем случае есть проблема! Но не волнуйся - <b>вы заплатите 1500 злотых «административный сбор».</b> на этот счет и мы все исправим. Спешите, потому что крайний срок сегодня!",
+  wybory:[
+   {t:"<b>я плачу быстро</b> — Я не могу проиграть дело!",koszt:"−1500 злотых",kasa:-1500,bezp:-1,fb:"Это было мошенничество. Ни одна контора или реальная юридическая фирма не требует внезапных выплат «на счет, потому что срок сегодня». Нехватка времени – признак мошенничества.",bad:true},
+   {t:"<b>я вешаю трубку</b> и я звоню МОЕМУ адвокату",koszt:"1 телефон",bezp:+1,fb:"Браво! Ваш адвокат подтверждает: дело идет хорошо, «административных сборов» нет. Нехватка времени и внезапные выплаты = всегда мошенничество."}
+  ]}
+];
+
+function scene(){
+ const s=S[krok];
+ $('pas').style.width=(krok/S.length*100)+'%';
+ $('nar').innerHTML=s.nar;
+ heroMood(null);hush();
+ heroWalk(16,()=>{
+  npcShow(s.npc);
+  setTimeout(()=>say(s.dymek,s.npc.zly,false),350);
+ });
+ const w=$('wybory');w.innerHTML='';
+ s.wybory.forEach(op=>{
+  const b=document.createElement('button');
+  b.innerHTML=op.t+(op.koszt?`<span class="koszt">${op.koszt}</span>`:'');
+  b.onclick=()=>choose(op);
+  w.appendChild(b);
+ });
+ $('fb').className='wynik-fb';$('fb').textContent='';
+ $('dalej').classList.remove('show');
+}
+function choose(op){
+ document.querySelectorAll('#wybory button').forEach(b=>b.disabled=true);
+ setStat(op.kasa,op.bezp);
+ heroMood(op.bad?'sad':'happy');
+ react(!op.bad);
+ vibe(op.bad?[30,40,30]:15);
+ hush();npcHide();
+ const fb=$('fb');fb.innerHTML=op.fb;fb.classList.add('show',op.bad?'bad':'good');
+ if(bezp===0||kasa===0){setTimeout(()=>lose(),1200);return}
+ $('dalej').classList.add('show');
+}
+$('dalej').onclick=()=>{krok++;if(krok<S.length)scene();else win()};
+function win(){
+ $('pas').style.width='100%';
+ $('gra').style.display='none';
+ heroMood('happy');hush();npcHide();
+ const f=$('final');f.style.display='block';
+ $('f-karta').style.display='block';$('stamp').classList.add('go');
+ GOOD_FX[0]();setTimeout(()=>GOOD_FX[2](),700);
+ $('f-tit').textContent='У вас есть вид на жительство! 🎉';
+ $('f-txt').textContent=`Вы достигли пункта назначения с ${kasa} PLN в вашем кармане и безопасности ${bezp}/5. Вы заметили? Каждая ловушка в этой игре случается каждый день. Разница между игрой и жизнью: в жизни нет кнопки «играть еще раз».`;
+ vibe([20,50,20,50,60]);
+}
+function lose(){
+ $('gra').style.display='none';heroMood('sad');hush();npcHide();
+ const f=$('final');f.style.display='block';
+ $('f-medal').style.display='block';
+ $('f-tit').textContent=kasa===0?'Ты остался без гроша…':'Ваше дело провалилось...';
+ $('f-txt').textContent='Мошенники и ошибки победили вас. В реальной жизни то же самое, только больнее. Хорошая новость: с независимым польским адвокатом, который знает эти ловушки наизусть, не зависит от своего работодателя и не покинет страну внезапно, эта история заканчивается получением вида на жительство.';
+ vibe([60,80,60]);
+}
+scene();
+</script>
+<!-- Znak marki COSC -->
+<div id="cosc-brand" style="position:fixed;left:14px;bottom:14px;z-index:99999;display:flex;align-items:center;gap:9px;background:rgba(19,32,58,.85);border:1px solid rgba(201,169,97,.6);border-radius:999px;padding:7px 16px 7px 8px;pointer-events:none;font-family:'Inter',Arial,sans-serif;backdrop-filter:blur(2px)">
+<span style="width:26px;height:26px;border:1.5px solid #4636c9;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#4636c9;font-size:11px;font-weight:700;font-family:'IBM Plex Serif',Georgia,serif">CO</span>
+<span style="color:#f4f6fb;font-size:12.5px;font-weight:600;letter-spacing:.02em">Центр обслуживания по делам иностранцев</span>
+</div>
+<script>
+(function(){var b=document.querySelector('.burger'),m=document.querySelector('.menu');if(b&&m){b.addEventListener('click',function(){m.classList.toggle('open')});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open')})});}})();
+</script>
+<script src="/site-header.js?v=all-20261106-1"></script>
+
+</body>
+</html>

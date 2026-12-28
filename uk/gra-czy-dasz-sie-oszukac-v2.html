@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Чи розпізнаєте ви шахрайство? 🕵️ | COSC</title>
+<meta content="10 справжніх пасток. 3 життя. Вижити в офіційних джунглях." name="description"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--navy:#16244c;--navy-d:#111a3a;--gold:#4636c9;--gold-l:#6d6ae0;--cream:#f4f6fb;--ink:#16244c;--mut:#5B6478;--line:#e6e9f0;--ok:#2E7D4F;--red:#B33A3A}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'IBM Plex Sans',sans-serif;background:linear-gradient(160deg,var(--navy),var(--navy-d));min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px;color:var(--ink)}
+.game{width:100%;max-width:460px;background:var(--cream);border-radius:20px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.4)}
+.top{background:var(--navy);color:#fff;padding:18px 20px;position:relative;overflow:hidden}
+.top h1{font-family:'IBM Plex Serif',serif;font-size:22px;color:#fff;line-height:1.2}
+.top p{font-size:12px;color:#B9C3D6;margin-top:4px}
+.zycie{display:flex;gap:5px;position:absolute;top:16px;right:16px;font-size:15px}
+.zycie span.dead{filter:grayscale(1);opacity:.35;transform:scale(.85)}
+.stamps{display:flex;gap:6px;padding:12px 20px;background:#fff;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.stampslot{width:30px;height:30px;border:2px dashed var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;color:#C8C2B4;transition:.3s}
+.stampslot.won{border:2.5px solid var(--ok);color:var(--ok);animation:pop .45s cubic-bezier(.2,1.5,.4,1)}
+.stampslot.lost{border:2.5px solid var(--red);color:var(--red);animation:shake .4s}
+@keyframes pop{0%{transform:scale(.4) rotate(-20deg)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.body{padding:20px 20px 24px}
+.scen{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.pyt{font-family:'IBM Plex Serif',serif;font-size:19.5px;font-weight:700;color:var(--navy);line-height:1.3;margin-bottom:16px;min-height:96px}
+.odp{display:flex;flex-direction:column;gap:10px}
+.odp button{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:13px;font-family:inherit;font-size:14px;text-align:left;cursor:pointer;transition:.2s;color:var(--ink)}
+.odp button:active{transform:scale(.98)}
+.odp button.ok{background:#EEF7F1;border-color:var(--ok);color:var(--ok);font-weight:700}
+.odp button.zle{background:#FBEEEE;border-color:var(--red);color:var(--red)}
+.fb{margin-top:14px;border-radius:12px;padding:13px;font-size:13px;line-height:1.5;display:none}
+.fb.show{display:block;animation:fadein .3s}
+.fb.good{background:#EEF7F1;border:1px solid #BFE0CC}
+.fb.bad{background:#FBEEEE;border:1px solid #E8C4C4}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+.next{margin-top:14px;width:100%;background:var(--gold);color:var(--navy);border:none;border-radius:10px;padding:13px;font-family:inherit;font-weight:800;font-size:14.5px;cursor:pointer;display:none}
+.next.show{display:block}
+.final{text-align:center;display:none;padding:8px 0}
+.final .medal{width:96px;height:96px;margin:0 auto 14px;border-radius:50%;border:3px solid var(--gold);display:flex;align-items:center;justify-content:center;font-size:40px;animation:pop .6s cubic-bezier(.2,1.5,.4,1)}
+.final h2{font-family:'IBM Plex Serif',serif;font-size:25px;color:var(--navy);margin-bottom:6px}
+.final p{font-size:14px;color:var(--mut);margin-bottom:16px}
+.final .cta{display:block;background:var(--navy);color:#fff;text-decoration:none;font-weight:800;font-size:14.5px;padding:14px;border-radius:12px;margin-bottom:10px}
+.final .cta.gold{background:var(--gold);color:var(--navy)}
+.again{background:none;border:none;color:var(--mut);font-size:12.5px;text-decoration:underline;cursor:pointer;font-family:inherit}
+.disc{font-size:10.5px;color:#9AA3B5;margin-top:16px;line-height:1.4}
+.pasek{height:6px;background:var(--line)}
+.pasek div{height:100%;width:0;background:var(--gold);transition:width .4s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* COSC-CANON-HEADER — ujednolicony pasek (wzór: index.html) */
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(100deg,#6d28d9 0%,#4636c9 55%,#3b2fbf 100%);position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(19,32,58,.25)}
+.flagbar{height:8px;background:linear-gradient(to bottom,#f5f5f5 50%,#d4213d 50%);border-bottom:1px solid rgba(22,36,76,.18);position:sticky;top:66px;z-index:49}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo .name{color:#fff;font-size:14px;line-height:1.3;font-weight:600;max-width:220px;font-family:'IBM Plex Serif',serif}
+.flag{flex-shrink:0;width:44px;height:29px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.4);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.flag-pl{flex-direction:column;width:34px;height:34px;border-radius:6px;margin-left:4px}
+.flag-pl .fw{flex:1;width:100%;background:#f5f5f5}
+.flag-pl .fr{flex:1;width:100%;background:#d4213d}
+.menu{display:flex;gap:24px;align-items:center}
+.menu a{color:#E9ECF3;text-decoration:none;font-size:14px;font-weight:500}
+.menu a:hover{color:#6d6ae0}
+.menu a.on{color:#6d6ae0}
+.lang{display:flex;gap:2px;border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:2px}
+.lang a{padding:4px 8px;font-size:11.5px;font-weight:700;border-radius:6px;text-decoration:none;color:#cfd6e4}
+.lang a.on{background:#4636c9;color:#16244c}
+.burger{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer}
+@media(max-width:900px){
+  header .nav{position:relative;justify-content:center}
+  header .logo{justify-content:center;text-align:center}
+  .lang{position:absolute;right:54px;top:50%;transform:translateY(-50%)}
+  .burger{display:block;position:absolute;right:14px;top:50%;transform:translateY(-50%)}
+  .menu{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;background:#2f2699;padding:6px 0;box-shadow:0 12px 24px rgba(0,0,0,.25);z-index:48}
+  .menu.open{display:flex}
+  .menu a{padding:13px 22px;width:100%;font-size:15px;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+
+</style>
+<style id="fix-mobilny-2026-07-25">
+/* Poprawka mobilna: flaga PL nie nachodzi na logo, tytul hero nie jest uciety */
+@media(max-width:900px){
+  header .nav{justify-content:flex-start;padding-right:104px;box-sizing:border-box}
+  header .logo{justify-content:flex-start;text-align:left}
+  header .logo .flag-pl{display:flex!important;width:34px;height:34px}
+  header .logo .name{max-width:none}
+  .hero h1{font-size:clamp(23px,6.4vw,44px);overflow-wrap:break-word}
+}
+</style>
+
+<meta content="article" property="og:type"/>
+
+<meta content="10 справжніх пасток. 3 життя. Вижити в офіційних джунглях." property="og:description"/>
+<meta content="https://cosc.org.pl/uk/gra-czy-dasz-sie-oszukac-v2.html" property="og:url"/>
+<meta content="https://cosc.org.pl/og/gra-czy-dasz-sie-oszukac-v2.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://cosc.org.pl/og/gra-czy-dasz-sie-oszukac-v2.png" name="twitter:image"/>
+
+<link href="/cosc-shared.css?v=all-20261106-1" rel="stylesheet"/>
+<script defer="" src="/cosc-shared.js?v=all-20261106-1"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Чи розпізнаєте ви шахрайство? 🕵️", "headline": "Чи розпізнаєте ви шахрайство? 🕵️", "url": "https://cosc.org.pl/uk/gra-czy-dasz-sie-oszukac-v2.html", "inLanguage": "uk", "description": "10 справжніх пасток. 3 життя. Вижити в офіційних джунглях."}</script><link href="https://cosc.org.pl/uk/gra-czy-dasz-sie-oszukac-v2.html" rel="canonical"/><link href="https://cosc.org.pl/gra-czy-dasz-sie-oszukac-v2.html" hreflang="pl" rel="alternate"/><link href="https://cosc.org.pl/en/gra-czy-dasz-sie-oszukac-v2.html" hreflang="en" rel="alternate"/><link href="https://cosc.org.pl/es/gra-czy-dasz-sie-oszukac-v2.html" hreflang="es" rel="alternate"/><link href="https://cosc.org.pl/uk/gra-czy-dasz-sie-oszukac-v2.html" hreflang="uk" rel="alternate"/><link href="https://cosc.org.pl/ru/gra-czy-dasz-sie-oszukac-v2.html" hreflang="ru" rel="alternate"/><link href="https://cosc.org.pl/fr/gra-czy-dasz-sie-oszukac-v2.html" hreflang="fr" rel="alternate"/><link href="https://cosc.org.pl/gra-czy-dasz-sie-oszukac-v2.html" hreflang="x-default" rel="alternate"/><link href="/dzialy.css" rel="stylesheet"/><meta property="og:title" content="Чи розпізнаєте ви шахрайство? 🕵️"/><meta name="twitter:title" content="Чи розпізнаєте ви шахрайство? 🕵️"/></head>
+<body class="cosc-unified cosc-game">
+<header id="site-header"></header><nav class="section-return"><a href="/uk/quizy.html">← Тести</a></nav>
+<div aria-hidden="true" class="flagbar"></div>
+<div class="game">
+<div class="top">
+<h1>Чи розпізнаєте ви шахрайство? 🕵️</h1>
+<p>10 справжніх пасток. 3 життя. Вижити в офіційних джунглях.</p>
+<div class="zycie" id="zycie"><span>❤️</span><span>❤️</span><span>❤️</span></div>
+</div>
+<div class="pasek"><div id="pas"></div></div>
+<div class="stamps" id="stamps"></div>
+<div class="body">
+<div id="quiz">
+<div class="scen" id="scen"></div>
+<div class="pyt" id="pyt"></div>
+<div class="odp" id="odp"></div>
+<div class="fb" id="fb"></div>
+<button class="next" id="next">Наступна ситуація →</button>
+</div>
+<div class="final" id="final">
+<div class="medal" id="medal">🏆</div>
+<h2 id="f-tit"></h2>
+<p id="f-txt"></p>
+<a class="cta gold" href="https://wa.me/48539999549">Запитайте про свою ситуацію в WhatsApp - безкоштовно</a>
+<a class="cta" href="/uk/uslugi.html">Подивіться, як ми дійсно допомагаємо</a>
+<button class="again" onclick="location.reload()">Грати знову</button>
+</div>
+<p class="disc">Вікторина призначена для освітніх і розважальних цілей і не є юридичною консультацією. Описані ситуації потребують індивідуальної правової оцінки – правовий стан станом на липень 2026 року вимагає перевірки. Центр обслуговування іноземців.</p>
+</div>
+</div>
+<script>
+const Q=[
+ {s:"Пастка 1 · «Інтернет-юрист»",p:"Ви знаходите «адвоката з польських справ». Він не володіє польською, але стверджує, що знає польське законодавство. Обіцяє заявку та «прискорення в офісі». Я хочу передоплату. що ти робиш",
+  o:["Я плачу – він говорить моєю мовою, розуміє мене","СТОП. Я перевіряю, хто він, перш ніж щось платити","Половину оплачую, решту карткою"],ok:1,
+  g:"браво Адвокат, який веде справи в Польщі, повинен знати польську мову – цією мовою він пише листи і читає справи. «Прискорити в офісі» не купиш. Найнадійніший вибір: польський адвокат з адвокатською фірмою в Польщі - його можна перевірити в реєстрах, він має адресу, професійну відповідальність і він не поїде раптово з країни, покинувши вашу справу.",
+  b:"Ви щойно втратили гроші. Після передоплати «адвокат» перестає відповідати на телефонні дзвінки – і часто просто виїжджає з країни. Той, хто не володіє польською і не має офісу в Польщі, не напише за вас жодного листа в офіс. Обирайте польського адвоката, якого можна знайти в реєстрах та за постійною адресою."},
+ {s:"Пастка 2 · Колишній роботодавець",p:"У заяві Ви вказали адресу компанії, в якій більше не працюєте. Контора надсилає туди повістку. Колишній роботодавець нікому не розповідає. З чим ти стикаєшся?",
+  o:["Нічого — контора сама мене знайде","Пропущений дзвінок може завершити справу і навіть призвести до рішення про зобов’язання повернутися","З офісу вам подзвонять, якщо станеться щось важливе"],ok:1,
+  g:"точно. Кореспонденція, надіслана на вказану адресу, зазвичай вважається доставленою. Пропущена повістка = формальні недоліки = втрачена справа. ЗАВЖДИ оновлюйте свою адресу та контактну інформацію в офісі.",
+  b:"На жаль, офіс вважає доставленим лист, надісланий на вказану адресу, навіть якщо ви його ніколи не бачили. Так люди втрачають справи та легальне перебування. Оновлюйте свою адресу негайно після будь-яких змін!"},
+ {s:"Пастка 3 \"Я підбадьорю тебе\"",p:"Посередник шепоче: «У мене в офісі друг, за 2000 злотих ваша справа піде в першу чергу». що ти робиш",
+  o:["Я плачу – всі так роблять","Я відмовляюся. Це запропонований злочин, який може знищити МОЮ справу","Торгуюсь до 1000 зл"],ok:1,
+  g:"так! Це корупційна пропозиція - злочин, який стосується і ВАС. Навіть спроба може означати відмову, внесення до реєстру та заборону в’їзду. Юридичне «прискорення» означає лише: повну заявку без недоліків та нагадування згідно з процедурою.",
+  b:"жахливо. Ви щойно брали участь у корупції – злочині, який може закінчити вашу справу, призвести до внесення до реєстру та заборони в’їзду. А «друга по офісу» найчастіше... не існує."},
+ {s:"Пастка 4 · Фіктивний договір",p:"У вас немає роботи, а вона вам потрібна для картки. Хтось пропонує: «Можна купити трудовий договір – тільки на папері, 3000 злотих». що ти робиш",
+  o:["Купую – папір є папір","Я відмовляюся. Фіктивні документи – це злочин і програш","Купую, але домовлюсь про нижчу ціну"],ok:1,
+  g:"браво Використання фіктивних документів є злочином. Офіси перевіряють роботодавців (ZUS, інспекції). Виявлення = відмова, можлива заборона на в'їзд і кримінальна справа. Краще справжня робота за нижчою ставкою, ніж фальшива.",
+  b:"Катастрофа. Офіси перевіряють роботодавців у ZUS та проводять перевірки. Фіктивний договір = відмова, ризик заборони в'їзду та кримінальної справи. 3000 злотих пішли на власну проблему."},
+ {s:"Пастка 5 Паспорт в \"депозит\"",p:"У «допоміжному офісі» кажуть: залиште паспорт у нас на час розгляду справи, так буде швидше. що ти робиш",
+  o:["Залишу це на цьому – професіонали знають краще","Ніколи. Мені потрібні лише скани – паспорт залишається зі мною","Залишаю при отриманні"],ok:1,
+  g:"так! Паспорт - ВАШ документ. Для звернення до MOS достатньо сканів. Вилучення чужого паспорта є інструментом тиску і залежності – може бути складом злочину.",
+  b:"Небезпечно! Без паспорта ви віддані на милість «контори». Це класичний метод клієнтозалежності. Для справи достатньо сканів - оригінал ви показуєте в офіс тільки при виклику."},
+ {s:"Пастка 6 · Аплікація з паперу",p:"Липень 2026 року. Подруга радить: «Роздрукуйте заявку на картку і надішліть поштою, я так робив у 2024 році, вийшло». що ти робиш",
+  o:["Слухаю друга – у нього вийшло","Подаю онлайн через систему МОС - з 27.04.2026 тільки так","Роздруківку відношу особисто в офіс"],ok:1,
+  g:"точно! З 27 квітня 2026 року заяви на проживання подаються ТІЛЬКИ в електронному вигляді через MOS. Паперову заявку не розглядатимуть – і ви можете втратити термін і законне перебування. Поради колег можуть бути застарілими.",
+  b:"Пастка застарілих порад! З 27 квітня 2026 року паперові заяви не розглядаються. Ви втратите побачення, а разом з ним і законне перебування. Закони змінюються; ваш друг не несе відповідальності за вашу справу."},
+ {s:"Пастка 7 · Юрист роботодавця",p:"Роботодавець: «Наш юрист веде ваш графік, вам нічого не потрібно знати». Ви втрачаєте роботу під час розгляду справи. Чий адвокат вам тепер допоможе?",
+  o:["Той самий — знає мою справу","Ніхто - Юрист компанії працював у компанії. Мені потрібен свій","Офіс автоматично мені допоможе"],ok:1,
+  g:"Це вірно. Адвокат роботодавця представляє роботодавця - коли ви більше не є працівником, ви більше не є його бізнесом. Найкращий юрист - це юрист НЕЗАЛЕЖНИЙ ВІД роботодавця, який працює тільки на вас. Майте свій і ЗАВЖДИ знайте, що відбувається у вашій справі.",
+  b:"Болючий урок: юрист компанії зник разом із роботою. Про дзвінки вам ніхто не повідомляв. Ваша карта, ваша справа - ваш адвокат. Ніколи не відмовляйтеся від контролю над власною долею."},
+ {s:"Пастка 8 · Безвізові дні",p:"Ви з Бразилії, в Польщі без візи. Як довго ви можете легально перебувати в Шенгенській зоні?",
+  o:["90 днів протягом будь-якого 180-денного періоду","180 днів у календарному році","Скільки я хочу, якщо у мене є зворотний квиток"],ok:0,
+  g:"Так – 90 днів у будь-якому 180-денному періоді, рахуючи назад. Хочеш залишитися довше? Подайте заявку на проживання ДО закінчення ліміту - під час вашого законного перебування.",
+  b:"НІ! Обмеження 90/180. Кожен день понад ліміт = нелегальне перебування, ризик заборони в'їзду на всю шенгенську зону. Лічте свої дні - і дійте, поки вони не закінчилися."},
+ {s:"Пастка 9 · Проігнорований лист",p:"Ви отримуєте листа з офісу польською мовою. Ви нічого не розумієте, тому відкладаєте «на потім». Минає місяць. Що могло статися?",
+  o:["Нічого – офіс нагадає","Термін повістки пройшов. Справу можна було закрити","Офіс надішле англійську версію"],ok:1,
+  g:"точно. Офіційні листи мають ТЕРМІНИ - часто 7 або 14 днів. Перевищення цих меж може означати залишення справи без розгляду. Не розумієте написане? Сфотографуй і надішлеш комусь, хто розуміє - ТОЙ ЖЕ ДЕНЬ.",
+  b:"На жаль, у цьому листі було зазначено 7-денний термін для усунення недоліків. Пройшов. Офіси не надсилають нагадувань чи перекладів. Кожен лист з офісу = терміново, навіть якщо ви його не розумієте."},
+ {s:"Пастка 10 · «Віза від агента» до прибуття",p:"Ви все ще у своїй країні. Агент Facebook пропонує «гарантовану польську робочу візу» за 2000 доларів США, що оплачується заздалегідь банківським переказом. що ти робиш",
+  o:["Плачу – хочу швидше піти","Перевіряю: тільки польське консульство видає візу, а пропозиції роботи перевіряю на джерелі","Я плачу половину зараз, а половину в аеропорту"],ok:1,
+  g:"браво Візу видає тільки польський консул – жоден агент не може її «гарантувати». Перевірте роботодавця (KRS/CEIDG), вимагайте документи, не платіть стороннім наперед. Тисячі людей втрачають свої заощадження ще до виїзду.",
+  b:"Ви щойно поповнили рахунок шахрая. Віза видається ТІЛЬКИ польським консульством. «Гарантована віза від Facebook-агента» – одна з найпоширеніших схем пограбування людей, які мріють працювати в Європі."}
+];
+let i=0,score=0,lives=3;
+const stamps=document.getElementById('stamps');
+Q.forEach(()=>{const d=document.createElement('div');d.className='stampslot';d.textContent='✦';stamps.appendChild(d)});
+function show(){
+ const q=Q[i];
+ document.getElementById('scen').textContent=q.s;
+ document.getElementById('pyt').textContent=q.p;
+ document.getElementById('pas').style.width=(i/Q.length*100)+'%';
+ const box=document.getElementById('odp');box.innerHTML='';
+ q.o.forEach((t,k)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>pick(k,b);box.appendChild(b)});
+ const fb=document.getElementById('fb');fb.className='fb';fb.textContent='';
+ document.getElementById('next').classList.remove('show');
+}
+function pick(k,btn){
+ const q=Q[i],fb=document.getElementById('fb'),good=k===q.ok;
+ document.querySelectorAll('#odp button').forEach((b,j)=>{b.disabled=true;if(j===q.ok)b.classList.add('ok')});
+ if(!good){btn.classList.add('zle');lives--;
+  const hearts=document.querySelectorAll('#zycie span');
+  if(hearts[lives])hearts[lives].classList.add('dead');
+  if(navigator.vibrate)navigator.vibrate([30,40,30]);
+ }else{score++;if(navigator.vibrate)navigator.vibrate(15)}
+ fb.textContent=good?q.g:q.b;fb.classList.add('show',good?'good':'bad');
+ const slot=stamps.children[i];slot.classList.add(good?'won':'lost');slot.textContent=good?'✓':'✕';
+ document.getElementById('next').textContent=(lives===0||i===Q.length-1)?'Дивіться результат →':'Наступна ситуація →';
+ document.getElementById('next').classList.add('show');
+}
+document.getElementById('next').onclick=()=>{
+ i++;
+ if(i<Q.length&&lives>0){show()}else{
+  document.getElementById('quiz').style.display='none';
+  document.getElementById('pas').style.width='100%';
+  const f=document.getElementById('final');f.style.display='block';
+  const t=document.getElementById('f-tit'),x=document.getElementById('f-txt'),m=document.getElementById('medal');
+  if(lives===0){m.textContent='💸';t.textContent='Шахраї вас розорили!';x.textContent=`Після цього ви втратили 3 життя ${i} пастки. У реальному житті немає другого шансу. Пам’ятайте одне: найкращий адвокат – це незалежний польський адвокат – він не зникне, не піде і працює тільки для вас.`}
+  else if(score===10){m.textContent='🏆';t.textContent='Майстер виживання! 10/10';x.textContent='Ніхто вас не обдурить. Але навіть чемпіону не обов’язково боротися поодинці – ми дбаємо про дедлайни, листи та офіси, ви живете своїм життям.'}
+  else if(score>=8){m.textContent='🥈';t.textContent=`Дуже добре! ${score}/10`;x.textContent='У вас чудова інтуїція, але зауважте: пастки, в які ви потрапляєте, є найдорожчими. Один із них насправді коштує футляр чи тисячі злотих.'}
+  else if(score>=5){m.textContent='😬';t.textContent=`Обережно! ${score}/10`;x.textContent='Половина пасток спіймала вас. Цією половиною заробляють на життя шахраї. Перш ніж платити комусь або щось підписувати - запитайте того, хто на вас працює.'}
+  else{m.textContent='🆘';t.textContent=`тривога! ${score}/10`;x.textContent='Ви не можете вижити в офіційних джунглях поодинці - і вам не потрібно. Напишіть нам, поки хтось не скористався вашим невіглаством. Перша розмова нічого не коштує.'}
+ }
+};
+show();
+</script>
+<!-- Znak marki COSC -->
+<div id="cosc-brand" style="position:fixed;left:14px;bottom:14px;z-index:99999;display:flex;align-items:center;gap:9px;background:rgba(19,32,58,.85);border:1px solid rgba(201,169,97,.6);border-radius:999px;padding:7px 16px 7px 8px;pointer-events:none;font-family:'Inter',Arial,sans-serif;backdrop-filter:blur(2px)">
+<span style="width:26px;height:26px;border:1.5px solid #4636c9;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#4636c9;font-size:11px;font-weight:700;font-family:'IBM Plex Serif',Georgia,serif">CO</span>
+<span style="color:#f4f6fb;font-size:12.5px;font-weight:600;letter-spacing:.02em">Центр обслуговування іноземців</span>
+</div>
+<script>
+(function(){var b=document.querySelector('.burger'),m=document.querySelector('.menu');if(b&&m){b.addEventListener('click',function(){m.classList.toggle('open')});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open')})});}})();
+</script>
+<script src="/site-header.js?v=all-20261106-1"></script>
+
+</body>
+</html>

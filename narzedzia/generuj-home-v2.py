@@ -92,4 +92,7 @@ for lang in gen.LANGS:
   output=output.replace(str(tag),replacement)
  if lang=='es': output=output.replace('/kontakt.html?temat=studia','/es/contacto.html?temat=studia').replace('CALCULADORA SCHENGEN EN POLACO','CALCULADORA SCHENGEN EN ESPAÑOL')
  if lang=='en': output=output.replace('/kontakt.html?temat=studia','/en/contact.html?temat=studia')
+ for item in json.loads((REPO/'narzedzia/dzialy.json').read_text('utf8'))['items']:
+  output=output.replace('href="/'+item['urls']['pl']+'"','href="/'+item['urls'][lang]+'"')
+ output=output.replace('href="artykuly.html" style=','href="analizy.html" style=')
  save(lang+'/index.html',output)

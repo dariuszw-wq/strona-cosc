@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- SEO: tytuł ≤ ~60 znaków + marka -->
+<title>Перевірка документації працівників | COSC</title>
+<!-- SEO: opis 140–160 znaków, ze słowem kluczowym -->
+<meta content="Документація співробітників є подвійним доказом в аудиті: вона підтверджує виконання обов'язків, а її недоліки працюють на шкоду перевіряється - також при оці" name="description"/>
+
+<meta content="article" property="og:type"/>
+
+<meta content="Документація співробітників є подвійним доказом в аудиті: вона підтверджує виконання обов'язків, а її недоліки працюють на шкоду перевіряється - також при оці" property="og:description"/>
+<meta content="https://cosc.org.pl/uk/artykul-pip-kontrola-dokumentacji-pracowniczej.html" property="og:url"/>
+<meta content="https://cosc.org.pl/og/artykul-pip-kontrola-dokumentacji-pracowniczej.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://cosc.org.pl/og/artykul-pip-kontrola-dokumentacji-pracowniczej.png" name="twitter:image"/>
+
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--navy:#16244c;--navy-d:#111a3a;--gold:#4636c9;--gold-l:#6d6ae0;--cream:#f4f6fb;--ink:#16244c;--mut:#5B6478;--line:#e6e9f0;--ok:#2E7D4F;--red:#d4213d}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'IBM Plex Sans',sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:16.5px}
+h1,h2,h3{font-family:'IBM Plex Serif',serif;color:var(--navy);line-height:1.15}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(100deg,#6d28d9 0%,#4636c9 55%,#3b2fbf 100%);padding:14px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;max-width:1120px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:600;font-size:14px}
+.logo .mark{width:38px;height:38px;border:1.5px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Serif',serif;font-weight:700;color:var(--gold);font-size:14px}
+header a.back{color:var(--gold-l);text-decoration:none;font-size:13.5px;font-weight:600}
+.hero{background:linear-gradient(160deg,#4636c9,#2f2699);color:#fff;padding:52px 0 44px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.hero h1{color:#fff;font-size:clamp(30px,4.4vw,44px);font-weight:600;max-width:760px}
+.meta{margin-top:16px;font-size:13.5px;color:#B9C2D4}
+article{padding:44px 0 20px}
+article h2{font-size:29px;margin:38px 0 14px}
+article h3{font-size:22px;margin:26px 0 10px}
+article p{margin:0 0 14px}
+article ol,article ul{margin:0 0 16px 22px}
+article li{margin-bottom:8px}
+.toc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin-bottom:8px}
+.toc strong{color:var(--navy)}
+.toc ol{margin:10px 0 0 20px}
+.box{background:#fff;border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:18px 22px;margin:22px 0;box-shadow:0 2px 10px rgba(19,32,58,.06)}
+.box.warn{border-left-color:#B33A3A}
+.box strong{color:var(--navy)}
+.step{display:flex;gap:16px;margin:18px 0}
+.step .n{flex:0 0 40px;height:40px;border-radius:50%;background:var(--navy);color:var(--gold);font-family:'IBM Plex Serif',serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
+.cta{background:linear-gradient(160deg,#4636c9,#2f2699);color:#fff;border-radius:16px;padding:32px;margin:40px 0;text-align:center}
+.cta h2{color:#fff;margin:0 0 10px}
+.cta p{color:#dce4f5;max-width:520px;margin:0 auto 18px}
+/* Przycisk CTA: białe tło + CZERWONY napis (standard COSC) */
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;padding:14px 28px;border-radius:10px;background:#fff;color:var(--red)}
+.disclaimer{font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding:22px 0 8px;margin-top:34px}
+.disclaimer a{color:var(--navy)}
+footer{background:var(--navy);color:#B9C2D4;text-align:center;font-size:13px;padding:22px 16px;margin-top:36px}
+
+.flagbar{height:8px;background:linear-gradient(to bottom,#f5f5f5 50%,#d4213d 50%);border-bottom:1px solid rgba(22,36,76,.18)}
+.flag{flex-shrink:0;width:40px;height:26px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.4);overflow:hidden;display:inline-flex;align-items:center;justify-content:center}
+.flag-ue{background:#1e3a8a}
+.flag-pl{flex-direction:column;display:inline-flex}
+.flag-pl .fw{flex:1;width:100%;background:#f5f5f5}
+.flag-pl .fr{flex:1;width:100%;background:#d4213d}
+.logo{display:inline-flex;align-items:center;gap:10px}
+
+/* COSC-CANON-HEADER — ujednolicony pasek (wzór: index.html) */
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(100deg,#6d28d9 0%,#4636c9 55%,#3b2fbf 100%);position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(19,32,58,.25)}
+.flagbar{height:8px;background:linear-gradient(to bottom,#f5f5f5 50%,#d4213d 50%);border-bottom:1px solid rgba(22,36,76,.18);position:sticky;top:66px;z-index:49}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo .name{color:#fff;font-size:14px;line-height:1.3;font-weight:600;max-width:220px;font-family:'IBM Plex Serif',serif}
+.flag{flex-shrink:0;width:44px;height:29px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.4);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.flag-pl{flex-direction:column;width:34px;height:34px;border-radius:6px;margin-left:4px}
+.flag-pl .fw{flex:1;width:100%;background:#f5f5f5}
+.flag-pl .fr{flex:1;width:100%;background:#d4213d}
+.menu{display:flex;gap:24px;align-items:center}
+.menu a{color:#E9ECF3;text-decoration:none;font-size:14px;font-weight:500}
+.menu a:hover{color:#6d6ae0}
+.menu a.on{color:#6d6ae0}
+.lang{display:flex;gap:2px;border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:2px}
+.lang a{padding:4px 8px;font-size:11.5px;font-weight:700;border-radius:6px;text-decoration:none;color:#cfd6e4}
+.lang a.on{background:#4636c9;color:#16244c}
+.burger{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer}
+@media(max-width:900px){
+  header .nav{position:relative;justify-content:center}
+  header .logo{justify-content:center;text-align:center}
+  .lang{position:absolute;right:54px;top:50%;transform:translateY(-50%)}
+  .burger{display:block;position:absolute;right:14px;top:50%;transform:translateY(-50%)}
+  .menu{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;background:#2f2699;padding:6px 0;box-shadow:0 12px 24px rgba(0,0,0,.25);z-index:48}
+  .menu.open{display:flex}
+  .menu a{padding:13px 22px;width:100%;font-size:15px;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+</style>
+<style id="fix-mobilny-2026-07-25">
+@media(max-width:900px){
+  header .nav{justify-content:flex-start;padding-right:104px;box-sizing:border-box}
+  header .logo{justify-content:flex-start;text-align:left}
+  header .logo .flag-pl{display:flex!important;width:34px;height:34px}
+  header .logo .name{max-width:none}
+  .hero h1{font-size:clamp(23px,6.4vw,44px);overflow-wrap:break-word}
+}
+</style>
+
+<link href="/cosc-shared.css?v=all-20261106-1" rel="stylesheet"/>
+<script defer="" src="/cosc-shared.js?v=all-20261106-1"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "Перевірка документації працівників", "headline": "Перевірка документації працівників", "url": "https://cosc.org.pl/uk/artykul-pip-kontrola-dokumentacji-pracowniczej.html", "inLanguage": "uk", "description": "Документація співробітників є подвійним доказом в аудиті: вона підтверджує виконання обов'язків, а її недоліки працюють на шкоду перевіряється - також при оці"}</script><link href="https://cosc.org.pl/uk/artykul-pip-kontrola-dokumentacji-pracowniczej.html" rel="canonical"/><link href="https://cosc.org.pl/artykul-pip-kontrola-dokumentacji-pracowniczej.html" hreflang="pl" rel="alternate"/><link href="https://cosc.org.pl/en/artykul-pip-kontrola-dokumentacji-pracowniczej.html" hreflang="en" rel="alternate"/><link href="https://cosc.org.pl/es/artykul-pip-kontrola-dokumentacji-pracowniczej.html" hreflang="es" rel="alternate"/><link href="https://cosc.org.pl/uk/artykul-pip-kontrola-dokumentacji-pracowniczej.html" hreflang="uk" rel="alternate"/><link href="https://cosc.org.pl/ru/artykul-pip-kontrola-dokumentacji-pracowniczej.html" hreflang="ru" rel="alternate"/><link href="https://cosc.org.pl/fr/artykul-pip-kontrola-dokumentacji-pracowniczej.html" hreflang="fr" rel="alternate"/><link href="https://cosc.org.pl/artykul-pip-kontrola-dokumentacji-pracowniczej.html" hreflang="x-default" rel="alternate"/><link href="/dzialy.css" rel="stylesheet"/><meta property="og:title" content="Перевірка документації працівників"/><meta name="twitter:title" content="Перевірка документації працівників"/></head>
+<body class="cosc-unified cosc-document">
+<!-- ===== PASEK NAGŁÓWKA (nie zmieniać) ===== -->
+<header id="site-header"></header><nav class="section-return"><a href="/uk/analizy.html">← Статті та аналіз</a></nav>
+<div aria-hidden="true" class="flagbar"></div>
+<!-- ===== HERO ===== -->
+<div class="hero cosc-page-intro"><div class="wrap">
+<span class="eyebrow">Офіси · Трудове право</span>
+<h1>Перевірка документації працівників</h1>
+<div class="meta">Дата публікації: 8 вересня 2026 · Автор: Dariusz Włodarczyk TRC Law Firm · Час читання: прибл. 6 хв</div>
+</div></div>
+<!-- ===== TREŚĆ ===== -->
+<article><img alt="" class="guide-photo" height="334" src="/img/poradnik-11.jpg" width="506"/><div class="wrap">
+<p>Документація співробітників є подвійним доказом в аудиті: вона підтверджує виконання обов'язків, а її недоліки працюють на шкоду перевіряється - також при оцінці характеру контракту. Нижче наведені обсяг, форма та терміни зберігання.</p>
+<!-- Spis treści: pozycje = liczba sekcji H2 -->
+<div class="toc"><strong>Зміст</strong>
+<ol>
+<li><a href="#sek1">Зобов'язання та його обсяг</a></li>
+<li><a href="#sek2">Термін зберігання</a></li>
+<li><a href="#sek3">Документальне оформлення осіб за цивільно-правовими договорами</a></li>
+<li><a href="#sek4">Чому дефіцит коштує дорожче, ніж раніше</a></li>
+<li><a href="#zrodla">Правова основа та джерела</a></li>
+</ol></div>
+<h2 id="sek1">1. Зобов'язання та його обсяг</h2>
+<p>Роботодавець зобов’язаний вести та зберігати в паперовій або електронній формі документацію з питань, пов’язаних з трудовими відносинами, та особові справи працівників (ст. 94 п. 9а КЗпП). Детальний обсяг і порядок ведення документації визначено в розпорядженні Міністра сім’ї, праці та соціальної політики від 10 грудня 2018 року про документацію працівників (Зак. вісник, 2369 зі змінами).</p>
+<p>Електронна форма прирівнюється до паперової - документація, що ведеться і зберігається в електронній формі, прирівнюється до документації, що ведеться і зберігається в паперовій формі (ст. 94(8) КЗпП).</p>
+<h2 id="sek2">2. Термін зберігання</h2>
+<p>Роботодавець зберігає документацію працівника у спосіб, який гарантує її конфіденційність, цілісність, повноту та доступність, в умовах, що не становлять ризику пошкодження або знищення, протягом періоду роботи та протягом 10 років після закінчення календарного року, в якому трудові відносини були припинені або закінчилися, якщо окремими нормативними актами не передбачено більший строк зберігання (стаття 94, пункт 9б КЗпП).</p>
+<p>Десятирічний термін поширюється не на всі трудові відносини - для тих, хто працевлаштований до 1 січня 2019 року, застосовуються перехідні положення Закону від 10 січня 2018 року про внесення змін до деяких законів у зв'язку зі скороченням строків зберігання картотеки працівників та їх електронізацією (Зак. вісник, ст. 357 із змінами).</p>
+<div class="box"><strong>Це перевага для дистанційного керування.</strong> Документація, що зберігається в електронному вигляді, дозволяє вам відповісти на запит згідно зі статтею 23(1). 1 п. 5 Закону про ПІП без заповнення паперових файлів - і інспектор має право робити копії документів в електронній формі (ст. 23 (1) п. 8 цього Закону).</div>
+<h2 id="sek3">3. Документальне оформлення осіб за цивільно-правовими договорами</h2>
+<p>Поправка розширила вимогу інспектора, щоб включити документи, що стосуються осіб, які виконують роботу не на основі трудових відносин (стаття 23(1)(5) Закону про PIP). Положення про документацію працівників не поширюється на виконавців, але їх документація підлягає перевірці в такому ж порядку.</p>
+<p>Як мінімум, це включає договір, рахунки-фактури, підтвердження оплати та підтвердження кількості годин виконання замовлення або надання послуг, що вимагається положеннями Закону від 10 жовтня 2002 року про мінімальну заробітну плату.</p>
+<h2 id="sek4">4. Чому дефіцит коштує дорожче, ніж раніше</h2>
+<p>До 7 липня 2026 року недоліки в документації передбачали передусім кримінальну відповідальність. З 8 липня 2026 року вони набувають матеріальної сили: стаття 34(1) 2e Закону про PIP передбачає, що якщо зібрані докази не дозволяють визначити тип договору, вказується безстроковий договір; місце роботи - юридична адреса роботодавця; робочий час - повний робочий день; розмір винагороди - мінімальна винагорода за працю.</p>
+<p>Відсутність документів призводить не до припинення справи, а до застосування презумпцій. Їх напрямок рівномірно несприятливий для підконтрольного суб'єкта.</p>
+<div class="box warn"><strong>Неведення записів є правопорушенням.</strong> Частина 1 статті 281 КЗпП охоплює, серед іншого, неведення службової документації та її зберігання в умовах, які можуть створювати ризик пошкодження або знищення. Загроза після поправки: від 2000 до 60 000 злотих.</div>
+<!-- ===== PANEL CTA (OBOWIĄZKOWY, NA KOŃCU) =====
+     niebieskie tło · napisy białe · przycisk z CZERWONYM napisem -->
+<div class="cta">
+<h2>Бажаєте перед перевіркою перевірити повноту файлів?</h2>
+<p>Перевіримо обсяг і структуру документації співробітників, терміни зберігання і документацію підрядників - включно з підтвердженням кількості годин і документів іноземців.</p>
+<a class="btn" href="/uk/kontakt.html">Запишіться на безкоштовну консультацію</a>
+<!-- CTA w serwisie COSC prowadzi ZAWSZE na kontakt.html (spójność całego serwisu). Adresu wa.me nie stosujemy w artykułach COSC — to konwencja serwisu ekartapobytu.pl. -->
+</div>
+<!-- ===== NOTA PRAWNA + ŹRÓDŁA ===== -->
+<div class="disclaimer">
+<p><strong>Юридична інформація:</strong> Стаття носить виключно інформаційний характер і не є юридичною консультацією. Правовий статус: серпень 2026 р. (Закон від 13 квітня 2007 р. про Національну інспекцію праці, Законодавчий вісник 2024 р., п. 1712, зі змінами, внесеними Законом від 11 березня 2026 р., Законодавчий вісник 2026 р., п. 473). Кожен випадок індивідуальний - проконсультуйтеся з юристом перед прийняттям рішення. Адміністратор даних: Dariusz Włodarczyk TRC Law Firm.</p>
+<p class="src" id="zrodla"><strong>Правова база та джерела:</strong> Стаття 23, частина 1, пункти 5 і 8 і стаття 34, частина 2e Закону від 13 квітня 2007 року про Національну інспекцію праці (Законодавчий вісник за 2024 рік, пункт 1712, зі змінами); статті 94(9a) і (9b), стаття 94(8) і стаття 281(1) Кодексу законів про працю; Розпорядження Міністра сім’ї, праці та соціальної політики від 10 грудня 2018 року про документацію працівників (Зак. вісник, поз. 2369 із змінами); Закон від 10 січня 2018 р. «Про внесення змін до деяких законодавчих актів щодо скорочення строків зберігання справ працівників та їх електронної обробки» (Закон. вісник, ст. 357 із змінами); Закон від 10 жовтня 2002 р. про мінімальну заробітну плату. Текст акта про внесення змін: <a href="https://dziennikustaw.gov.pl/DU/2026/473" rel="noopener noreferrer nofollow" target="_blank">Законодавчий журнал 2026, п. 473</a>. Власне обговорення Центру обслуговування іноземців.</p>
+</div>
+</div></article>
+<!-- ====================================================================
+ REGULA REDAKCYJNA COSC (obowiazkowa): KAZDY artykul MUSI zawierac
+ sekcje "Powiazane artykuly" z MIN. 3 linkami wewnetrznymi do innych
+ artykulow z tego samego klastra tematycznego. Bez tego artykul jest
+ "sierota" i Google traktuje go jako mniej wazny.
+ Po dodaniu nowego artykulu uruchom ponownie silnik powiazan, aby
+ wpiac go w pierscien klastra (patrz: raport audytu SEO).
+===================================================================== -->
+<!-- POWIAZANE-ARTYKULY -->
+<style>.powiazane-artykuly{max-width:820px;margin:40px auto;padding:22px 26px;background:#f4f7fb;border:1px solid #d6e0ef;border-radius:12px;font-family:inherit}.powiazane-artykuly h2{font-size:1.15rem;margin:0 0 12px;color:#0b3a6f}.powiazane-artykuly ul{margin:0;padding-left:18px}.powiazane-artykuly li{margin:6px 0}.powiazane-artykuly a{color:#0b57d0;text-decoration:none}.powiazane-artykuly a:hover{text-decoration:underline}</style>
+<nav aria-label="Схожі статті" class="powiazane-artykuly"><h2>Схожі статті</h2><ul>
+<li><a href="/uk/artykul-pip-jakie-dokumenty-przygotowac.html">Які документи необхідно підготувати для перевірки Держпраці?</a></li>
+<li><a href="/uk/artykul-pip-kontrola-czasu-pracy-i-wynagrodzen.html">Контроль робочого часу та заробітної плати</a></li>
+<li><a href="/uk/artykul-pip-decyzja-stwierdzajaca-stosunek-pracy.html">Рішення ПІП, що підтверджує наявність трудових відносин</a></li>
+<li><a href="/uk/artykul-pip-outsourcing-kadr-i-ksiegowosci.html">ПІП контроль та аутсорсинг кадрів і бухгалтерії</a></li>
+</ul></nav>
+<!-- /POWIAZANE-ARTYKULY -->
+<footer>© COSC</footer>
+<script>
+(function(){var b=document.querySelector('.burger'),m=document.querySelector('.menu');if(b&&m){b.addEventListener('click',function(){m.classList.toggle('open')});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open')})});}})();
+</script>
+<script src="/site-header.js?v=all-20261106-1"></script>
+
+</body>
+</html>

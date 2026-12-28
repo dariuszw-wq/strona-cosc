@@ -279,6 +279,10 @@ def main():
     dicts = {lg: json.load(open('i18n/%s.json' % lg, encoding='utf-8'))['strings'] for lg in LANGS}
 
     pages = sorted(p for p in os.listdir('.') if p.endswith('.html'))
+    from pathlib import Path
+    catalog=json.loads(Path('narzedzia/dzialy.json').read_text('utf8'))
+    EXCLUDE.update(i['urls']['pl'] for i in catalog['items'])
+    EXCLUDE.update(['analizy.html','gry.html','quizy.html'])
     pages = [p for p in pages if p not in EXCLUDE and not any(re.search(r, p) for r in EXCLUDE_RE)]
     if os.path.exists('cudzoziemcy/index.html'): pages.append('cudzoziemcy/index.html')
 
@@ -383,3 +387,8 @@ if __name__ == '__main__':
     if 'cosc-modern' in open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read():
         import runpy
         runpy.run_path(os.path.join(ROOT, 'narzedzia', 'generuj-home-v2.py'))
+
+if __name__=='__main__':
+    import runpy
+    from pathlib import Path
+    runpy.run_path(str(Path(__file__).resolve().with_name('portal.py')),run_name='__main__')

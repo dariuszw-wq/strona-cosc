@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Путь к ВНЖ 🎲 | COSC</title>
+<meta content="Игра предназначена для образовательных и развлекательных целей и не является юридической консультацией. Игровые ситуации упрощены - легальный статус по состоя" name="description"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--navy:#16244c;--navy-d:#111a3a;--gold:#4636c9;--gold-l:#6d6ae0;--cream:#f4f6fb;--ink:#16244c;--mut:#5B6478;--line:#e6e9f0;--ok:#2E7D4F;--red:#B33A3A;--amber:#C07A1E}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'IBM Plex Sans',sans-serif;background:linear-gradient(160deg,var(--navy),var(--navy-d));min-height:100vh;display:flex;align-items:center;justify-content:center;padding:14px;color:var(--ink)}
+.game{width:100%;max-width:430px;background:var(--cream);border-radius:20px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.4)}
+.top{background:var(--navy);color:#fff;padding:16px 18px;display:flex;justify-content:space-between;align-items:center}
+.top h1{font-family:'IBM Plex Serif',serif;font-size:19px;color:#fff}
+.top .tury{font-size:11.5px;color:#B9C3D6;text-align:right}
+.top .tury b{display:block;color:var(--gold-l);font-size:16px;font-family:'IBM Plex Serif',serif}
+
+/* PLANSZA */
+.board{position:relative;padding:14px;background:
+ radial-gradient(circle at 85% 12%, rgba(201,169,97,.14), transparent 40%),
+ radial-gradient(circle at 10% 90%, rgba(27,42,74,.06), transparent 45%),#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.pole{aspect-ratio:1;border-radius:13px;border:1.5px solid var(--line);background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:17px;position:relative;transition:.3s}
+.pole small{font-size:8px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.04em;margin-top:2px;text-align:center;line-height:1.1;padding:0 2px}
+.pole.start{background:var(--navy);border-color:var(--navy)}
+.pole.start small{color:var(--gold-l)}
+.pole.meta{background:linear-gradient(135deg,#F4EFE4,#EAE0C9);border-color:var(--gold)}
+.pole.dobre{border-color:#BFE0CC;background:#F3FAF5}
+.pole.zle{border-color:#E8C4C4;background:#FDF6F6}
+.pole.aktywne{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,169,97,.3);transform:scale(1.05)}
+.pole.visited::after{content:"";position:absolute;inset:0;border-radius:12px;background:rgba(201,169,97,.08)}
+
+/* POSTAĆ — animowany ludzik */
+#hero{position:absolute;width:44px;height:56px;z-index:10;transition:left .55s cubic-bezier(.4,0,.2,1),top .55s cubic-bezier(.4,0,.2,1);pointer-events:none;filter:drop-shadow(0 6px 6px rgba(0,0,0,.25))}
+#hero svg{width:100%;height:100%}
+#hero .body-g{animation:idle 2.2s ease-in-out infinite;transform-origin:22px 46px}
+@keyframes idle{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.5px)}}
+#hero.walk .body-g{animation:walk .3s ease-in-out infinite}
+@keyframes walk{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-5px) rotate(3deg)}}
+#hero .arm-l{transform-origin:15px 26px}
+#hero .arm-r{transform-origin:29px 26px}
+#hero.walk .arm-l{animation:swingL .3s ease-in-out infinite}
+#hero.walk .arm-r{animation:swingR .3s ease-in-out infinite}
+@keyframes swingL{0%,100%{transform:rotate(22deg)}50%{transform:rotate(-22deg)}}
+@keyframes swingR{0%,100%{transform:rotate(-22deg)}50%{transform:rotate(22deg)}}
+#hero .leg-l{transform-origin:19px 38px}
+#hero .leg-r{transform-origin:25px 38px}
+#hero.walk .leg-l{animation:swingL .3s ease-in-out infinite}
+#hero.walk .leg-r{animation:swingR .3s ease-in-out infinite}
+#hero.happy .body-g{animation:jump .5s ease-in-out 3}
+@keyframes jump{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+#hero.sad{filter:drop-shadow(0 6px 6px rgba(0,0,0,.25)) grayscale(.5)}
+#hero .teczka{animation:teczka 2.2s ease-in-out infinite;transform-origin:34px 34px}
+@keyframes teczka{0%,100%{transform:rotate(0)}50%{transform:rotate(4deg)}}
+
+/* PANEL */
+.panel{padding:16px 18px 20px;background:#fff;border-top:1px solid var(--line)}
+.msg{min-height:64px;border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.45;background:var(--cream);border:1px solid var(--line);margin-bottom:12px}
+.msg.dobre{background:#EEF7F1;border-color:#BFE0CC;animation:fadein .3s}
+.msg.zle{background:#FBEEEE;border-color:#E8C4C4;animation:fadein .3s}
+.msg b{color:var(--navy)}
+@keyframes fadein{from{opacity:0;transform:translateY(5px)}to{opacity:1}}
+.controls{display:flex;gap:10px;align-items:center}
+#dice{flex:none;width:62px;height:62px;background:var(--navy);border-radius:15px;border:none;color:var(--gold-l);font-size:30px;cursor:pointer;font-family:inherit;transition:.15s;display:flex;align-items:center;justify-content:center}
+#dice:active{transform:scale(.94)}
+#dice.rolling{animation:roll .5s ease-in-out}
+@keyframes roll{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+#dice:disabled{opacity:.45;cursor:default}
+.hint{font-size:12.5px;color:var(--mut)}
+.final{display:none;text-align:center;padding:6px 0}
+.final .karta{position:relative;width:230px;margin:0 auto 14px;background:linear-gradient(135deg,#F4EFE4,#EAE0C9);border:1px solid var(--gold);border-radius:12px;padding:14px;color:var(--navy);transform:rotate(-2deg);box-shadow:0 14px 34px rgba(0,0,0,.2)}
+.final .karta .n{font-family:'IBM Plex Serif',serif;font-weight:700;font-size:17px}
+.final .karta .t{font-size:9px;text-transform:uppercase;letter-spacing:.1em;color:#8A7C58}
+.final .stamp{position:absolute;right:-14px;bottom:-12px;border:2.5px solid var(--ok);color:var(--ok);font-weight:800;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:8px;background:rgba(250,248,245,.95);opacity:0;transform:rotate(10deg) scale(2.2)}
+.final .stamp.go{animation:stamp .5s .5s cubic-bezier(.2,1.4,.4,1) forwards}
+@keyframes stamp{to{opacity:1;transform:rotate(10deg) scale(1)}}
+.final h2{font-family:'IBM Plex Serif',serif;font-size:24px;color:var(--navy);margin-bottom:4px}
+.final p{font-size:13.5px;color:var(--mut);margin-bottom:14px}
+.final .cta{display:block;background:var(--gold);color:var(--navy);text-decoration:none;font-weight:800;font-size:14px;padding:13px;border-radius:12px;margin-bottom:8px}
+.again{background:none;border:none;color:var(--mut);font-size:12.5px;text-decoration:underline;cursor:pointer;font-family:inherit}
+.disc{font-size:10px;color:#9AA3B5;margin-top:12px;line-height:1.4;padding:0 18px 16px;background:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.final .stamp{opacity:1;transform:rotate(10deg) scale(1)}}
+
+/* COSC-CANON-HEADER — ujednolicony pasek (wzór: index.html) */
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(100deg,#6d28d9 0%,#4636c9 55%,#3b2fbf 100%);position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(19,32,58,.25)}
+.flagbar{height:8px;background:linear-gradient(to bottom,#f5f5f5 50%,#d4213d 50%);border-bottom:1px solid rgba(22,36,76,.18);position:sticky;top:66px;z-index:49}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo .name{color:#fff;font-size:14px;line-height:1.3;font-weight:600;max-width:220px;font-family:'IBM Plex Serif',serif}
+.flag{flex-shrink:0;width:44px;height:29px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.4);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.flag-pl{flex-direction:column;width:34px;height:34px;border-radius:6px;margin-left:4px}
+.flag-pl .fw{flex:1;width:100%;background:#f5f5f5}
+.flag-pl .fr{flex:1;width:100%;background:#d4213d}
+.menu{display:flex;gap:24px;align-items:center}
+.menu a{color:#E9ECF3;text-decoration:none;font-size:14px;font-weight:500}
+.menu a:hover{color:#6d6ae0}
+.menu a.on{color:#6d6ae0}
+.lang{display:flex;gap:2px;border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:2px}
+.lang a{padding:4px 8px;font-size:11.5px;font-weight:700;border-radius:6px;text-decoration:none;color:#cfd6e4}
+.lang a.on{background:#4636c9;color:#16244c}
+.burger{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer}
+@media(max-width:900px){
+  header .nav{position:relative;justify-content:center}
+  header .logo{justify-content:center;text-align:center}
+  .lang{position:absolute;right:54px;top:50%;transform:translateY(-50%)}
+  .burger{display:block;position:absolute;right:14px;top:50%;transform:translateY(-50%)}
+  .menu{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;background:#2f2699;padding:6px 0;box-shadow:0 12px 24px rgba(0,0,0,.25);z-index:48}
+  .menu.open{display:flex}
+  .menu a{padding:13px 22px;width:100%;font-size:15px;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+
+</style>
+<style id="fix-mobilny-2026-07-25">
+/* Poprawka mobilna: flaga PL nie nachodzi na logo, tytul hero nie jest uciety */
+@media(max-width:900px){
+  header .nav{justify-content:flex-start;padding-right:104px;box-sizing:border-box}
+  header .logo{justify-content:flex-start;text-align:left}
+  header .logo .flag-pl{display:flex!important;width:34px;height:34px}
+  header .logo .name{max-width:none}
+  .hero h1{font-size:clamp(23px,6.4vw,44px);overflow-wrap:break-word}
+}
+</style>
+
+<meta content="article" property="og:type"/>
+
+<meta content="Игра предназначена для образовательных и развлекательных целей и не является юридической консультацией. Игровые ситуации упрощены - легальный статус по состоя" property="og:description"/>
+<meta content="https://cosc.org.pl/ru/gra-droga-do-karty-pobytu.html" property="og:url"/>
+<meta content="https://cosc.org.pl/og/gra-droga-do-karty-pobytu.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://cosc.org.pl/og/gra-droga-do-karty-pobytu.png" name="twitter:image"/>
+
+<link href="/cosc-shared.css?v=all-20261106-1" rel="stylesheet"/>
+<script defer="" src="/cosc-shared.js?v=all-20261106-1"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Путь к ВНЖ 🎲", "headline": "Путь к ВНЖ 🎲", "url": "https://cosc.org.pl/ru/gra-droga-do-karty-pobytu.html", "inLanguage": "ru", "description": "Игра предназначена для образовательных и развлекательных целей и не является юридической консультацией. Игровые ситуации упрощены - легальный статус по состоя"}</script><link href="https://cosc.org.pl/ru/gra-droga-do-karty-pobytu.html" rel="canonical"/><link href="https://cosc.org.pl/gra-droga-do-karty-pobytu.html" hreflang="pl" rel="alternate"/><link href="https://cosc.org.pl/en/gra-droga-do-karty-pobytu.html" hreflang="en" rel="alternate"/><link href="https://cosc.org.pl/es/gra-droga-do-karty-pobytu.html" hreflang="es" rel="alternate"/><link href="https://cosc.org.pl/uk/gra-droga-do-karty-pobytu.html" hreflang="uk" rel="alternate"/><link href="https://cosc.org.pl/ru/gra-droga-do-karty-pobytu.html" hreflang="ru" rel="alternate"/><link href="https://cosc.org.pl/fr/gra-droga-do-karty-pobytu.html" hreflang="fr" rel="alternate"/><link href="https://cosc.org.pl/gra-droga-do-karty-pobytu.html" hreflang="x-default" rel="alternate"/><link href="/dzialy.css" rel="stylesheet"/><meta property="og:title" content="Путь к ВНЖ 🎲"/><meta name="twitter:title" content="Путь к ВНЖ 🎲"/></head>
+<body class="cosc-unified cosc-game">
+<header id="site-header"></header><nav class="section-return"><a href="/ru/gry.html">← Игры</a></nav>
+<div aria-hidden="true" class="flagbar"></div>
+<div class="game">
+<div class="top">
+<h1>Путь к ВНЖ 🎲</h1>
+<div class="tury">повернуть<b id="tura">1</b></div>
+</div>
+<div class="board" id="board">
+<div class="grid" id="grid"></div>
+<div id="hero">
+<svg viewbox="0 0 46 58">
+<g class="body-g">
+<g class="leg-l"><rect fill="#16244c" height="13" rx="2.2" width="4.5" x="17" y="38"></rect></g>
+<g class="leg-r"><rect fill="#111a3a" height="13" rx="2.2" width="4.5" x="24" y="38"></rect></g>
+<rect fill="#16244c" height="19" rx="7" width="20" x="13" y="22"></rect>
+<g class="arm-l"><rect fill="#111a3a" height="13" rx="2.2" width="4.5" x="11" y="24"></rect></g>
+<g class="arm-r"><rect fill="#16244c" height="13" rx="2.2" width="4.5" x="30" y="24"></rect></g>
+<g class="teczka"><rect fill="#4636c9" height="9" rx="2" width="12" x="31" y="32"></rect><rect fill="#4636c9" height="3" rx="1" width="4" x="35" y="30"></rect></g>
+<circle cx="23" cy="13" fill="#E8C39E" r="8.5"></circle>
+<path d="M14.5 11 a8.5 8.5 0 0 1 17 0 l-2 -1 -3 1.5 -4 -2 -4 2 -2 -1.5z" fill="#3A2E22"></path>
+<circle cx="20" cy="13" fill="#16244c" r="1.1"></circle><circle cx="26" cy="13" fill="#16244c" r="1.1"></circle>
+<path d="M20.5 16.5 q2.5 2 5 0" fill="none" stroke="#16244c" stroke-linecap="round" stroke-width="1.1"></path>
+</g>
+</svg>
+</div>
+</div>
+<div class="panel">
+<div id="gra">
+<div class="msg" id="msg"><b>Добро пожаловать в Польшу! 👋</b> Бросьте кости и пройдите путь от прибытия до карты проживания. Остерегайтесь ловушек — и получите помощь!</div>
+<div class="controls">
+<button id="dice">🎲</button>
+<div class="hint">Нажмите на кости, чтобы бросить их.<br/>Зеленые поля помогают, красные отступают.</div>
+</div>
+</div>
+<div class="final" id="final">
+<div class="karta">
+<div class="t">Республика Польша · Вид на жительство</div>
+<div class="n">ВАШЕ ИМЯ</div>
+<div class="t" style="margin-top:6px">временное пребывание · действительно до 2029 года</div>
+<div class="stamp" id="stamp">✦ Положительное решение</div>
+</div>
+<h2 id="f-tit">У вас есть вид на жительство! 🎉</h2>
+<p id="f-txt"></p>
+<a class="cta" href="https://wa.me/48539999549">Мы также проведем Вас в реальной жизни - пишите</a>
+<button class="again" onclick="location.reload()">Играй еще раз</button>
+</div>
+</div>
+<p class="disc">Игра предназначена для образовательных и развлекательных целей и не является юридической консультацией. Игровые ситуации упрощены - легальный статус по состоянию на 07.2026, требует проверки. Центр обслуживания по делам иностранцев.</p>
+</div>
+<script>
+/* 16 pól, serpentyna 4x4: rząd0 →, rząd1 ←, rząd2 →, rząd3 ← */
+const POLA=[
+ {i:"🛬",t:"Начало: прибытие",typ:"start"},
+ {i:"🏠",t:"Регистрация по адресу",typ:"dobre",msg:"<b>Адрес зарегистрирован!</b> У вас есть адрес – легче получить PESEL и официальные дела. Пройдите на 1 клетку дальше.",eff:1},
+ {i:"🪪",t:"PESEL",typ:"norm",msg:"У вас есть номер PESEL — он пригодится для доверенного профиля."},
+ {i:"📵",t:"«Агент» из ФБ",typ:"zle",msg:"<b>Мошенник в Фейсбуке!</b> «Карта с гарантией на 2000 долларов». Вы потратили время и деньги - вернитесь на 2 места назад.",eff:-2},
+ {i:"🔑",t:"Доверенный профиль",typ:"dobre",msg:"<b>Доверенный профиль готов!</b> Ключ MOS в вашем кармане. Пройдите на 1 клетку дальше.",eff:1},
+ {i:"💼",t:"Трудовой договор",typ:"norm",msg:"Реальный контракт с реальным работодателем. Основа вашего приложения."},
+ {i:"📄",t:"Фиктивные документы",typ:"zle",msg:"<b>Кто-то предлагал «сделку на покупку»!</b> Вы сказали «нет» — но потеряли ход в поисках настоящей работы. Вернитесь на 1 место назад.",eff:-1},
+ {i:"🖥️",t:"Заявление в MOS",typ:"dobre",msg:"<b>Заявка отправлена в MOS – ошибок нет!</b> У вас есть УПО и сертификат. Легальное пребывание на время рассмотрения дела. Пройди 2 квадрата!",eff:2},
+ {i:"✉️",t:"Письмо из офиса",typ:"norm",msg:"Письмо на польском языке. Не записываешь - сразу проверяешь, что это значит. Все в порядке!"},
+ {i:"⏰",t:"Пропущенный срок",typ:"zle",msg:"<b>Вызов ушел на старый адрес!</b> Бывший работодатель ничего не предоставил. Формальные недостатки – вернуться на 3 поля назад.",eff:-3},
+ {i:"🤝",t:"Помощь юриста",typ:"dobre",msg:"<b>Дело возьмет на себя ваш независимый польский адвокат!</b> Это не зависит от вашего работодателя, у него есть офис в Польше и он всегда отвечает на телефонные звонки. Следит за сроками и письмами. Идите на 2 клетки дальше.",eff:2},
+ {i:"🏛️",t:"Воеводское управление",typ:"norm",msg:"Ваше дело рассматривается. Всё под контролем."},
+ {i:"💸",t:"«Ускорение»",typ:"zle",msg:"<b>Кто-то предлагает «друга в офисе».</b> Вы отказываетесь – это коррупция! Но нервы стоят: вернитесь на 1 место назад.",eff:-1},
+ {i:"📸",t:"Принты и фото",typ:"norm",msg:"Посещение офиса: сдача отпечатков пальцев на карту."},
+ {i:"📬",t:"Положительное решение",typ:"dobre",msg:"<b>Решение положительное!</b> Последний шаг перед вами. Пройдите 1 место.",eff:1},
+ {i:"🪪",t:"МЕТА: карта проживания",typ:"meta"}
+];
+const grid=document.getElementById('grid');
+POLA.forEach((p,k)=>{
+ const d=document.createElement('div');
+ d.className='pole '+(p.typ==='start'?'start':p.typ==='meta'?'meta':p.typ==='dobre'?'dobre':p.typ==='zle'?'zle':'');
+ d.innerHTML=`<span>${p.i}</span><small>${p.t}</small>`;d.id='p'+k;grid.appendChild(d);
+});
+/* mapowanie indeksu na komórkę serpentyny */
+function cell(k){const r=Math.floor(k/4),c=k%4;return r%2===0?[r,c]:[r,3-c]}
+const hero=document.getElementById('hero');
+let pos=0,tura=1,busy=false;
+function place(k,instant){
+ const [r,c]=cell(k),el=document.getElementById('p'+k),b=document.getElementById('board');
+ const br=b.getBoundingClientRect(),er=el.getBoundingClientRect();
+ if(instant)hero.style.transition='none';
+ hero.style.left=(er.left-br.left+er.width/2-22)+'px';
+ hero.style.top=(er.top-br.top+er.height/2-38)+'px';
+ if(instant)requestAnimationFrame(()=>hero.style.transition='');
+ document.querySelectorAll('.pole').forEach(p=>p.classList.remove('aktywne'));
+ el.classList.add('aktywne','visited');
+}
+async function moveTo(target){
+ hero.classList.add('walk');
+ const step=target>pos?1:-1;
+ while(pos!==target){pos+=step;place(pos);await new Promise(r=>setTimeout(r,580));}
+ hero.classList.remove('walk');
+}
+const dice=document.getElementById('dice'),msg=document.getElementById('msg');
+dice.onclick=async()=>{
+ if(busy)return;busy=true;dice.disabled=true;
+ dice.classList.add('rolling');
+ const roll=1+Math.floor(Math.random()*3); /* 1-3: plansza 16 pól, tempo gry */
+ await new Promise(r=>setTimeout(r,500));
+ dice.classList.remove('rolling');dice.textContent=['','⚀','⚁','⚂'][roll];
+ msg.className='msg';msg.innerHTML=`Ты выбросил это <b>${roll}</b> — ты идешь!`;
+ await moveTo(Math.min(pos+roll,POLA.length-1));
+ const p=POLA[pos];
+ if(p.typ==='meta'){win();return}
+ if(p.msg){
+  msg.className='msg '+(p.typ==='zle'?'zle':p.typ==='dobre'?'dobre':'');
+  msg.innerHTML=p.msg;
+  if(navigator.vibrate)navigator.vibrate(p.typ==='zle'?[30,40,30]:15);
+  if(p.eff){
+   hero.classList.add(p.eff>0?'happy':'sad');
+   await new Promise(r=>setTimeout(r,900));
+   hero.classList.remove('happy','sad');
+   const t=Math.max(0,Math.min(pos+p.eff,POLA.length-1));
+   await moveTo(t);
+   if(POLA[pos].typ==='meta'){win();return}
+  }
+ }
+ tura++;document.getElementById('tura').textContent=tura;
+ dice.textContent='🎲';dice.disabled=false;busy=false;
+};
+function win(){
+ hero.classList.add('happy');
+ document.getElementById('gra').style.display='none';
+ const f=document.getElementById('final');f.style.display='block';
+ document.getElementById('stamp').classList.add('go');
+ document.getElementById('f-txt').textContent=`Вы получили карту проживания в ${tura} раунды. В реальной жизни этот путь занимает месяцы и имеет те же подводные камни – но есть одно отличие: вам не обязательно идти его в одиночку. Выбирайте своего компаньона с умом: польский адвокат, независимый от вашего работодателя, который не покинет страну на середине вашего дела.`;
+ if(navigator.vibrate)navigator.vibrate([20,50,20,50,60]);
+}
+window.addEventListener('resize',()=>place(pos,true));
+place(0,true);
+</script>
+<!-- Znak marki COSC -->
+<div id="cosc-brand" style="position:fixed;left:14px;bottom:14px;z-index:99999;display:flex;align-items:center;gap:9px;background:rgba(19,32,58,.85);border:1px solid rgba(201,169,97,.6);border-radius:999px;padding:7px 16px 7px 8px;pointer-events:none;font-family:'Inter',Arial,sans-serif;backdrop-filter:blur(2px)">
+<span style="width:26px;height:26px;border:1.5px solid #4636c9;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#4636c9;font-size:11px;font-weight:700;font-family:'IBM Plex Serif',Georgia,serif">CO</span>
+<span style="color:#f4f6fb;font-size:12.5px;font-weight:600;letter-spacing:.02em">Центр обслуживания по делам иностранцев</span>
+</div>
+<script>
+(function(){var b=document.querySelector('.burger'),m=document.querySelector('.menu');if(b&&m){b.addEventListener('click',function(){m.classList.toggle('open')});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open')})});}})();
+</script>
+<script src="/site-header.js?v=all-20261106-1"></script>
+
+</body>
+</html>
