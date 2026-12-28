@@ -47,7 +47,7 @@ window.FORM_L10N = (function(){
 /* Rozszerzenie: teksty sterowane przez JS (pasek postępu, przyciski, podsumowanie, komunikaty) */
 (function(){
   var WA='<a href="https://wa.me/48539999549">WhatsApp +48 539 999 549</a>';
-  var MAIL='<a href="mailto:office@cosc.org.pl">office@cosc.org.pl</a>';
+  var MAIL='<a href="mailto:dariusz.w@kancelaria-trc.pl">dariusz.w@kancelaria-trc.pl</a>';
   var E = {
     pl:{ steps:["Zgoda","Dane","Pobyt","Rodzina","Historia","Pytania","Wyślij"],
       btnPrev:"← Wstecz", btnNext:"Dalej →", btnSubmit:"Wyślij ankietę", sending:"Wysyłanie…", retry:"Spróbuj wysłać ponownie",
