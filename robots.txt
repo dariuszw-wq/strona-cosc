@@ -4,6 +4,7 @@ Allow: /og/
 Disallow: /fb-automat/
 Disallow: /zrodla-zablokowane.txt
 
+Sitemap: https://cosc.org.pl/sitemap-index.xml
 Sitemap: https://cosc.org.pl/sitemap.xml
 Sitemap: https://cosc.org.pl/sitemap-en.xml
 Sitemap: https://cosc.org.pl/sitemap-es.xml
