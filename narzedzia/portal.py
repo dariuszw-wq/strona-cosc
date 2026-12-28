@@ -62,7 +62,7 @@ for i in news:
 for l in langs[1:]:
     assert len(set(m[l] for m in routes.values()))==len(routes)
 save('narzedzia/portal-url.json',json.dumps(routes,indent=1,sort_keys=True))
-for key,img in [('wsa-gliwice','toga-biurko-ilustracja'),('wsa-lodz','urzad-punkt-obslugi-cudzoziemca'),('sg-grajewo','kontrola-pip-lead')]:
+for key,img in [('wsa-lodz','urzad-punkt-obslugi-cudzoziemca'),('sg-grajewo','kontrola-pip-lead')]:
     for k in photos:
         if key in k:photos[k]='/img/'+img+'.jpg'
 save('narzedzia/portal-images.json',json.dumps(photos,indent=1,sort_keys=True))

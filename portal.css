@@ -54,3 +54,4 @@
 .directory a:hover{text-decoration:underline}
 .mast a{font-weight:600;color:var(--indigo)}
 @media(max-width:720px){.directory{columns:1}}
+@media(max-width:620px){.lead:has(img[src="/img/student-gliwice.jpg"])>div{padding-top:195px}.lead img[src="/img/student-gliwice.jpg"]{height:340px;object-position:center top;mask-image:linear-gradient(black 58%,transparent)}.lead:has(img[src="/img/student-gliwice.jpg"]):before{background:linear-gradient(transparent 140px,#10193699 220px,#101936)}}
