@@ -45,10 +45,10 @@ ATTRS = ['aria-label','title','placeholder','alt']
 # --- czego nie wydajemy ---------------------------------------------------
 EXCLUDE = {
     '404.html', 'WZOR-artykul-wlasny.html', 'cennik-podglad-tabele.html',
-    'pakiet-animacji-mobilnych-demo.html', 'aktualnosci.html',
+    'pakiet-animacji-mobilnych-demo.html', 'aktualnosci.html', 'artykuly.html',
     'kalkulator-90-180.html', 'narzedzia.html',
 }
-EXCLUDE_RE = [r'^google[0-9a-f]+\.html$', r'^gra-', r'^formularz-']
+EXCLUDE_RE = [r'^wiadomosc-', r'^google[0-9a-f]+\.html$', r'^gra-', r'^formularz-']
 
 # --- strony recznie przetlumaczone (JEDNO zrodlo prawdy: site-header.js) ---
 MANUAL = {
