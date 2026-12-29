@@ -734,7 +734,7 @@ async function submitForm(){
   });
   data['pobyty_zagraniczne'] = JSON.stringify(zagrItems);
 
-  // PDF: generowany i dołączany do wysyłki (e-mail do kancelarii i wypełniającego),
+  // PDF: generowany i dołączany do wysyłki (e-mail tylko do kancelarii),
   // ale NIE pobiera się automatycznie — po sukcesie jest przycisk pobrania.
   window._coscAnkietaDane = Object.assign({}, data);
   try{
@@ -760,7 +760,7 @@ async function submitForm(){
       throw new Error('SERWER: ' + (out && out.error ? out.error : ('HTTP '+resp.status)));
     }
     statusBox.className = 'status-box ok';
-    statusBox.textContent = t.msgOk || 'Dziękujemy! Ankieta została wysłana. Kopia PDF Twojej ankiety wraz ze zgodą została pobrana na to urządzenie oraz wysłana na podany adres e-mail. Skontaktujemy się z Tobą, aby wspólnie dokończyć wniosek. Pamiętaj o przesłaniu skanu paszportu na WhatsApp lub e-mail.';
+    statusBox.textContent = t.msgOk || 'Dziękujemy! Ankieta została wysłana. Skontaktujemy się z Tobą, aby wspólnie dokończyć wniosek. Kopię PDF ankiety możesz pobrać przyciskiem poniżej. Pamiętaj o przesłaniu skanu paszportu na WhatsApp lub e-mail.';
     form.querySelectorAll('input,select,textarea,button').forEach(el=>el.disabled=true);
     try{
       if(window.CoscPdf && !document.getElementById('pdfDlBtn')){
