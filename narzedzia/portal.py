@@ -36,7 +36,7 @@ news.sort(key=lambda i:(i['added'],-rank.get(i['id'],-1)),reverse=True)
 save(orderfile,json.dumps([i['id'] for i in news],indent=1))
 extended=read('news-rozszerzenia.json')
 manifest=read('news-strony.json')
-theme=runpy.run_path('narzedzia/przypisz-foto-wiadomosci.py')['motyw']
+dobierz=runpy.run_path('narzedzia/przypisz-foto-wiadomosci.py')['dobierz']
 import unicodedata
 translations=read('narzedzia/portal-i18n.json') if P('narzedzia/portal-i18n.json').exists() else {}
 catalog=read('narzedzia/dzialy.json')
@@ -50,7 +50,6 @@ routes=read('narzedzia/portal-url.json') if P('narzedzia/portal-url.json').exist
 def path(file,l):
     return prefix(l)+routes.get(file,{}).get(l,file)
 photos=read('narzedzia/portal-images.json') if P('narzedzia/portal-images.json').exists() else {}
-used={}
 for i in news:
     key=i['id']
     if key in extended and key not in translations:raise ValueError((key,'missing full translations'))
@@ -62,16 +61,11 @@ for i in news:
     urls=routes.setdefault(manifest[key],{})
     for l in langs[1:]:
         urls.setdefault(l,i['added']+'-'+slug(content(i,l)['title'])+'.html')
-    pool=sorted(P('og/biblioteka').glob(theme(i)+'-*.jpg'))
-    photo=min(pool,key=lambda p:(list(photos.values()).count('/'+p.as_posix()),used.get(p,-1)))
-    used[photo]=max(used.values(),default=0)+1
-    photos.setdefault(key,'/'+photo.as_posix())
+    if key not in photos:photos[key]=dobierz(i)
+    if not P(photos[key].lstrip('/')).is_file():raise ValueError((key,photos[key]))
 for l in langs[1:]:
     assert len(set(m[l] for m in routes.values()))==len(routes)
 save('narzedzia/portal-url.json',json.dumps(routes,indent=1,sort_keys=True))
-for key,img in [('wsa-lodz','urzad-punkt-obslugi-cudzoziemca'),('sg-grajewo','kontrola-pip-lead')]:
-    for k in photos:
-        if key in k:photos[k]='/img/'+img+'.jpg'
 save('narzedzia/portal-images.json',json.dumps(photos,indent=1,sort_keys=True))
 assert len(photos)==len(news) and set(manifest)==set(photos)
 save('news-strony.json',json.dumps(manifest,ensure_ascii=False,indent=1,sort_keys=True))
